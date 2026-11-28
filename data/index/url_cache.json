@@ -186,6 +186,10 @@
     "article_id": "latent-space--6477626f",
     "first_seen_date": "2026-11-17"
   },
+  "https://ai.engineer/miami/2027": {
+    "article_id": "latent-space--40408c30",
+    "first_seen_date": "2026-11-28"
+  },
   "https://ai.engineer/nyc": {
     "article_id": "latent-space--b9126795",
     "first_seen_date": "2026-10-02"
@@ -6497,6 +6501,10 @@
     "article_id": "latent-space--11840178",
     "first_seen_date": "2026-11-12"
   },
+  "https://github.com/ggml-org/llama.cpp/pull/32767": {
+    "article_id": "latent-space--fbb7fc1e",
+    "first_seen_date": "2026-11-28"
+  },
   "https://github.com/ggml-org/llama.cpp/releases/tag/v1.0.0": {
     "article_id": "latent-space--e4decdc8",
     "first_seen_date": "2026-11-14"
@@ -6592,6 +6600,10 @@
   "https://github.com/ninodimontalcino/moralchoice": {
     "article_id": "nlp-newsletter--31d957f4",
     "first_seen_date": "2026-09-23"
+  },
+  "https://github.com/nokeepai/inkling-2-mini-unbound": {
+    "article_id": "latent-space--a92b5837",
+    "first_seen_date": "2026-11-28"
   },
   "https://github.com/obra/superpowers?tab=readme-ov-file": {
     "article_id": "one-useful-thing--96e7b7ed",
@@ -11140,6 +11152,10 @@
     "article_id": "latent-space--c77f7aac",
     "first_seen_date": "2026-10-29"
   },
+  "https://huggingface.co/collections/ai-sage/gigachat-4": {
+    "article_id": "latent-space--e11b157f",
+    "first_seen_date": "2026-11-28"
+  },
   "https://huggingface.co/collections/prism-ml/bonsai-2": {
     "article_id": "latent-space--20851a51",
     "first_seen_date": "2026-09-23"
@@ -11336,6 +11352,30 @@
   "https://huggingface.co/moonshotai/Kimi-K3/blob/main/LICENSE": {
     "article_id": "interconnects--1ad8b176",
     "first_seen_date": "2026-09-23"
+  },
+  "https://huggingface.co/nathaninline/Inkling-2-Mini-NVFP4-Basalt": {
+    "article_id": "latent-space--85e93ec9",
+    "first_seen_date": "2026-11-28"
+  },
+  "https://huggingface.co/nokeepai/Inkling-2-Mini-Prime": {
+    "article_id": "latent-space--60d031e5",
+    "first_seen_date": "2026-11-28"
+  },
+  "https://huggingface.co/nokeepai/Inkling-2-Mini-Prime-GGUF": {
+    "article_id": "latent-space--320a66aa",
+    "first_seen_date": "2026-11-28"
+  },
+  "https://huggingface.co/nokeepai/Inkling-2-Mini-Prime-LoRA": {
+    "article_id": "latent-space--4edb8e2c",
+    "first_seen_date": "2026-11-28"
+  },
+  "https://huggingface.co/nokeepai/Inkling-2-Mini-Unbound": {
+    "article_id": "latent-space--c6a85dc0",
+    "first_seen_date": "2026-11-28"
+  },
+  "https://huggingface.co/nokeepai/Inkling-2-Mini-Unbound-GGUF": {
+    "article_id": "latent-space--df770eb5",
+    "first_seen_date": "2026-11-28"
   },
   "https://huggingface.co/nvidia": {
     "article_id": "interconnects--c167070c",
@@ -11867,6 +11907,10 @@
     "article_id": "latent-space--22a490e0",
     "first_seen_date": "2026-11-06"
   },
+  "https://latent.space/p/ainews-inside-the-exploding-coding-data-market": {
+    "article_id": "latent-space--90c20adb",
+    "first_seen_date": "2026-11-28"
+  },
   "https://latent.space/p/ainews-it-s-swapping-season": {
     "article_id": "latent-space--f0c52122",
     "first_seen_date": "2026-11-05"
@@ -11962,6 +12006,10 @@
   "https://latent.space/p/how_anthropic_ships_the_1_llm_in_the_world_safely_separating_the_brain_from_the_hands": {
     "article_id": "latent-space--44af309f",
     "first_seen_date": "2026-10-28"
+  },
+  "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i": {
+    "article_id": "latent-space--a84533dc",
+    "first_seen_date": "2026-11-28"
   },
   "https://latent.space/p/jev-revolution": {
     "article_id": "latent-space--a5252644",
@@ -12556,6 +12604,11 @@
     "first_seen_date": "2026-11-06",
     "status": "fetch_failed"
   },
+  "https://news.ycombinator.com/submitlink?u=https%3A%2F%2Flatent.space%2Fp%2Fainews-inside-the-exploding-coding-data-market%2F": {
+    "article_id": null,
+    "first_seen_date": "2026-11-28",
+    "status": "fetch_failed"
+  },
   "https://news.ycombinator.com/submitlink?u=https%3A%2F%2Flatent.space%2Fp%2Fainews-it-s-swapping-season%2F": {
     "article_id": null,
     "first_seen_date": "2026-11-05",
@@ -12674,6 +12727,11 @@
   "https://news.ycombinator.com/submitlink?u=https%3A%2F%2Flatent.space%2Fp%2Fhow_anthropic_ships_the_1_llm_in_the_world_safely_separating_the_brain_from_the_hands%2F": {
     "article_id": null,
     "first_seen_date": "2026-10-28",
+    "status": "fetch_failed"
+  },
+  "https://news.ycombinator.com/submitlink?u=https%3A%2F%2Flatent.space%2Fp%2Finside_the_ai_training_data_market_gabe_greenberg_g2i%2F": {
+    "article_id": null,
+    "first_seen_date": "2026-11-28",
     "status": "fetch_failed"
   },
   "https://news.ycombinator.com/submitlink?u=https%3A%2F%2Flatent.space%2Fp%2Fjev-revolution%2F": {
@@ -15065,6 +15123,10 @@
     "article_id": "ai-snake-oil--23b980f3",
     "first_seen_date": "2026-09-23"
   },
+  "https://orc.ai/": {
+    "article_id": "latent-space--50cee1c2",
+    "first_seen_date": "2026-11-28"
+  },
   "https://osf.io/download/6628930d80d25c0de8f919e6": {
     "article_id": "one-useful-thing--35f0ac78",
     "first_seen_date": "2026-04-13"
@@ -15986,6 +16048,14 @@
   "https://simonwillison.net/2026/Nov/26/sqlite3-rsync": {
     "article_id": "simonwillison--4bd0d2f1",
     "first_seen_date": "2026-11-26"
+  },
+  "https://simonwillison.net/2026/Nov/27/datasette-charts": {
+    "article_id": "simonwillison--50331553",
+    "first_seen_date": "2026-11-28"
+  },
+  "https://simonwillison.net/2026/Nov/27/datasette-mcp": {
+    "article_id": "simonwillison--1cb46838",
+    "first_seen_date": "2026-11-28"
   },
   "https://simonwillison.net/2026/Nov/3/a-sound-that-leaks-your-exact-location": {
     "article_id": "simonwillison--c23da0ab",
@@ -17812,6 +17882,10 @@
     "article_id": "ai-snake-oil--8e3a39a9",
     "first_seen_date": "2026-09-23"
   },
+  "https://www.dbreunig.com/2026/11/27/proactivity-can-read-as-sabotage.html": {
+    "article_id": "latent-space--eea99578",
+    "first_seen_date": "2026-11-28"
+  },
   "https://www.deepseek.com/": {
     "article_id": "one-useful-thing--ed8487d1",
     "first_seen_date": "2026-04-13"
@@ -17949,6 +18023,10 @@
     "article_id": null,
     "first_seen_date": "2026-09-23",
     "status": "fetch_failed"
+  },
+  "https://www.g2i.ai/": {
+    "article_id": "latent-space--3ab640e1",
+    "first_seen_date": "2026-11-28"
   },
   "https://www.gabrielunger.com/": {
     "article_id": "ai-snake-oil--4ba4536a",

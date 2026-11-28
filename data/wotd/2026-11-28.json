@@ -1,0 +1,299 @@
+{
+  "candidates": [
+    {
+      "articles": [
+        "latent-space--320a66aa",
+        "latent-space--4edb8e2c",
+        "latent-space--60d031e5",
+        "latent-space--a92b5837",
+        "latent-space--c6a85dc0"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 5,
+      "score": 764.55857,
+      "term": "pts",
+      "tf_today": 89
+    },
+    {
+      "articles": [
+        "latent-space--4edb8e2c",
+        "latent-space--60d031e5",
+        "latent-space--90c20adb",
+        "latent-space--a92b5837",
+        "latent-space--c6a85dc0",
+        "latent-space--df770eb5"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 6,
+      "score": 679.137728,
+      "term": "unbound",
+      "tf_today": 75
+    },
+    {
+      "articles": [
+        "latent-space--320a66aa",
+        "latent-space--4edb8e2c",
+        "latent-space--60d031e5",
+        "latent-space--a92b5837",
+        "latent-space--c6a85dc0",
+        "latent-space--df770eb5"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 6,
+      "score": 656.956845,
+      "term": "add-on",
+      "tf_today": 73
+    },
+    {
+      "articles": [
+        "latent-space--320a66aa",
+        "latent-space--4edb8e2c",
+        "latent-space--60d031e5",
+        "latent-space--a92b5837",
+        "latent-space--c6a85dc0",
+        "latent-space--df770eb5"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 6,
+      "score": 602.012961,
+      "term": "prime add-on",
+      "tf_today": 68
+    },
+    {
+      "articles": [
+        "latent-space--320a66aa",
+        "latent-space--4edb8e2c",
+        "latent-space--60d031e5",
+        "latent-space--a92b5837",
+        "latent-space--c6a85dc0",
+        "latent-space--df770eb5"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 6,
+      "score": 515.727812,
+      "term": "the prime",
+      "tf_today": 60
+    },
+    {
+      "articles": [
+        "latent-space--320a66aa",
+        "latent-space--4edb8e2c",
+        "latent-space--60d031e5",
+        "latent-space--a92b5837",
+        "latent-space--c6a85dc0",
+        "latent-space--df770eb5"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 6,
+      "score": 483.930981,
+      "term": "the prime add-on",
+      "tf_today": 57
+    },
+    {
+      "articles": [
+        "latent-space--320a66aa",
+        "latent-space--4edb8e2c",
+        "latent-space--60d031e5",
+        "latent-space--90c20adb",
+        "latent-space--a92b5837",
+        "latent-space--c6a85dc0",
+        "latent-space--df770eb5"
+      ],
+      "avg_tf_baseline": 2.0,
+      "df_today": 7,
+      "score": 370.120849,
+      "term": "v3",
+      "tf_today": 133
+    },
+    {
+      "articles": [
+        "latent-space--320a66aa",
+        "latent-space--4edb8e2c",
+        "latent-space--60d031e5",
+        "latent-space--90c20adb",
+        "latent-space--a92b5837",
+        "latent-space--c6a85dc0",
+        "latent-space--df770eb5"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 7,
+      "score": 326.968861,
+      "term": "nokeepai",
+      "tf_today": 39
+    },
+    {
+      "articles": [
+        "latent-space--320a66aa",
+        "latent-space--4edb8e2c",
+        "latent-space--60d031e5",
+        "latent-space--90c20adb",
+        "latent-space--a92b5837",
+        "latent-space--c6a85dc0",
+        "latent-space--df770eb5"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 7,
+      "score": 254.291459,
+      "term": "sensitive requests",
+      "tf_today": 32
+    },
+    {
+      "articles": [
+        "latent-space--320a66aa",
+        "latent-space--4edb8e2c",
+        "latent-space--60d031e5",
+        "latent-space--a92b5837",
+        "latent-space--c6a85dc0"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 5,
+      "score": 248.16854,
+      "term": "mbpp",
+      "tf_today": 36
+    }
+  ],
+  "date": "2026-11-28",
+  "evidence_article_ids": [
+    "latent-space--4edb8e2c",
+    "latent-space--60d031e5",
+    "latent-space--90c20adb",
+    "latent-space--a92b5837",
+    "latent-space--c6a85dc0"
+  ],
+  "judge": {
+    "input_tokens": 19275,
+    "model": "jev-1.14.0",
+    "pool_size": 37,
+    "signals": {
+      "abliteration": {
+        "dominance": 2.18,
+        "event": 0.57,
+        "form": 0.71,
+        "novelty": 0.8,
+        "specificity": 0.72
+      },
+      "add-on": {
+        "dominance": 2.33,
+        "event": 0.58,
+        "form": 0.75,
+        "novelty": 0.81,
+        "specificity": 0.75
+      },
+      "coding data market": {
+        "dominance": 1.92,
+        "event": 0.31,
+        "form": 0.89,
+        "novelty": 0.55,
+        "specificity": 1.18
+      },
+      "data market": {
+        "dominance": 1.94,
+        "event": 0.29,
+        "form": 0.89,
+        "novelty": 0.53,
+        "specificity": 0.94
+      },
+      "gigachat 4": {
+        "dominance": 1.85,
+        "event": 0.19,
+        "form": 0.89,
+        "novelty": 0.78,
+        "specificity": 2.0
+      },
+      "hugging face": {
+        "dominance": 2.58,
+        "event": 0.59,
+        "form": 0.76,
+        "novelty": 0.74,
+        "specificity": 1.3
+      },
+      "inkling-2-mini": {
+        "dominance": 2.98,
+        "event": 0.9,
+        "form": 0.89,
+        "novelty": 0.83,
+        "specificity": 2.0
+      },
+      "inkling-2-mini-prime": {
+        "dominance": 2.64,
+        "event": 0.51,
+        "form": 0.9,
+        "novelty": 0.82,
+        "specificity": 2.0
+      },
+      "inkling-2-mini-unbound": {
+        "dominance": 2.74,
+        "event": 0.83,
+        "form": 0.82,
+        "novelty": 0.81,
+        "specificity": 2.0
+      },
+      "nokeepai": {
+        "dominance": 2.62,
+        "event": 0.69,
+        "form": 0.24,
+        "novelty": 0.88,
+        "specificity": 1.54
+      },
+      "original inkling 2": {
+        "dominance": 2.49,
+        "event": 0.29,
+        "form": 0.47,
+        "novelty": 0.73,
+        "specificity": 1.98
+      },
+      "prime add-on": {
+        "dominance": 2.64,
+        "event": 0.42,
+        "form": 0.69,
+        "novelty": 0.86,
+        "specificity": 1.92
+      },
+      "sensitive requests": {
+        "dominance": 2.58,
+        "event": 0.62,
+        "form": 0.78,
+        "novelty": 0.66,
+        "specificity": 0.8
+      },
+      "thinking limit": {
+        "dominance": 2.1,
+        "event": 0.57,
+        "form": 0.75,
+        "novelty": 0.59,
+        "specificity": 0.79
+      },
+      "unbound v3": {
+        "dominance": 2.78,
+        "event": 0.72,
+        "form": 0.8,
+        "novelty": 0.86,
+        "specificity": 1.99
+      }
+    },
+    "status": "ok",
+    "survivors": [
+      "inkling-2-mini",
+      "unbound v3",
+      "inkling-2-mini-unbound",
+      "inkling-2-mini-prime"
+    ]
+  },
+  "label": "Inkling-2-Mini",
+  "llm": {
+    "definition": {
+      "references": [
+        "https://huggingface.co/nokeepai/Inkling-2-Mini-Prime",
+        "https://huggingface.co/nokeepai/Inkling-2-Mini-Unbound",
+        "https://github.com/nokeepai/inkling-2-mini-unbound"
+      ],
+      "text": "Inkling-2-Mini is an open-weights multimodal reasoning model released by Thinking Machines Lab (founded by former OpenAI CTO Mira Murati). It accepts text and image inputs, performs private chain-of-thought reasoning before emitting a final answer, and is licensed for broad reuse. The model has become a popular base for community fine-tunes and adapters — such as the 'Prime' variant that reduces over-thinking latency and the 'Unbound' variant that removes built-in refusal behaviors — because its architecture, tokenizer, and chat template are stable and well-documented. It matters as one of the few accessible, frontier-class reasoning models that can be self-hosted and modified without API restrictions."
+    },
+    "generated_at": "2026-11-28T15:31:19.363622+00:00",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "summary": "Thinking Machines Lab's open-weights reasoning model Inkling-2-Mini has spawned a cluster of community variants that dominate today's discussion. The base model, which processes text and images while performing private chain-of-thought, has been adapted by nokeepai into three distinct releases on Hugging Face: Inkling-2-Mini-Prime, a drop-in replacement that cuts thinking steps roughly in half to finish multi-step debugging and obey long system prompts; Inkling-2-Mini-Unbound, an 'abliterated' version with refusal behaviors removed for researchers and red-teamers; and Inkling-2-Mini-Prime-LoRA, a lightweight adapter that applies the Prime behavior without full weight merging. All three preserve the original architecture, tokenizer, and chat template, making them interchangeable in existing pipelines. The flurry of releases — each addressing a different pain point of the original (over-thinking, refusals, adapter convenience) — has driven terms like 'unbound', 'add-on', 'prime add-on', and 'the prime' into the top trending list.",
+    "why": "Inkling-2-Mini trended because nokeepai published three high-profile variants on Hugging Face within a short window — Prime (reduced over-thinking), Unbound (removed refusals), and Prime-LoRA (adapter version) — each targeting a specific limitation of the base model. The coordinated release generated simultaneous discussion across model cards, GitHub, and community channels, pushing variant-specific terms into the top rankings."
+  },
+  "score": 9.793443,
+  "word": "inkling-2-mini"
+}

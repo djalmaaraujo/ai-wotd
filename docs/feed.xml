@@ -4,7 +4,14 @@
     <title>AI Word Of The Day</title>
     <link>https://djalmaaraujo.github.io/ai-wotd/</link>
     <description>Daily AI term picked from RSS, newsletters, and X.</description>
-    <lastBuildDate>2026-11-27T16:47:17+00:00</lastBuildDate>
+    <lastBuildDate>2026-11-28T15:31:22+00:00</lastBuildDate>
+    <item>
+      <title>Inkling-2-Mini (2026-11-28)</title>
+      <link>https://djalmaaraujo.github.io/ai-wotd/d/2026-11-28/</link>
+      <guid isPermaLink="false">wotd-2026-11-28</guid>
+      <pubDate>2026-11-28</pubDate>
+      <description>Inkling-2-Mini trended because nokeepai published three high-profile variants on Hugging Face within a short window — Prime (reduced over-thinking), Unbound (removed refusals), and Prime-LoRA (adapter version) — each targeting a specific limitation of the base model. The coordinated release generated simultaneous discussion across model cards, GitHub, and community channels, pushing variant-specific terms into the top rankings.</description>
+    </item>
     <item>
       <title>Trainium3 (2026-11-27)</title>
       <link>https://djalmaaraujo.github.io/ai-wotd/d/2026-11-27/</link>
@@ -347,13 +354,6 @@
       <guid isPermaLink="false">wotd-2026-10-06</guid>
       <pubDate>2026-10-06</pubDate>
       <description>Beam trended because Reflection AI publicly unveiled its flagship open-weight model today, publishing a detailed blog post and generating coverage in the Latent Space AI News digest. The launch reveals a 501B-parameter MoE architecture, massive RL infrastructure (10.5K GB300 GPUs, 100M rollouts), and positions the model as a U.S.-trained open alternative for coding and agentic tasks, driving concentrated discussion around the term.</description>
-    </item>
-    <item>
-      <title>None (2026-10-05)</title>
-      <link>https://djalmaaraujo.github.io/ai-wotd/d/2026-10-05/</link>
-      <guid isPermaLink="false">wotd-2026-10-05</guid>
-      <pubDate>2026-10-05</pubDate>
-      <description>Word of the day: None</description>
     </item>
   </channel>
 </rss>

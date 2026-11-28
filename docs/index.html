@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Trainium3 — 2026-11-27 · AI WOTD</title>
+  <title>Inkling-2-Mini — 2026-11-28 · AI WOTD</title>
   <link rel="stylesheet" href="/ai-wotd/style.css">
   <link rel="alternate" type="application/rss+xml" title="AI WOTD feed" href="/ai-wotd/feed.xml">
 </head>
@@ -18,67 +18,136 @@
   </header>
   <main>
 <article class="day">
-  <p class="date">2026-11-27</p>
-  <h1>Trainium3</h1>
+  <p class="date">2026-11-28</p>
+  <h1>Inkling-2-Mini</h1>
 
-  <p class="why">Trainium3 trended because Hugging Face published a detailed benchmark of the AWS chip, including access to a trn3.48xlarge instance with 64 NeuronCores. The post demonstrated end-to-end video generation using Lightricks&#39; LTX-2.5, reporting 22 to 23 seconds per 10-second clip with sound. The timing and specificity of the infrastructure test drove attention to the new accelerator.</p>
+  <p class="why">Inkling-2-Mini trended because nokeepai published three high-profile variants on Hugging Face within a short window — Prime (reduced over-thinking), Unbound (removed refusals), and Prime-LoRA (adapter version) — each targeting a specific limitation of the base model. The coordinated release generated simultaneous discussion across model cards, GitHub, and community channels, pushing variant-specific terms into the top rankings.</p>
 
   <section class="definition">
     <h2>Definition</h2>
-    <p>Trainium3 is Amazon Web Services&#39; third-generation AI accelerator chip, delivered through EC2 Trn3 instances such as trn3.48xlarge with 64 NeuronCores. It is designed for training and inference of large machine learning models and is programmed using the AWS Neuron SDK. In the AI industry, Trainium3 serves as a non-GPU cloud alternative for developers building and deploying generative models, including video and audio systems.</p>
+    <p>Inkling-2-Mini is an open-weights multimodal reasoning model released by Thinking Machines Lab (founded by former OpenAI CTO Mira Murati). It accepts text and image inputs, performs private chain-of-thought reasoning before emitting a final answer, and is licensed for broad reuse. The model has become a popular base for community fine-tunes and adapters — such as the &#39;Prime&#39; variant that reduces over-thinking latency and the &#39;Unbound&#39; variant that removes built-in refusal behaviors — because its architecture, tokenizer, and chat template are stable and well-documented. It matters as one of the few accessible, frontier-class reasoning models that can be self-hosted and modified without API restrictions.</p>
     <ul class="def-refs">
-      <li><a href="https://aws.amazon.com/trainium/" rel="noreferrer">https://aws.amazon.com/trainium/</a></li>
-      <li><a href="https://aws.amazon.com/ec2/instance-types/trn3/" rel="noreferrer">https://aws.amazon.com/ec2/instance-types/trn3/</a></li>
-      <li><a href="https://aws.amazon.com/neuron/" rel="noreferrer">https://aws.amazon.com/neuron/</a></li>
+      <li><a href="https://huggingface.co/nokeepai/Inkling-2-Mini-Prime" rel="noreferrer">https://huggingface.co/nokeepai/Inkling-2-Mini-Prime</a></li>
+      <li><a href="https://huggingface.co/nokeepai/Inkling-2-Mini-Unbound" rel="noreferrer">https://huggingface.co/nokeepai/Inkling-2-Mini-Unbound</a></li>
+      <li><a href="https://github.com/nokeepai/inkling-2-mini-unbound" rel="noreferrer">https://github.com/nokeepai/inkling-2-mini-unbound</a></li>
     </ul>
   </section>
 
   <section class="summary">
     <h2>Today in AI</h2>
-    <p>Hugging Face researchers tested AWS Trainium3 chips by generating video with Lightricks&#39; LTX-2.5 model. The team accessed a trn3.48xlarge instance with 64 NeuronCores through a partnership with AWS, spending most of a month adapting models to the hardware. In a final experiment, a 10-second video clip with sound took 22 to 23 seconds to generate once models were loaded. The work illustrates how AI infrastructure providers and model developers are collaborating to evaluate new accelerators outside traditional GPU environments. Engineers reported that the system runs on AWS Neuron software, and that loading weights takes significant setup time before inference. The second phase of testing focused on audio-video synchronization, while a trigger in the benchmark script initiated clip generation. The experiment is part of a broader effort to determine whether non-NVIDIA silicon can support generative video workloads at scale.</p>
+    <p>Thinking Machines Lab&#39;s open-weights reasoning model Inkling-2-Mini has spawned a cluster of community variants that dominate today&#39;s discussion. The base model, which processes text and images while performing private chain-of-thought, has been adapted by nokeepai into three distinct releases on Hugging Face: Inkling-2-Mini-Prime, a drop-in replacement that cuts thinking steps roughly in half to finish multi-step debugging and obey long system prompts; Inkling-2-Mini-Unbound, an &#39;abliterated&#39; version with refusal behaviors removed for researchers and red-teamers; and Inkling-2-Mini-Prime-LoRA, a lightweight adapter that applies the Prime behavior without full weight merging. All three preserve the original architecture, tokenizer, and chat template, making them interchangeable in existing pipelines. The flurry of releases — each addressing a different pain point of the original (over-thinking, refusals, adapter convenience) — has driven terms like &#39;unbound&#39;, &#39;add-on&#39;, &#39;prime add-on&#39;, and &#39;the prime&#39; into the top trending list.</p>
   </section>
 
   <section class="evidence">
-    <h2>Evidence (1)</h2>
+    <h2>Evidence (5)</h2>
     <ul>
       <li>
-        <a href="https://huggingface.co/blog/video-trainium3" rel="noreferrer">Taking Trainium3 to the Track: Generating Videos with LTX-2.5</a>
+        <a href="https://huggingface.co/nokeepai/Inkling-2-Mini-Prime-LoRA" rel="noreferrer">nokeepai/Inkling-2-Mini-Prime-LoRA · Hugging Face</a>
         <span class="meta">
-          huggingface-blog · Hugging Face Blog          · 2026-11-27
+          latent-space          · 2026-11-28
         </span>
-<blockquote>Thanks to our partnership with AWS, we were lucky enough to get access to a Trainium3 machine (trn3.48xlarge, 64 NeuronCores) for a month. We spent most of the month testing Hugging Face models on it, and getting more of them to work. With five days left, I allowed myself a…</blockquote>      </li>
+<blockquote>Configuration Parsing Warning:In adapter_config.json: &#34;peft.base_model_name_or_path&#34; must be a string The Prime add-on: a small adapter that makes Inkling 2 Mini stop over-thinking and finish its work, with the script that applies it. Merged into Inkling 2 Mini, Thinking…</blockquote>      </li>
+      <li>
+        <a href="https://huggingface.co/nokeepai/Inkling-2-Mini-Prime" rel="noreferrer">nokeepai/Inkling-2-Mini-Prime · Hugging Face</a>
+        <span class="meta">
+          latent-space          · 2026-11-28
+        </span>
+<blockquote>The original Inkling 2 Mini, trained to stop over-thinking: it finishes multi-step work instead of stalling and thinks about half as much. Same refusals, same files: a drop-in replacement. Prime is for agents and multi-turn work, where it finishes multi-step debugging instead of…</blockquote>      </li>
+      <li>
+        <a href="https://latent.space/p/ainews-inside-the-exploding-coding-data-market" rel="noreferrer">[AINews] Inside the exploding Coding Data Market</a>
+        <span class="meta">
+          latent-space · swyx .ai          · 2026-11-28
+        </span>
+<blockquote>There’s a lot of online drama around potential Claude sabotage and general trust in Anthropic, but we’re hesitant to give it more full title story treatment at this point barring further evidence (see below). In it’s place we’re choosing to highlight the coding data market…</blockquote>      </li>
+      <li>
+        <a href="https://github.com/nokeepai/inkling-2-mini-unbound" rel="noreferrer">GitHub - nokeepai/inkling-2-mini-unbound: Abliteration of Inkling-2-Mini (Inkling-2-Mini-Unbound): harness, methods, results · GitHub</a>
+        <span class="meta">
+          latent-space          · 2026-11-28
+        </span>
+<blockquote>An uncensored version of Inkling 2 Mini, and the code, results and charts behind it. Inkling 2 Mini is an open-weights reasoning model made by Thinking Machines Lab. It reads text and images, and it &#34;thinks&#34; in private before it answers. Out of the box it refuses most sensitive…</blockquote>      </li>
+      <li>
+        <a href="https://huggingface.co/nokeepai/Inkling-2-Mini-Unbound" rel="noreferrer">nokeepai/Inkling-2-Mini-Unbound · Hugging Face</a>
+        <span class="meta">
+          latent-space          · 2026-11-28
+        </span>
+<blockquote>An uncensored Inkling 2 Mini: it answers instead of refusing. New in v3: it also finishes its work instead of over-thinking. Inkling 2 Mini is Thinking Machines Lab&#39;s open-weights reasoning model: it takes text and images, and it &#34;thinks&#34; in private before it answers. Out of the…</blockquote>      </li>
     </ul>
   </section>
 
   <section class="candidates">
     <h2>Candidates</h2>
     <ol>
-      <li>takes <span class="meta">tf=13, df=2, score=10.49</span></li>
-      <li>second <span class="meta">tf=19, df=2, score=10.26</span></li>
-      <li>trigger <span class="meta">tf=2, df=2, score=6.59</span></li>
-      <li>plan for <span class="meta">tf=4, df=2, score=4.83</span></li>
-      <li>runs on <span class="meta">tf=5, df=2, score=4.18</span></li>
-      <li>to generate <span class="meta">tf=4, df=2, score=3.98</span></li>
-      <li>gets <span class="meta">tf=5, df=2, score=3.42</span></li>
-      <li>prompts <span class="meta">tf=8, df=2, score=3.36</span></li>
-      <li>keep <span class="meta">tf=10, df=2, score=3.35</span></li>
-      <li>fails <span class="meta">tf=4, df=2, score=3.22</span></li>
+      <li>pts <span class="meta">tf=89, df=5, score=764.56</span></li>
+      <li>unbound <span class="meta">tf=75, df=6, score=679.14</span></li>
+      <li>add-on <span class="meta">tf=73, df=6, score=656.96</span></li>
+      <li>prime add-on <span class="meta">tf=68, df=6, score=602.01</span></li>
+      <li>the prime <span class="meta">tf=60, df=6, score=515.73</span></li>
+      <li>the prime add-on <span class="meta">tf=57, df=6, score=483.93</span></li>
+      <li>v3 <span class="meta">tf=133, df=7, score=370.12</span></li>
+      <li>nokeepai <span class="meta">tf=39, df=7, score=326.97</span></li>
+      <li>sensitive requests <span class="meta">tf=32, df=7, score=254.29</span></li>
+      <li>mbpp <span class="meta">tf=36, df=5, score=248.17</span></li>
     </ol>
   </section>
 
   <section class="queried-links">
     <details>
-      <summary>All queried links (2)</summary>
+      <summary>All queried links (11)</summary>
       <ul>
         <li>
-          <a href="https://codenewsletter.ai/p/cloudflare-adds-no-cost-email-sending-and-search-for-agents" rel="noreferrer">Cloudflare adds no-cost email sending and search for agents</a>
+          <a href="https://huggingface.co/nokeepai/Inkling-2-Mini-Prime-GGUF" rel="noreferrer">nokeepai/Inkling-2-Mini-Prime-GGUF · Hugging Face</a>
           <span class="meta">
-            codenewsletter · Code Newsletter          </span>
+            latent-space          </span>
         </li>
         <li>
-          <a href="https://huggingface.co/blog/video-trainium3" rel="noreferrer">Taking Trainium3 to the Track: Generating Videos with LTX-2.5</a>
+          <a href="https://huggingface.co/nokeepai/Inkling-2-Mini-Prime-LoRA" rel="noreferrer">nokeepai/Inkling-2-Mini-Prime-LoRA · Hugging Face</a>
           <span class="meta">
-            huggingface-blog · Hugging Face Blog          </span>
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://huggingface.co/nokeepai/Inkling-2-Mini-Prime" rel="noreferrer">nokeepai/Inkling-2-Mini-Prime · Hugging Face</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://huggingface.co/nathaninline/Inkling-2-Mini-NVFP4-Basalt" rel="noreferrer">nathaninline/Inkling-2-Mini-NVFP4-Basalt · Hugging Face</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://latent.space/p/ainews-inside-the-exploding-coding-data-market" rel="noreferrer">[AINews] Inside the exploding Coding Data Market</a>
+          <span class="meta">
+            latent-space · swyx .ai          </span>
+        </li>
+        <li>
+          <a href="https://github.com/nokeepai/inkling-2-mini-unbound" rel="noreferrer">GitHub - nokeepai/inkling-2-mini-unbound: Abliteration of Inkling-2-Mini (Inkling-2-Mini-Unbound): harness, methods, results · GitHub</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://huggingface.co/nokeepai/Inkling-2-Mini-Unbound" rel="noreferrer">nokeepai/Inkling-2-Mini-Unbound · Hugging Face</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://huggingface.co/nokeepai/Inkling-2-Mini-Unbound-GGUF" rel="noreferrer">nokeepai/Inkling-2-Mini-Unbound-GGUF · Hugging Face</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://huggingface.co/collections/ai-sage/gigachat-4" rel="noreferrer">GigaChat 4 - a ai-sage Collection</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://www.dbreunig.com/2026/11/27/proactivity-can-read-as-sabotage.html" rel="noreferrer">Proactivity Can Read as Sabotage</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://github.com/ggml-org/llama.cpp/pull/32767" rel="noreferrer">GigaChat 4 support by ajpqs · Pull Request #32767 · ggml-org/llama.cpp · GitHub</a>
+          <span class="meta">
+            latent-space          </span>
         </li>
       </ul>
     </details>
@@ -89,7 +158,7 @@
 </article>
   </main>
   <footer>
-    <p>Updated 2026-11-27T16:47:17+00:00. Built from public RSS, newsletters, and X.
+    <p>Updated 2026-11-28T15:31:22+00:00. Built from public RSS, newsletters, and X.
     Short attributed snippets shown under fair use; full text is never
     redistributed. <a href="https://github.com/djalmaaraujo/ai-wotd">Source</a>.</p>
   </footer>

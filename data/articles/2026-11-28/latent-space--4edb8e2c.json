@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--4edb8e2c",
+  "author": null,
+  "content_chars": 12604,
+  "content_sha256": "5a9d35439fcfda219735439fee3028c2d86cd36b4f6a68eced4b6fecc76fa858",
+  "content_tokens": 3151,
+  "fetched_at": "2026-11-28T15:30:44Z",
+  "kind": "article",
+  "published_at": "2026-11-28T03:45:59+00:00",
+  "snippet": "Configuration Parsing Warning:In adapter_config.json: \"peft.base_model_name_or_path\" must be a string The Prime add-on: a small adapter that makes Inkling 2 Mini stop over-thinking and finish its work, with the script that applies it. Merged into Inkling 2 Mini, Thinking…",
+  "source_id": "latent-space",
+  "title": "nokeepai/Inkling-2-Mini-Prime-LoRA · Hugging Face",
+  "top_terms": [
+    [
+      "model",
+      25
+    ],
+    [
+      "adapter",
+      24
+    ],
+    [
+      "original",
+      22
+    ],
+    [
+      "prime",
+      19
+    ],
+    [
+      "merged",
+      15
+    ],
+    [
+      "weights",
+      15
+    ],
+    [
+      "the original",
+      14
+    ],
+    [
+      "add-on",
+      13
+    ],
+    [
+      "prime add-on",
+      13
+    ],
+    [
+      "unbound",
+      13
+    ],
+    [
+      "released",
+      12
+    ],
+    [
+      "pts",
+      11
+    ],
+    [
+      "the prime",
+      11
+    ],
+    [
+      "the prime add-on",
+      11
+    ],
+    [
+      "gpu",
+      10
+    ],
+    [
+      "gpu server",
+      10
+    ],
+    [
+      "seed",
+      10
+    ],
+    [
+      "server",
+      10
+    ],
+    [
+      "small",
+      10
+    ],
+    [
+      "merge",
+      9
+    ]
+  ],
+  "url": "https://huggingface.co/nokeepai/Inkling-2-Mini-Prime-LoRA",
+  "url_canonical": "https://huggingface.co/nokeepai/Inkling-2-Mini-Prime-LoRA",
+  "via_source_id": "latent-space"
+}

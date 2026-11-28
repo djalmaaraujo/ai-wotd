@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--85e93ec9",
+  "author": null,
+  "content_chars": 8028,
+  "content_sha256": "622612de599bdd617727b4e90b25ae208a578eff2696260fdd56f4c1a53a6034",
+  "content_tokens": 2007,
+  "fetched_at": "2026-11-28T15:30:45Z",
+  "kind": "article",
+  "published_at": "2026-11-28T03:45:59+00:00",
+  "snippet": "A Basalt pack of Thinking Machines Lab's Inkling 2 Mini (26B parameters, mixture of experts) that fits a single 16 GB GPU, plus a small engine patch that keeps it there. All credit for the model goes to Thinking Machines Lab, and for the engine and the original pack…",
+  "source_id": "latent-space",
+  "title": "nathaninline/Inkling-2-Mini-NVFP4-Basalt · Hugging Face",
+  "top_terms": [
+    [
+      "basalt",
+      21
+    ],
+    [
+      "pack",
+      16
+    ],
+    [
+      "experts",
+      14
+    ],
+    [
+      "gb",
+      13
+    ],
+    [
+      "tok",
+      12
+    ],
+    [
+      "card",
+      11
+    ],
+    [
+      "kv",
+      10
+    ],
+    [
+      "rtx",
+      9
+    ],
+    [
+      "token",
+      9
+    ],
+    [
+      "ajean",
+      8
+    ],
+    [
+      "llama",
+      8
+    ],
+    [
+      "base",
+      7
+    ],
+    [
+      "bf16",
+      7
+    ],
+    [
+      "cpp",
+      7
+    ],
+    [
+      "gib",
+      7
+    ],
+    [
+      "keeps",
+      7
+    ],
+    [
+      "mib",
+      7
+    ],
+    [
+      "prompt",
+      7
+    ],
+    [
+      "ram",
+      7
+    ],
+    [
+      "rtx 5060",
+      7
+    ]
+  ],
+  "url": "https://huggingface.co/nathaninline/Inkling-2-Mini-NVFP4-Basalt",
+  "url_canonical": "https://huggingface.co/nathaninline/Inkling-2-Mini-NVFP4-Basalt",
+  "via_source_id": "latent-space"
+}
