@@ -1,0 +1,241 @@
+{
+  "candidates": [
+    {
+      "articles": [
+        "codenewsletter--249d033f"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 1,
+      "score": 19.313255,
+      "term": "here to watch",
+      "tf_today": 4
+    },
+    {
+      "articles": [
+        "codenewsletter--249d033f"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 1,
+      "score": 12.476649,
+      "term": "this weekend",
+      "tf_today": 3
+    },
+    {
+      "articles": [
+        "codenewsletter--249d033f"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 1,
+      "score": 12.476649,
+      "term": "to watch the",
+      "tf_today": 3
+    },
+    {
+      "articles": [
+        "codenewsletter--249d033f"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 1,
+      "score": 12.476649,
+      "term": "weekend",
+      "tf_today": 3
+    },
+    {
+      "articles": [
+        "codenewsletter--249d033f"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 1,
+      "score": 12.476649,
+      "term": "working until",
+      "tf_today": 3
+    },
+    {
+      "articles": [
+        "codenewsletter--249d033f"
+      ],
+      "avg_tf_baseline": 1.0,
+      "df_today": 1,
+      "score": 9.656627,
+      "term": "click here",
+      "tf_today": 4
+    },
+    {
+      "articles": [
+        "codenewsletter--249d033f"
+      ],
+      "avg_tf_baseline": 1.0,
+      "df_today": 1,
+      "score": 9.656627,
+      "term": "click here to",
+      "tf_today": 4
+    },
+    {
+      "articles": [
+        "codenewsletter--249d033f"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 1,
+      "score": 6.591674,
+      "term": "agent missed",
+      "tf_today": 2
+    },
+    {
+      "articles": [
+        "codenewsletter--249d033f"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 1,
+      "score": 6.591674,
+      "term": "agent working",
+      "tf_today": 2
+    },
+    {
+      "articles": [
+        "codenewsletter--249d033f"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 1,
+      "score": 6.591674,
+      "term": "agent working until",
+      "tf_today": 2
+    }
+  ],
+  "date": "2026-11-29",
+  "evidence_article_ids": [
+    "codenewsletter--249d033f"
+  ],
+  "judge": {
+    "input_tokens": 13634,
+    "model": "jev-1.14.0",
+    "pool_size": 29,
+    "signals": {
+      "agent missed": {
+        "dominance": 1.59,
+        "event": 0.15,
+        "form": 0.2,
+        "novelty": 0.28,
+        "specificity": 0.86
+      },
+      "agent working": {
+        "dominance": 1.79,
+        "event": 0.16,
+        "form": 0.39,
+        "novelty": 0.18,
+        "specificity": 1.12
+      },
+      "bugs": {
+        "dominance": 1.75,
+        "event": 0.17,
+        "form": 0.82,
+        "novelty": 0.42,
+        "specificity": 0.19
+      },
+      "bugs your agent": {
+        "dominance": 1.86,
+        "event": 0.23,
+        "form": 0.33,
+        "novelty": 0.62,
+        "specificity": 0.72
+      },
+      "catch the bugs": {
+        "dominance": 1.89,
+        "event": 0.22,
+        "form": 0.51,
+        "novelty": 0.68,
+        "specificity": 0.14
+      },
+      "doesn't": {
+        "dominance": 1.13,
+        "event": 0.34,
+        "form": 0.09,
+        "novelty": 0.21,
+        "specificity": 0.01
+      },
+      "doesn't look ai-generated": {
+        "dominance": 1.66,
+        "event": 0.29,
+        "form": 0.42,
+        "novelty": 0.6,
+        "specificity": 0.42
+      },
+      "first ui": {
+        "dominance": 1.82,
+        "event": 0.14,
+        "form": 0.3,
+        "novelty": 0.46,
+        "specificity": 0.4
+      },
+      "gemini 4 neon": {
+        "dominance": 2.62,
+        "event": 0.56,
+        "form": 0.91,
+        "novelty": 0.87,
+        "specificity": 1.99
+      },
+      "job is done": {
+        "dominance": 1.33,
+        "event": 0.09,
+        "form": 0.24,
+        "novelty": 0.26,
+        "specificity": 0.02
+      },
+      "keep an agent": {
+        "dominance": 1.87,
+        "event": 0.24,
+        "form": 0.15,
+        "novelty": 0.23,
+        "specificity": 1.01
+      },
+      "long jobs": {
+        "dominance": 1.19,
+        "event": 0.26,
+        "form": 0.56,
+        "novelty": 0.25,
+        "specificity": 0.2
+      },
+      "model review": {
+        "dominance": 2.0,
+        "event": 0.62,
+        "form": 0.86,
+        "novelty": 0.48,
+        "specificity": 0.99
+      },
+      "weekend": {
+        "dominance": 0.95,
+        "event": 0.21,
+        "form": 0.81,
+        "novelty": 0.52,
+        "specificity": 0.0
+      },
+      "working": {
+        "dominance": 1.5,
+        "event": 0.58,
+        "form": 0.53,
+        "novelty": 0.27,
+        "specificity": 0.27
+      }
+    },
+    "status": "ok",
+    "survivors": [
+      "gemini 4 neon"
+    ]
+  },
+  "label": "Gemini 4 Neon",
+  "llm": {
+    "definition": {
+      "references": [
+        "https://deepmind.google/technologies/gemini/",
+        "https://ai.google.dev/gemini-api/docs",
+        "https://codenewsletter.ai/p/how-devs-are-using-gemini-4-neon"
+      ],
+      "text": "Gemini 4 Neon is a developer-oriented variant of Google's Gemini large language model family, optimized for coding tasks such as bug detection, UI generation, and long-running agent workflows. It appears to be positioned as a practical upgrade for software engineers who integrate LLMs directly into their IDEs and automation pipelines. The \"Neon\" designation suggests a specialized fine-tune or distillation aimed at reducing hallucinated code and improving instruction following in multi-step engineering tasks."
+    },
+    "generated_at": "2026-11-29T15:32:47.562102+00:00",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "summary": "Developers in Silicon Valley are reportedly shifting their coding workflows to Gemini 4 Neon, a new model variant from Google's Gemini family, according to a Code Newsletter deep dive. The article details three viral workflows: using the model to catch bugs that autonomous agents miss, generating initial UI designs that avoid the typical \"AI-generated\" look, and keeping agents running until tasks are fully complete. A senior developer cited in the piece says Neon changed his mind about Gemini's utility for production work. The coverage frames the model as a practical tool for daily engineering rather than a benchmark-chasing release.",
+    "why": "Gemini 4 Neon trended because a widely read developer newsletter published a hands-on guide showing concrete workflows where the model outperforms prior Gemini versions and competing agents. The article's focus on bug detection, UI generation, and agent persistence gave practitioners immediate reasons to test it this weekend."
+  },
+  "score": 0.2825,
+  "word": "gemini 4 neon"
+}
