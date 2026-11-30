@@ -1,0 +1,98 @@
+{
+  "article_id": "huggingface-blog--c1ab4f85",
+  "author": "Hugging Face Blog",
+  "content_chars": 14703,
+  "content_sha256": "44770e44803938ba67797b93a7596e001d92cf7d8de7d3e3e315817cdb9773f3",
+  "content_tokens": 3675,
+  "fetched_at": "2026-11-30T19:05:01Z",
+  "kind": "article",
+  "published_at": "2026-11-30T13:56:10+00:00",
+  "snippet": "An evaluation score tells us how often a model fails, but not how or why. A failed task looks the same in aggregate metrics whether the model misinterpreted an image, exploited a shortcut in the evaluation, or was penalized by an incorrect reference answer. Yet, each failure…",
+  "source_id": "huggingface-blog",
+  "title": "AutoFA: Towards Targeted AI Improvement",
+  "top_terms": [
+    [
+      "failure",
+      46
+    ],
+    [
+      "taxonomy",
+      20
+    ],
+    [
+      "failures",
+      18
+    ],
+    [
+      "model",
+      17
+    ],
+    [
+      "answer",
+      16
+    ],
+    [
+      "modes",
+      16
+    ],
+    [
+      "autofa",
+      15
+    ],
+    [
+      "failure modes",
+      15
+    ],
+    [
+      "benchmarks",
+      14
+    ],
+    [
+      "detectors",
+      14
+    ],
+    [
+      "failure mode",
+      12
+    ],
+    [
+      "mode",
+      12
+    ],
+    [
+      "figure",
+      11
+    ],
+    [
+      "attempts",
+      10
+    ],
+    [
+      "the model",
+      10
+    ],
+    [
+      "agent",
+      9
+    ],
+    [
+      "charxiv",
+      9
+    ],
+    [
+      "models",
+      9
+    ],
+    [
+      "benchmark",
+      8
+    ],
+    [
+      "data",
+      8
+    ]
+  ],
+  "url": "https://huggingface.co/blog/nvidia/autofa",
+  "url_canonical": "https://huggingface.co/blog/nvidia/autofa",
+  "via_source_id": null
+}

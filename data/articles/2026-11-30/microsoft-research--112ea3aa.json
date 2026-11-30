@@ -1,0 +1,98 @@
+{
+  "article_id": "microsoft-research--112ea3aa",
+  "author": "Ayush Gupta, Hima Varshini Surisetty Surisetty, Sreevidya Bollineni, Varad Ingale, Tuhina Tripathi, Abhishek Lalwani, Somya Chatterjee, Sadid Hasan",
+  "content_chars": 9170,
+  "content_sha256": "3844ff76c07b67b133368a70b8cdd10308ca41adbd863ab1670f269c222205e1",
+  "content_tokens": 2292,
+  "fetched_at": "2026-11-30T19:07:51Z",
+  "kind": "article",
+  "published_at": "2026-11-30T17:00:54+00:00",
+  "snippet": "At a glance - When an AI model is asked to “forget” something, current tests mostly check with plain, straightforward questions. A model can pass those tests and still give up the same information when the question is asked differently. - We compared six popular unlearning…",
+  "source_id": "microsoft-research",
+  "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+  "top_terms": [
+    [
+      "model",
+      25
+    ],
+    [
+      "unlearning",
+      14
+    ],
+    [
+      "information",
+      13
+    ],
+    [
+      "methods",
+      13
+    ],
+    [
+      "forget",
+      12
+    ],
+    [
+      "adversarial",
+      11
+    ],
+    [
+      "asr",
+      9
+    ],
+    [
+      "the model",
+      9
+    ],
+    [
+      "questions",
+      8
+    ],
+    [
+      "evaluation",
+      7
+    ],
+    [
+      "judge",
+      7
+    ],
+    [
+      "targeted",
+      7
+    ],
+    [
+      "across",
+      6
+    ],
+    [
+      "attack",
+      6
+    ],
+    [
+      "forgotten",
+      6
+    ],
+    [
+      "leaked",
+      6
+    ],
+    [
+      "responses",
+      6
+    ],
+    [
+      "unlearning methods",
+      6
+    ],
+    [
+      "answer",
+      5
+    ],
+    [
+      "asked",
+      5
+    ]
+  ],
+  "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+  "url_canonical": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn",
+  "via_source_id": null
+}

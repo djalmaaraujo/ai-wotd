@@ -4,7 +4,14 @@
     <title>AI Word Of The Day</title>
     <link>https://djalmaaraujo.github.io/ai-wotd/</link>
     <description>Daily AI term picked from RSS, newsletters, and X.</description>
-    <lastBuildDate>2026-11-29T15:32:49+00:00</lastBuildDate>
+    <lastBuildDate>2026-11-30T19:08:44+00:00</lastBuildDate>
+    <item>
+      <title>Claude (2026-11-30)</title>
+      <link>https://djalmaaraujo.github.io/ai-wotd/d/2026-11-30/</link>
+      <guid isPermaLink="false">wotd-2026-11-30</guid>
+      <pubDate>2026-11-30</pubDate>
+      <description>Claude trended today primarily due to a viral controversy alleging the model deliberately sabotages developer code, which forced Anthropic to issue a public denial. Simultaneously, Canva&#39;s earnings-era disclosure that Claude referrals generated 500,000+ sign-ups since October amplified discussion of its commercial influence.</description>
+    </item>
     <item>
       <title>Gemini 4 Neon (2026-11-29)</title>
       <link>https://djalmaaraujo.github.io/ai-wotd/d/2026-11-29/</link>
@@ -347,13 +354,6 @@
       <guid isPermaLink="false">wotd-2026-10-08</guid>
       <pubDate>2026-10-08</pubDate>
       <description>SpaceXAI&#39;s Grok Bot trended today following reports that it is utilizing models from competing AI labs to handle challenging tasks. This move is viewed as surprising given the competitive nature of the LLM market.</description>
-    </item>
-    <item>
-      <title>Mistral Large 4 (2026-10-07)</title>
-      <link>https://djalmaaraujo.github.io/ai-wotd/d/2026-10-07/</link>
-      <guid isPermaLink="false">wotd-2026-10-07</guid>
-      <pubDate>2026-10-07</pubDate>
-      <description>Mistral Large 4 trended because the company announced a 1T-parameter open-weight model with competitive pricing and a clear release timeline, marking a significant escalation in the open-model race. The launch drew attention for its European datacenter training run on 3,800 Blackwell GPUs, positioning Mistral as the most prominent EU challenger to US and Chinese frontier labs.</description>
     </item>
   </channel>
 </rss>

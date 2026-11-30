@@ -1,0 +1,98 @@
+{
+  "article_id": "huggingface-blog--08e8a379",
+  "author": "Hugging Face Blog",
+  "content_chars": 11766,
+  "content_sha256": "7c8b58a905500b77123bd2a89de54e77f74af6acdc7dcbc7322c249dad024802",
+  "content_tokens": 2941,
+  "fetched_at": "2026-11-30T19:05:01Z",
+  "kind": "article",
+  "published_at": "2026-11-30T16:17:39+00:00",
+  "snippet": "📄 Tech Report | 🤗 Models | 💻 Code Today we’re releasing Olmicro, a suite of five fully open base language models ranging from 275 million to 2.7 billion parameters. Built for research and experimentation, Olmicro gives researchers and developers a way to study and adapt modern…",
+  "source_id": "huggingface-blog",
+  "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+  "top_terms": [
+    [
+      "olmicro",
+      44
+    ],
+    [
+      "models",
+      42
+    ],
+    [
+      "training",
+      26
+    ],
+    [
+      "model",
+      21
+    ],
+    [
+      "tokens",
+      16
+    ],
+    [
+      "layers",
+      13
+    ],
+    [
+      "five",
+      11
+    ],
+    [
+      "memory",
+      10
+    ],
+    [
+      "olmicro 2.7",
+      10
+    ],
+    [
+      "base",
+      9
+    ],
+    [
+      "capabilities",
+      9
+    ],
+    [
+      "compute",
+      9
+    ],
+    [
+      "context",
+      9
+    ],
+    [
+      "language",
+      8
+    ],
+    [
+      "length",
+      8
+    ],
+    [
+      "long-context",
+      8
+    ],
+    [
+      "all five",
+      7
+    ],
+    [
+      "architecture",
+      7
+    ],
+    [
+      "language models",
+      7
+    ],
+    [
+      "olmicro models",
+      7
+    ]
+  ],
+  "url": "https://huggingface.co/blog/allenai/olmicro",
+  "url_canonical": "https://huggingface.co/blog/allenai/olmicro",
+  "via_source_id": null
+}

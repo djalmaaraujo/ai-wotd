@@ -1,0 +1,98 @@
+{
+  "article_id": "huggingface-blog--ba237156",
+  "author": "Hugging Face Blog",
+  "content_chars": 2604,
+  "content_sha256": "083a2a080c1d931e435d55d35fa64b45ab6ec0e7d16fdc3d81d6225481990acd",
+  "content_tokens": 651,
+  "fetched_at": "2026-11-30T19:05:01Z",
+  "kind": "article",
+  "published_at": "2026-11-30T15:10:01+00:00",
+  "snippet": "Documents are more than text. Tables, formulas, code, lists, pictures and the order you read them in all carry meaning, and most conversion tools lose some of it on the way. Today the Docling team at IBM is releasing Granite Docling V2: two compact, open models that turn any…",
+  "source_id": "huggingface-blog",
+  "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+  "top_terms": [
+    [
+      "docling",
+      18
+    ],
+    [
+      "granite",
+      11
+    ],
+    [
+      "granite docling",
+      11
+    ],
+    [
+      "docling v2",
+      9
+    ],
+    [
+      "granite docling v2",
+      9
+    ],
+    [
+      "v2",
+      9
+    ],
+    [
+      "accuracy",
+      8
+    ],
+    [
+      "model",
+      7
+    ],
+    [
+      "document",
+      5
+    ],
+    [
+      "page",
+      5
+    ],
+    [
+      "speed",
+      5
+    ],
+    [
+      "conversion",
+      4
+    ],
+    [
+      "ibm",
+      4
+    ],
+    [
+      "models",
+      4
+    ],
+    [
+      "pages",
+      4
+    ],
+    [
+      "accuracy at",
+      3
+    ],
+    [
+      "accurate",
+      3
+    ],
+    [
+      "across",
+      3
+    ],
+    [
+      "across ten",
+      3
+    ],
+    [
+      "benchmarks",
+      3
+    ]
+  ],
+  "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+  "url_canonical": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+  "via_source_id": null
+}
