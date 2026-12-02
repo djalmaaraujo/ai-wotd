@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--e75555d7",
+  "author": null,
+  "content_chars": 10241,
+  "content_sha256": "9af34f8fbd47be58e5b9c3c1bbb8ad417203ba46cbddcf564eafdb09a4bd5c91",
+  "content_tokens": 2560,
+  "fetched_at": "2026-12-02T02:19:07Z",
+  "kind": "article",
+  "published_at": "2026-12-02T00:02:51+00:00",
+  "snippet": "Looped Qwen3.8-27B (v3.1.2 + LoopCD-Hidden + Calibrated BF16 MTP + 1.76-Bit Bonsai Support) Bringing Inkling-2-Mini 's recurrent latent-depth + native MTP architectural benefits to frozen Qwen3.8-27B via a lightweight 62.8M -parameter (240 MB , 0.23% of 27B) gated workspace…",
+  "source_id": "latent-space",
+  "title": "sliderforthewin/Looped-Qwen3.8-27B · Hugging Face",
+  "top_terms": [
+    [
+      "tok",
+      51
+    ],
+    [
+      "gb",
+      26
+    ],
+    [
+      "bit",
+      25
+    ],
+    [
+      "looped",
+      22
+    ],
+    [
+      "loopcd",
+      18
+    ],
+    [
+      "bit looped",
+      15
+    ],
+    [
+      "v3.1",
+      14
+    ],
+    [
+      "mlx-serve",
+      13
+    ],
+    [
+      "bonsai",
+      10
+    ],
+    [
+      "caps",
+      10
+    ],
+    [
+      "qwen3.8",
+      10
+    ],
+    [
+      "base",
+      7
+    ],
+    [
+      "bf16",
+      7
+    ],
+    [
+      "mb",
+      7
+    ],
+    [
+      "mtp",
+      7
+    ],
+    [
+      "bonsai 1.76",
+      6
+    ],
+    [
+      "ckpt",
+      6
+    ],
+    [
+      "pp",
+      6
+    ],
+    [
+      "vllm",
+      6
+    ],
+    [
+      "direct",
+      5
+    ]
+  ],
+  "url": "https://huggingface.co/sliderforthewin/Looped-Qwen3.8-27B",
+  "url_canonical": "https://huggingface.co/sliderforthewin/Looped-Qwen3.8-27B",
+  "via_source_id": "latent-space"
+}

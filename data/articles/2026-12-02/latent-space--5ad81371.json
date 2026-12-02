@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--5ad81371",
+  "author": null,
+  "content_chars": 9361,
+  "content_sha256": "f82c6f37eea776c948cff06360dd2e19f8cedc2bd5a61bee2c7f414d111a7ccc",
+  "content_tokens": 2340,
+  "fetched_at": "2026-12-02T02:19:05Z",
+  "kind": "article",
+  "published_at": "2026-12-02T00:02:51+00:00",
+  "snippet": "Key takeaways - Trainium3SR pairs Trainium3 with a new SRAM-based chip that speeds AI inference. - On Trainium3 and Trainium3SR, Amazon’s new Ergo model generates up to 2,200 output tokens per second, nearly 5x Ergo’s already industry-leading standard speed. - Trainium4 delivers…",
+  "source_id": "latent-space",
+  "title": "Amazon’s Trainium3SR, Trainium4, Graviton5, and Nitro v7 Explained",
+  "top_terms": [
+    [
+      "amazon",
+      27
+    ],
+    [
+      "model",
+      15
+    ],
+    [
+      "trainium3",
+      15
+    ],
+    [
+      "chip",
+      12
+    ],
+    [
+      "data",
+      11
+    ],
+    [
+      "nitro",
+      11
+    ],
+    [
+      "trainium3sr",
+      11
+    ],
+    [
+      "inference",
+      10
+    ],
+    [
+      "memory",
+      10
+    ],
+    [
+      "trainium",
+      10
+    ],
+    [
+      "trainium4",
+      10
+    ],
+    [
+      "chips",
+      9
+    ],
+    [
+      "graviton",
+      9
+    ],
+    [
+      "ergo",
+      8
+    ],
+    [
+      "work",
+      8
+    ],
+    [
+      "compute",
+      7
+    ],
+    [
+      "customers",
+      7
+    ],
+    [
+      "graviton5",
+      7
+    ],
+    [
+      "on trainium3",
+      7
+    ],
+    [
+      "runs",
+      7
+    ]
+  ],
+  "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+  "url_canonical": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+  "via_source_id": "latent-space"
+}

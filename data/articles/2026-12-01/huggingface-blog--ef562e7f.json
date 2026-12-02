@@ -1,0 +1,98 @@
+{
+  "article_id": "huggingface-blog--ef562e7f",
+  "author": "Hugging Face Blog",
+  "content_chars": 10169,
+  "content_sha256": "a6286f77b0bd9e80ce32e98f4f799183ce4629173ff6228e4523cbd0ecb60648",
+  "content_tokens": 2542,
+  "fetched_at": "2026-12-02T02:16:12Z",
+  "kind": "article",
+  "published_at": "2026-12-01T15:50:26+00:00",
+  "snippet": "TL;DR: How much can we improve an AI agent without changing its model? We tested CUGA, our open-source agent, on the VAKRA benchmark using GPT-OSS-120B. Instead of changing the model, we improved the agent harness: how it selects tools, executes multi-step tasks, and produces…",
+  "source_id": "huggingface-blog",
+  "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+  "top_terms": [
+    [
+      "cuga",
+      30
+    ],
+    [
+      "model",
+      26
+    ],
+    [
+      "agent",
+      24
+    ],
+    [
+      "vakra",
+      21
+    ],
+    [
+      "answer",
+      18
+    ],
+    [
+      "tasks",
+      17
+    ],
+    [
+      "harness",
+      14
+    ],
+    [
+      "tool",
+      14
+    ],
+    [
+      "multihop",
+      12
+    ],
+    [
+      "the model",
+      12
+    ],
+    [
+      "tools",
+      11
+    ],
+    [
+      "the agent",
+      10
+    ],
+    [
+      "step",
+      9
+    ],
+    [
+      "capability",
+      8
+    ],
+    [
+      "configuration",
+      8
+    ],
+    [
+      "function",
+      8
+    ],
+    [
+      "multihop tasks",
+      8
+    ],
+    [
+      "scores",
+      8
+    ],
+    [
+      "the answer",
+      8
+    ],
+    [
+      "enterprise",
+      7
+    ]
+  ],
+  "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+  "url_canonical": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+  "via_source_id": null
+}

@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--b89c8879",
+  "author": null,
+  "content_chars": 15019,
+  "content_sha256": "57a3599f1ad27ed6e73f44aad39d0934275dabf5a5c9df46ccf41da5bd75ae74",
+  "content_tokens": 3754,
+  "fetched_at": "2026-12-02T02:19:08Z",
+  "kind": "article",
+  "published_at": "2026-12-02T00:02:51+00:00",
+  "snippet": "- Model creator: upstage - Original model: Solar 10.7B Instruct v1.0 This repo contains GGUF format model files for upstage's Solar 10.7B Instruct v1.0. These files were quantised using hardware kindly provided by Massed Compute. GGUF is a new format introduced by the llama.cpp…",
+  "source_id": "latent-space",
+  "title": "TheBloke/SOLAR-10.7B-Instruct-v1.0-GGUF · Hugging Face",
+  "top_terms": [
+    [
+      "solar-10.7",
+      31
+    ],
+    [
+      "gguf",
+      30
+    ],
+    [
+      "model",
+      27
+    ],
+    [
+      "gpu",
+      26
+    ],
+    [
+      "b-instruct-v1.0",
+      25
+    ],
+    [
+      "solar-10.7 b-instruct-v1.0",
+      25
+    ],
+    [
+      "gb",
+      24
+    ],
+    [
+      "q4",
+      16
+    ],
+    [
+      "download",
+      15
+    ],
+    [
+      "models",
+      13
+    ],
+    [
+      "acceleration",
+      12
+    ],
+    [
+      "llama-cpp-python",
+      12
+    ],
+    [
+      "quality",
+      12
+    ],
+    [
+      "install",
+      11
+    ],
+    [
+      "llama",
+      11
+    ],
+    [
+      "loss",
+      10
+    ],
+    [
+      "quality loss",
+      10
+    ],
+    [
+      "gpu acceleration",
+      9
+    ],
+    [
+      "hf",
+      9
+    ],
+    [
+      "please",
+      9
+    ]
+  ],
+  "url": "https://huggingface.co/TheBloke/SOLAR-10.7B-Instruct-v1.0-GGUF",
+  "url_canonical": "https://huggingface.co/TheBloke/SOLAR-10.7B-Instruct-v1.0-GGUF",
+  "via_source_id": "latent-space"
+}

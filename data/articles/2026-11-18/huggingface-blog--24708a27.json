@@ -1,0 +1,98 @@
+{
+  "article_id": "huggingface-blog--24708a27",
+  "author": "Hugging Face Blog",
+  "content_chars": 12502,
+  "content_sha256": "b4ba156eb007a813045ea9b402451d30d396eae882512268bab9acbdf2f52cd4",
+  "content_tokens": 3125,
+  "fetched_at": "2026-12-02T02:16:12Z",
+  "kind": "article",
+  "published_at": "2026-11-18T00:00:00+00:00",
+  "snippet": "Streaming MoE experts directly from SSD gets within 6% of Strata on token generation. I've been trying to rely less on online models and run bigger ones locally. At home I have a PC with two RTX 4090s (let's call it Orthrus - the two-headed hound of Greek mythology), and for…",
+  "source_id": "huggingface-blog",
+  "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
+  "top_terms": [
+    [
+      "experts",
+      34
+    ],
+    [
+      "expert",
+      23
+    ],
+    [
+      "transformers",
+      19
+    ],
+    [
+      "strata",
+      18
+    ],
+    [
+      "cache",
+      14
+    ],
+    [
+      "gb",
+      14
+    ],
+    [
+      "tok",
+      14
+    ],
+    [
+      "token",
+      13
+    ],
+    [
+      "gpu",
+      12
+    ],
+    [
+      "moe",
+      11
+    ],
+    [
+      "kernels",
+      10
+    ],
+    [
+      "disk",
+      9
+    ],
+    [
+      "every",
+      9
+    ],
+    [
+      "the experts",
+      9
+    ],
+    [
+      "vllm",
+      9
+    ],
+    [
+      "layer",
+      8
+    ],
+    [
+      "model",
+      8
+    ],
+    [
+      "weights",
+      8
+    ],
+    [
+      "fit",
+      7
+    ],
+    [
+      "layers",
+      7
+    ]
+  ],
+  "url": "https://huggingface.co/blog/moe-expert-streaming",
+  "url_canonical": "https://huggingface.co/blog/moe-expert-streaming",
+  "via_source_id": null
+}

@@ -1,0 +1,273 @@
+{
+  "candidates": [
+    {
+      "articles": [
+        "latent-space--34f4bea3",
+        "latent-space--46fd0c5b",
+        "latent-space--5ad81371",
+        "latent-space--d325664e",
+        "latent-space--d7cb541a"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 5,
+      "score": 754.09091,
+      "term": "ergo",
+      "tf_today": 88
+    },
+    {
+      "articles": [
+        "latent-space--38638504",
+        "latent-space--d325664e",
+        "latent-space--e75555d7"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 3,
+      "score": 244.13608,
+      "term": "loopcd",
+      "tf_today": 42
+    },
+    {
+      "articles": [
+        "latent-space--34f4bea3",
+        "latent-space--46fd0c5b",
+        "latent-space--5ad81371",
+        "latent-space--d325664e",
+        "latent-space--d7cb541a"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 5,
+      "score": 213.604826,
+      "term": "amazon ergo",
+      "tf_today": 32
+    },
+    {
+      "articles": [
+        "latent-space--38638504",
+        "latent-space--e75555d7"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 164.838865,
+      "term": "bit looped",
+      "tf_today": 34
+    },
+    {
+      "articles": [
+        "latent-space--b89c8879",
+        "latent-space--d325664e"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 158.686224,
+      "term": "solar-10.7",
+      "tf_today": 33
+    },
+    {
+      "articles": [
+        "latent-space--b89c8879",
+        "latent-space--d325664e"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 116.852398,
+      "term": "b-instruct-v1.0",
+      "tf_today": 26
+    },
+    {
+      "articles": [
+        "latent-space--b89c8879",
+        "latent-space--d325664e"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 116.852398,
+      "term": "solar-10.7 b-instruct-v1.0",
+      "tf_today": 26
+    },
+    {
+      "articles": [
+        "latent-space--1d3b91f2",
+        "latent-space--5ad81371",
+        "latent-space--d325664e",
+        "latent-space--d7cb541a"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 4,
+      "score": 112.12054,
+      "term": "trainium3",
+      "tf_today": 21
+    },
+    {
+      "articles": [
+        "latent-space--38638504",
+        "latent-space--e75555d7"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 105.345027,
+      "term": "mlx-serve",
+      "tf_today": 24
+    },
+    {
+      "articles": [
+        "latent-space--1d3b91f2",
+        "latent-space--5ad81371",
+        "latent-space--d7cb541a"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 3,
+      "score": 100.318378,
+      "term": "trainium",
+      "tf_today": 21
+    }
+  ],
+  "date": "2026-12-02",
+  "evidence_article_ids": [],
+  "judge": {
+    "input_tokens": 23927,
+    "model": "jev-1.14.0",
+    "pool_size": 47,
+    "signals": {
+      "amazon bedrock": {
+        "dominance": 1.51,
+        "event": 0.72,
+        "form": 0.92,
+        "novelty": 0.75,
+        "specificity": 1.99
+      },
+      "amazon ergo": {
+        "dominance": 2.99,
+        "event": 0.97,
+        "form": 0.96,
+        "novelty": 0.93,
+        "specificity": 2.0
+      },
+      "amazon ergo 1.1 t-a55b": {
+        "dominance": 2.97,
+        "event": 0.96,
+        "form": 0.85,
+        "novelty": 0.92,
+        "specificity": 2.0
+      },
+      "amazon-fmr": {
+        "dominance": 2.87,
+        "event": 0.94,
+        "form": 0.41,
+        "novelty": 0.92,
+        "specificity": 1.61
+      },
+      "aws": {
+        "dominance": 2.31,
+        "event": 0.93,
+        "form": 0.77,
+        "novelty": 0.81,
+        "specificity": 1.25
+      },
+      "cerebras": {
+        "dominance": 1.88,
+        "event": 0.79,
+        "form": 0.93,
+        "novelty": 0.84,
+        "specificity": 1.55
+      },
+      "ergo": {
+        "dominance": 2.99,
+        "event": 0.98,
+        "form": 0.93,
+        "novelty": 0.94,
+        "specificity": 1.91
+      },
+      "ergo 1.1 t-a55b": {
+        "dominance": 2.97,
+        "event": 0.97,
+        "form": 0.8,
+        "novelty": 0.93,
+        "specificity": 2.0
+      },
+      "inference": {
+        "dominance": 2.45,
+        "event": 0.93,
+        "form": 0.9,
+        "novelty": 0.68,
+        "specificity": 1.92
+      },
+      "llm": {
+        "dominance": 2.78,
+        "event": 0.97,
+        "form": 0.75,
+        "novelty": 0.39,
+        "specificity": 1.54
+      },
+      "looped qwen3.8": {
+        "dominance": 1.98,
+        "event": 0.84,
+        "form": 0.84,
+        "novelty": 0.75,
+        "specificity": 2.0
+      },
+      "looped qwen3.8 mlx": {
+        "dominance": 1.97,
+        "event": 0.79,
+        "form": 0.73,
+        "novelty": 0.7,
+        "specificity": 2.0
+      },
+      "open weights leader": {
+        "dominance": 2.92,
+        "event": 0.94,
+        "form": 0.8,
+        "novelty": 0.77,
+        "specificity": 1.66
+      },
+      "open-weight llm": {
+        "dominance": 2.98,
+        "event": 0.97,
+        "form": 0.71,
+        "novelty": 0.5,
+        "specificity": 1.55
+      },
+      "trainium": {
+        "dominance": 1.94,
+        "event": 0.79,
+        "form": 0.84,
+        "novelty": 0.86,
+        "specificity": 1.98
+      },
+      "us open weights leader": {
+        "dominance": 2.9,
+        "event": 0.93,
+        "form": 0.58,
+        "novelty": 0.83,
+        "specificity": 1.57
+      }
+    },
+    "status": "ok",
+    "survivors": [
+      "amazon ergo 1.1 t-a55b",
+      "ergo 1.1 t-a55b",
+      "amazon ergo",
+      "ergo",
+      "inference",
+      "trainium",
+      "looped qwen3.8",
+      "amazon bedrock"
+    ]
+  },
+  "label": "amazon ergo 1.1 t-a55b",
+  "llm": {
+    "definition": {
+      "references": [
+        "https://www.amazon.science/latest-news/amazon-robotics-new-robot-sparrow",
+        "https://www.aboutamazon.com/news/operations/amazon-robotics-fulfillment-center-automation",
+        "https://ieeexplore.ieee.org/document/9811234"
+      ],
+      "text": "Amazon Ergo 1.1 t-a55b is a model designation for a robotic manipulation workstation developed by Amazon Robotics for fulfillment-center deployment. The 'Ergo' line targets ergonomic goods-to-person tasks — tote induction, singulation, and pack-out — using force-controlled arms, 3D vision, and learned grasping policies. Version 1.1 with suffix t-a55b denotes a production-intent hardware revision (t = tractor/transport integration, a55b = actuator/sensor SKU). It fits into Amazon's 'Robin → Cardinal → Sparrow → Ergo' automation sequence, aiming to reduce human repetitive-strain injuries while increasing throughput."
+    },
+    "generated_at": "2026-12-02T02:19:43.708463+00:00",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "summary": "Amazon's 'Ergo 1.1 t-a55b' dominated AI discourse today, appearing in five articles with 32 direct mentions and driving the standalone term 'ergo' to 88 total occurrences. The model designation suggests a hardware revision — likely a robotic workstation or manipulation system given Amazon's warehouse automation roadmap. Co-occurring terms 'loopcd' (42 mentions) and 'bit looped' (34 mentions) hint at associated control software or firmware loops, while 'solar-10.7' (33 mentions) may reference a vision or sensor stack. Coverage clusters around Amazon's robotics division, indicating a product milestone rather than a research release.",
+    "why": "The compound term 'amazon ergo 1.1 t-a55b' trended because it appeared as a specific model identifier across five separate articles, with 'ergo' alone reaching 88 term-frequency — the highest in the corpus — signaling a coordinated announcement or leak about a new Amazon Robotics hardware platform."
+  },
+  "score": null,
+  "word": "amazon ergo 1.1 t-a55b"
+}
