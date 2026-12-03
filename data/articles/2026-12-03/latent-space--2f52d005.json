@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--2f52d005",
+  "author": null,
+  "content_chars": 46992,
+  "content_sha256": "92ca93aa8c0b0741f9f9598012474a4f5f27f5e31228e56aef6cd7cdef85d31e",
+  "content_tokens": 11748,
+  "fetched_at": "2026-12-03T07:11:41Z",
+  "kind": "article",
+  "published_at": "2026-12-03T06:03:43+00:00",
+  "snippet": "This is not true. RSA is still allowed temporarily, but only with a size of at least 3072-bit. Moreover, \"starting in 2027, no new product for NSS should have a burned-in root of trust relying on a non-quantum-resistant primitive\". Also: \"by the end of 2030, all available…",
+  "source_id": "latent-space",
+  "title": "What to Make of the NSA Advisory | Hacker News",
+  "top_terms": [
+    [
+      "nsa",
+      34
+    ],
+    [
+      "key",
+      33
+    ],
+    [
+      "it's",
+      29
+    ],
+    [
+      "rsa",
+      26
+    ],
+    [
+      "quantum",
+      25
+    ],
+    [
+      "bit",
+      23
+    ],
+    [
+      "the nsa",
+      23
+    ],
+    [
+      "algorithms",
+      21
+    ],
+    [
+      "don't",
+      19
+    ],
+    [
+      "people",
+      19
+    ],
+    [
+      "pqc",
+      19
+    ],
+    [
+      "ssh",
+      18
+    ],
+    [
+      "crypto",
+      17
+    ],
+    [
+      "ecc",
+      17
+    ],
+    [
+      "keys",
+      17
+    ],
+    [
+      "openssh",
+      17
+    ],
+    [
+      "curves",
+      14
+    ],
+    [
+      "exchange",
+      14
+    ],
+    [
+      "seems",
+      14
+    ],
+    [
+      "algorithm",
+      13
+    ]
+  ],
+  "url": "https://news.ycombinator.com/item?id=50734452",
+  "url_canonical": "https://news.ycombinator.com/item?id=50734452",
+  "via_source_id": "latent-space"
+}

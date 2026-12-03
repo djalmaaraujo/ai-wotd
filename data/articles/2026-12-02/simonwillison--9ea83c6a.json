@@ -1,0 +1,98 @@
+{
+  "article_id": "simonwillison--9ea83c6a",
+  "author": "Simon Willison",
+  "content_chars": 1458,
+  "content_sha256": "888d8c621c8b13b95a0b43bf1a4f38d3cb7488bdf25b39c636f1f91e1783f9f5",
+  "content_tokens": 364,
+  "fetched_at": "2026-12-03T07:11:30Z",
+  "kind": "article",
+  "published_at": "2026-12-02T20:09:05+00:00",
+  "snippet": "2nd December 2026 Several neat new features in today's Datasette alpha: - Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046. - You can now re-arrange the order in which columns are shown on the table in a way…",
+  "source_id": "simonwillison",
+  "title": "datasette 1.0a47",
+  "top_terms": [
+    [
+      "table",
+      6
+    ],
+    [
+      "datasette",
+      5
+    ],
+    [
+      "november",
+      4
+    ],
+    [
+      "november 2026",
+      4
+    ],
+    [
+      "rows",
+      4
+    ],
+    [
+      "column",
+      3
+    ],
+    [
+      "columns",
+      3
+    ],
+    [
+      "label",
+      3
+    ],
+    [
+      "name",
+      3
+    ],
+    [
+      "th",
+      3
+    ],
+    [
+      "th november",
+      3
+    ],
+    [
+      "th november 2026",
+      3
+    ],
+    [
+      "alpha",
+      2
+    ],
+    [
+      "first",
+      2
+    ],
+    [
+      "new column",
+      2
+    ],
+    [
+      "on the table",
+      2
+    ],
+    [
+      "ordering",
+      2
+    ],
+    [
+      "related",
+      2
+    ],
+    [
+      "related rows",
+      2
+    ],
+    [
+      "release",
+      2
+    ]
+  ],
+  "url": "https://simonwillison.net/2026/Dec/2/datasette/",
+  "url_canonical": "https://simonwillison.net/2026/Dec/2/datasette",
+  "via_source_id": null
+}

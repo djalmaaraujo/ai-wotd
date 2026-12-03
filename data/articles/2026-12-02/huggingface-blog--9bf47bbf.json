@@ -1,0 +1,98 @@
+{
+  "article_id": "huggingface-blog--9bf47bbf",
+  "author": "Hugging Face Blog",
+  "content_chars": 1691,
+  "content_sha256": "c44cdb697a18f764f35a3d0e07bd047e7cce9c5fe3c65c78b814a0d1614b972b",
+  "content_tokens": 422,
+  "fetched_at": "2026-12-03T07:08:39Z",
+  "kind": "article",
+  "published_at": "2026-12-02T00:00:00+00:00",
+  "snippet": "What happens when a voice agent gets your email or member ID wrong? Word Error Rate (WER) measures transcript similarity, treating every word as equal. However, not every word is equal. For critical entities like email addresses, commands, account identifiers, URLs, dates, file…",
+  "source_id": "huggingface-blog",
+  "title": "Voice Code Bench joins the Open ASR Leaderboard",
+  "top_terms": [
+    [
+      "voice",
+      5
+    ],
+    [
+      "word",
+      5
+    ],
+    [
+      "code",
+      4
+    ],
+    [
+      "entity",
+      4
+    ],
+    [
+      "entity match",
+      4
+    ],
+    [
+      "match",
+      4
+    ],
+    [
+      "bench",
+      3
+    ],
+    [
+      "code bench",
+      3
+    ],
+    [
+      "english",
+      3
+    ],
+    [
+      "error",
+      3
+    ],
+    [
+      "error rate",
+      3
+    ],
+    [
+      "exact",
+      3
+    ],
+    [
+      "leaderboard",
+      3
+    ],
+    [
+      "rate",
+      3
+    ],
+    [
+      "the exact",
+      3
+    ],
+    [
+      "transcript",
+      3
+    ],
+    [
+      "values",
+      3
+    ],
+    [
+      "voice code",
+      3
+    ],
+    [
+      "voice code bench",
+      3
+    ],
+    [
+      "wer",
+      3
+    ]
+  ],
+  "url": "https://huggingface.co/blog/voice-code-bench",
+  "url_canonical": "https://huggingface.co/blog/voice-code-bench",
+  "via_source_id": null
+}

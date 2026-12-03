@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--bdeedb72",
+  "author": null,
+  "content_chars": 5552,
+  "content_sha256": "6546a368bd1a80a0a0935de7dafbd6ad5b94365064df33ca5e397b71217af86d",
+  "content_tokens": 1388,
+  "fetched_at": "2026-12-03T07:11:41Z",
+  "kind": "article",
+  "published_at": "2026-12-03T06:03:43+00:00",
+  "snippet": "On November 30, Anthropic published four math papers about lattice-based cryptography, along with their Lean formalization. The main paper uncovers new strategies that may help tackle the lattice-based math problems that underpin widely used post-quantum cryptography algorithms…",
+  "source_id": "latent-space",
+  "title": "Post-quantum cryptography is still safe | Cloudflare Blog",
+  "top_terms": [
+    [
+      "cryptography",
+      12
+    ],
+    [
+      "quantum",
+      11
+    ],
+    [
+      "research",
+      11
+    ],
+    [
+      "security",
+      9
+    ],
+    [
+      "ml-dsa",
+      8
+    ],
+    [
+      "problems",
+      7
+    ],
+    [
+      "attacks",
+      6
+    ],
+    [
+      "ml-kem",
+      6
+    ],
+    [
+      "post-quantum",
+      6
+    ],
+    [
+      "ai-assisted",
+      5
+    ],
+    [
+      "algorithms",
+      4
+    ],
+    [
+      "math",
+      4
+    ],
+    [
+      "paper",
+      4
+    ],
+    [
+      "post-quantum cryptography",
+      4
+    ],
+    [
+      "ai-assisted research",
+      3
+    ],
+    [
+      "anthropic",
+      3
+    ],
+    [
+      "anthropic's",
+      3
+    ],
+    [
+      "break",
+      3
+    ],
+    [
+      "classical",
+      3
+    ],
+    [
+      "cloudflare",
+      3
+    ]
+  ],
+  "url": "https://blog.cloudflare.com/pq-is-still-safe",
+  "url_canonical": "https://blog.cloudflare.com/pq-is-still-safe",
+  "via_source_id": "latent-space"
+}

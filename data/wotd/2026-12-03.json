@@ -1,0 +1,263 @@
+{
+  "candidates": [
+    {
+      "articles": [
+        "latent-space--0d23d3a5",
+        "latent-space--20cfc3ad",
+        "latent-space--5c194108",
+        "latent-space--7ce92c01"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 4,
+      "score": 759.998357,
+      "term": "retrieved",
+      "tf_today": 108
+    },
+    {
+      "articles": [
+        "latent-space--036dfa69",
+        "latent-space--0d23d3a5",
+        "latent-space--20cfc3ad",
+        "latent-space--2f52d005",
+        "latent-space--5c194108",
+        "latent-space--7ce92c01",
+        "latent-space--f4144278",
+        "latent-space--f9a0607c"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 8,
+      "score": 746.365411,
+      "term": "nist",
+      "tf_today": 84
+    },
+    {
+      "articles": [
+        "latent-space--0d23d3a5",
+        "latent-space--20cfc3ad"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 555.927307,
+      "term": "aes",
+      "tf_today": 97
+    },
+    {
+      "articles": [
+        "latent-space--036dfa69",
+        "latent-space--0d23d3a5",
+        "latent-space--20cfc3ad",
+        "latent-space--2f52d005",
+        "latent-space--59d054c7",
+        "latent-space--5c194108",
+        "latent-space--7ce92c01",
+        "latent-space--bdeedb72",
+        "latent-space--f4144278",
+        "latent-space--f9a0607c"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 10,
+      "score": 509.42446,
+      "term": "cryptographic",
+      "tf_today": 56
+    },
+    {
+      "articles": [
+        "latent-space--0d23d3a5",
+        "latent-space--20cfc3ad",
+        "latent-space--7ce92c01"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 3,
+      "score": 505.666967,
+      "term": "archived",
+      "tf_today": 83
+    },
+    {
+      "articles": [
+        "latent-space--036dfa69",
+        "latent-space--0d23d3a5",
+        "latent-space--20cfc3ad",
+        "latent-space--2f52d005",
+        "latent-space--f4144278"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 5,
+      "score": 417.420824,
+      "term": "nsa",
+      "tf_today": 62
+    },
+    {
+      "articles": [
+        "latent-space--0d23d3a5",
+        "latent-space--2f52d005"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 366.432715,
+      "term": "sha-512",
+      "tf_today": 69
+    },
+    {
+      "articles": [
+        "latent-space--0d23d3a5",
+        "latent-space--20cfc3ad",
+        "latent-space--7ce92c01"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 3,
+      "score": 360.263247,
+      "term": "archived from",
+      "tf_today": 63
+    },
+    {
+      "articles": [
+        "latent-space--0d23d3a5",
+        "latent-space--20cfc3ad",
+        "latent-space--7ce92c01"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 3,
+      "score": 360.263247,
+      "term": "archived from the",
+      "tf_today": 63
+    },
+    {
+      "articles": [
+        "latent-space--036dfa69",
+        "latent-space--0d23d3a5",
+        "latent-space--20cfc3ad",
+        "latent-space--2f52d005",
+        "latent-space--5c194108",
+        "latent-space--7ce92c01",
+        "latent-space--bdeedb72",
+        "latent-space--f4144278",
+        "latent-space--f9a0607c",
+        "simonwillison--04e1c975"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 10,
+      "score": 334.221486,
+      "term": "post-quantum",
+      "tf_today": 40
+    }
+  ],
+  "date": "2026-12-03",
+  "evidence_article_ids": [],
+  "judge": {
+    "input_tokens": 26132,
+    "model": "jev-1.14.0",
+    "pool_size": 51,
+    "signals": {
+      "advisory": {
+        "dominance": 2.95,
+        "event": 0.87,
+        "form": 0.81,
+        "novelty": 0.78,
+        "specificity": 0.04
+      },
+      "anthropic": {
+        "dominance": 2.84,
+        "event": 0.66,
+        "form": 0.91,
+        "novelty": 0.58,
+        "specificity": 1.09
+      },
+      "crypto": {
+        "dominance": 2.98,
+        "event": 0.95,
+        "form": 0.79,
+        "novelty": 0.84,
+        "specificity": 0.11
+      },
+      "cryptographic": {
+        "dominance": 2.99,
+        "event": 0.95,
+        "form": 0.58,
+        "novelty": 0.84,
+        "specificity": 0.1
+      },
+      "cryptography": {
+        "dominance": 2.99,
+        "event": 0.97,
+        "form": 0.94,
+        "novelty": 0.85,
+        "specificity": 0.09
+      },
+      "cryptology": {
+        "dominance": 2.96,
+        "event": 0.96,
+        "form": 0.83,
+        "novelty": 0.8,
+        "specificity": 0.07
+      },
+      "encryption standard": {
+        "dominance": 2.82,
+        "event": 0.87,
+        "form": 0.78,
+        "novelty": 0.83,
+        "specificity": 0.03
+      },
+      "findings": {
+        "dominance": 2.8,
+        "event": 0.9,
+        "form": 0.78,
+        "novelty": 0.61,
+        "specificity": 0.57
+      },
+      "lattice cryptography": {
+        "dominance": 2.9,
+        "event": 0.88,
+        "form": 0.95,
+        "novelty": 0.81,
+        "specificity": 0.39
+      },
+      "lattices": {
+        "dominance": 2.81,
+        "event": 0.87,
+        "form": 0.81,
+        "novelty": 0.8,
+        "specificity": 1.2
+      },
+      "move": {
+        "dominance": 2.87,
+        "event": 0.92,
+        "form": 0.65,
+        "novelty": 0.64,
+        "specificity": 0.15
+      },
+      "nsa advisory": {
+        "dominance": 2.99,
+        "event": 0.88,
+        "form": 0.8,
+        "novelty": 0.82,
+        "specificity": 0.09
+      },
+      "post-quantum cryptography": {
+        "dominance": 2.99,
+        "event": 0.96,
+        "form": 0.96,
+        "novelty": 0.85,
+        "specificity": 0.16
+      },
+      "pqc": {
+        "dominance": 2.97,
+        "event": 0.94,
+        "form": 0.73,
+        "novelty": 0.85,
+        "specificity": 0.38
+      },
+      "quantum": {
+        "dominance": 2.99,
+        "event": 0.95,
+        "form": 0.88,
+        "novelty": 0.85,
+        "specificity": 0.29
+      }
+    },
+    "status": "ok",
+    "survivors": []
+  },
+  "score": 0.0,
+  "status": "quiet_day",
+  "word": null
+}

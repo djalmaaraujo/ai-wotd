@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--f9a0607c",
+  "author": null,
+  "content_chars": 4713,
+  "content_sha256": "acbc23beccbe01e9aa4c958d5133aac8cf574109c72955a355e714c5da09a32c",
+  "content_tokens": 1178,
+  "fetched_at": "2026-12-03T07:11:40Z",
+  "kind": "article",
+  "published_at": "2026-12-03T06:03:43+00:00",
+  "snippet": "On November 16th, Anthropic shared with several of us a collection of mathematical results about lattice cryptography, a leading category of “post-quantum” cryptography (PQC) — the term for cryptosystems meant to be secure against attacks by future quantum computers. We welcome…",
+  "source_id": "latent-space",
+  "title": "Initial Assessment of Anthropic’s Findings on Lattice Cryptography — CIRG",
+  "top_terms": [
+    [
+      "attack",
+      10
+    ],
+    [
+      "standards",
+      9
+    ],
+    [
+      "anthropic",
+      7
+    ],
+    [
+      "lattices",
+      7
+    ],
+    [
+      "nist",
+      7
+    ],
+    [
+      "quantum",
+      7
+    ],
+    [
+      "systems",
+      7
+    ],
+    [
+      "attacks",
+      6
+    ],
+    [
+      "cryptography",
+      5
+    ],
+    [
+      "far",
+      5
+    ],
+    [
+      "security",
+      5
+    ],
+    [
+      "asymptotic",
+      4
+    ],
+    [
+      "cost",
+      4
+    ],
+    [
+      "cryptosystems",
+      4
+    ],
+    [
+      "findings",
+      4
+    ],
+    [
+      "recommend",
+      4
+    ],
+    [
+      "structured",
+      4
+    ],
+    [
+      "unstructured",
+      4
+    ],
+    [
+      "attacks on",
+      3
+    ],
+    [
+      "based",
+      3
+    ]
+  ],
+  "url": "https://cirg.org/statements/1",
+  "url_canonical": "https://cirg.org/statements/1",
+  "via_source_id": "latent-space"
+}

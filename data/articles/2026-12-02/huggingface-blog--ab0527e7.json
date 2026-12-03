@@ -1,0 +1,98 @@
+{
+  "article_id": "huggingface-blog--ab0527e7",
+  "author": "Hugging Face Blog",
+  "content_chars": 14997,
+  "content_sha256": "9162d769ef0ee76f99d1b84f9ded84a79ac775884a0eb4295d0160e3bfcc75e6",
+  "content_tokens": 3749,
+  "fetched_at": "2026-12-03T07:08:39Z",
+  "kind": "article",
+  "published_at": "2026-12-02T15:06:47+00:00",
+  "snippet": "Most existing voice agent benchmarks, including the original release of EVA-Bench [1], evaluate agents in English [2][3]. Enterprise voice agents, however, frequently serve callers in many languages, where they face challenges that never arise in English. An agent may confuse a…",
+  "source_id": "huggingface-blog",
+  "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+  "top_terms": [
+    [
+      "english",
+      43
+    ],
+    [
+      "languages",
+      26
+    ],
+    [
+      "language",
+      25
+    ],
+    [
+      "agent",
+      22
+    ],
+    [
+      "pass",
+      17
+    ],
+    [
+      "systems",
+      17
+    ],
+    [
+      "system",
+      16
+    ],
+    [
+      "agents",
+      12
+    ],
+    [
+      "hindi",
+      12
+    ],
+    [
+      "voice",
+      12
+    ],
+    [
+      "every",
+      11
+    ],
+    [
+      "scenarios",
+      11
+    ],
+    [
+      "conversation",
+      10
+    ],
+    [
+      "korean",
+      10
+    ],
+    [
+      "the agent",
+      10
+    ],
+    [
+      "average",
+      9
+    ],
+    [
+      "caller",
+      9
+    ],
+    [
+      "in english",
+      9
+    ],
+    [
+      "japanese",
+      9
+    ],
+    [
+      "letter",
+      9
+    ]
+  ],
+  "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+  "url_canonical": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+  "via_source_id": null
+}

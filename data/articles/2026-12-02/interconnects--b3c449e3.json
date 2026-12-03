@@ -1,0 +1,98 @@
+{
+  "article_id": "interconnects--b3c449e3",
+  "author": null,
+  "content_chars": 12593,
+  "content_sha256": "97c54e3e159516aa75b437b346deac0521d94b4983822fbe5142db20511c48b0",
+  "content_tokens": 3148,
+  "fetched_at": "2026-12-03T07:11:36Z",
+  "kind": "article",
+  "published_at": "2026-12-02T19:56:47+00:00",
+  "snippet": "In recent months, we’ve made substantial progress on reducing the effectiveness of distillation attacks on Claude using new methods, as we outline in this blog. Early evidence suggests that these methods have reduced the amount of data harvested by distillers by around 90 to…",
+  "source_id": "interconnects",
+  "title": "Strengthening our defenses against distillation attacks \\ Anthropic",
+  "top_terms": [
+    [
+      "claude",
+      35
+    ],
+    [
+      "distillation",
+      28
+    ],
+    [
+      "reasoning",
+      22
+    ],
+    [
+      "model",
+      20
+    ],
+    [
+      "distillers",
+      17
+    ],
+    [
+      "models",
+      16
+    ],
+    [
+      "safeguards",
+      16
+    ],
+    [
+      "defenses",
+      12
+    ],
+    [
+      "accounts",
+      9
+    ],
+    [
+      "methods",
+      9
+    ],
+    [
+      "requests",
+      9
+    ],
+    [
+      "attacks",
+      8
+    ],
+    [
+      "extract",
+      8
+    ],
+    [
+      "to extract",
+      8
+    ],
+    [
+      "transcripts",
+      8
+    ],
+    [
+      "attempts",
+      7
+    ],
+    [
+      "measures",
+      7
+    ],
+    [
+      "our defenses",
+      7
+    ],
+    [
+      "users",
+      7
+    ],
+    [
+      "us",
+      6
+    ]
+  ],
+  "url": "https://www.anthropic.com/news/distillation-defenses",
+  "url_canonical": "https://www.anthropic.com/news/distillation-defenses",
+  "via_source_id": "interconnects"
+}
