@@ -1,0 +1,98 @@
+{
+  "article_id": "openai-blog--17367a8e",
+  "author": "OpenAI Blog",
+  "content_chars": 9180,
+  "content_sha256": "e385f4e79aa10dd1f5be4ca5f8992bccb6721c60869193237114948d8f2384cb",
+  "content_tokens": 2295,
+  "fetched_at": "2026-12-04T14:46:15Z",
+  "kind": "article",
+  "published_at": "2026-12-03T12:00:00+00:00",
+  "snippet": "We cannot claim progress in alignment without being able to measure it. This means understanding how much we can trust a model to behave as intended across every situation it might encounter. It is not possible to test this exhaustively—to put the model in every possible…",
+  "source_id": "openai-blog",
+  "title": "How we measure alignment",
+  "top_terms": [
+    [
+      "models",
+      23
+    ],
+    [
+      "model",
+      19
+    ],
+    [
+      "deployment",
+      13
+    ],
+    [
+      "failures",
+      11
+    ],
+    [
+      "behavior",
+      10
+    ],
+    [
+      "evals",
+      10
+    ],
+    [
+      "tasks",
+      10
+    ],
+    [
+      "whether",
+      9
+    ],
+    [
+      "environments",
+      8
+    ],
+    [
+      "eval",
+      8
+    ],
+    [
+      "production",
+      8
+    ],
+    [
+      "alignment",
+      7
+    ],
+    [
+      "static",
+      7
+    ],
+    [
+      "training",
+      7
+    ],
+    [
+      "across",
+      6
+    ],
+    [
+      "agents",
+      6
+    ],
+    [
+      "better",
+      6
+    ],
+    [
+      "evidence",
+      6
+    ],
+    [
+      "misalignment",
+      6
+    ],
+    [
+      "internal",
+      5
+    ]
+  ],
+  "url": "https://openai.com/index/how-we-measure-alignment",
+  "url_canonical": "https://openai.com/index/how-we-measure-alignment",
+  "via_source_id": null
+}

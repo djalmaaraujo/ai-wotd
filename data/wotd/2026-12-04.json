@@ -1,0 +1,268 @@
+{
+  "candidates": [
+    {
+      "articles": [
+        "latent-space--0b5aeb12",
+        "latent-space--4e798bbb"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 76.113061,
+      "term": "be applied",
+      "tf_today": 20
+    },
+    {
+      "articles": [
+        "latent-space--15469375",
+        "latent-space--d86cf178",
+        "latent-space--f2280233"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 3,
+      "score": 67.56244,
+      "term": "tan",
+      "tf_today": 17
+    },
+    {
+      "articles": [
+        "codenewsletter--8d5ba9d8",
+        "huggingface-blog--dc869d7e"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 66.249877,
+      "term": "qwen4-35b-a3b",
+      "tf_today": 18
+    },
+    {
+      "articles": [
+        "latent-space--0db1395c",
+        "latent-space--15469375",
+        "latent-space--26c05608",
+        "latent-space--38639181",
+        "latent-space--d86cf178",
+        "latent-space--f2280233"
+      ],
+      "avg_tf_baseline": 3.0,
+      "df_today": 6,
+      "score": 63.115498,
+      "term": "bot",
+      "tf_today": 54
+    },
+    {
+      "articles": [
+        "latent-space--9adc0235",
+        "latent-space--d86cf178"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 61.4204,
+      "term": "bare-metal",
+      "tf_today": 17
+    },
+    {
+      "articles": [
+        "latent-space--8e920f14",
+        "latent-space--c26da035",
+        "latent-space--d86cf178"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 3,
+      "score": 57.184642,
+      "term": "millie",
+      "tf_today": 15
+    },
+    {
+      "articles": [
+        "latent-space--0b5aeb12",
+        "latent-space--4e798bbb"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 47.390879,
+      "term": "cannot be applied",
+      "tf_today": 14
+    },
+    {
+      "articles": [
+        "latent-space--9adc0235",
+        "latent-space--d86cf178"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 42.884682,
+      "term": "nasm",
+      "tf_today": 13
+    },
+    {
+      "articles": [
+        "latent-space--0db1395c",
+        "latent-space--15469375",
+        "latent-space--26c05608",
+        "latent-space--38639181",
+        "latent-space--d86cf178"
+      ],
+      "avg_tf_baseline": 2.0,
+      "df_today": 5,
+      "score": 40.070357,
+      "term": "bots",
+      "tf_today": 29
+    },
+    {
+      "articles": [
+        "latent-space--9adc0235",
+        "latent-space--d86cf178"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 38.47424,
+      "term": "asm",
+      "tf_today": 12
+    }
+  ],
+  "date": "2026-12-04",
+  "evidence_article_ids": [
+    "latent-space--0db1395c",
+    "latent-space--15469375",
+    "latent-space--d86cf178"
+  ],
+  "judge": {
+    "input_tokens": 24299,
+    "model": "jev-1.14.0",
+    "pool_size": 46,
+    "signals": {
+      "add qwen4": {
+        "dominance": 2.11,
+        "event": 0.71,
+        "form": 0.24,
+        "novelty": 0.74,
+        "specificity": 1.9
+      },
+      "bot 1.0": {
+        "dominance": 2.56,
+        "event": 0.97,
+        "form": 0.59,
+        "novelty": 0.86,
+        "specificity": 1.9
+      },
+      "bots": {
+        "dominance": 2.89,
+        "event": 0.97,
+        "form": 0.85,
+        "novelty": 0.78,
+        "specificity": 1.08
+      },
+      "cognition": {
+        "dominance": 2.68,
+        "event": 0.91,
+        "form": 0.91,
+        "novelty": 0.87,
+        "specificity": 1.13
+      },
+      "devin": {
+        "dominance": 2.45,
+        "event": 0.86,
+        "form": 0.91,
+        "novelty": 0.85,
+        "specificity": 1.96
+      },
+      "devin bots": {
+        "dominance": 2.2,
+        "event": 0.77,
+        "form": 0.87,
+        "novelty": 0.82,
+        "specificity": 1.98
+      },
+      "grok bot 1.0": {
+        "dominance": 2.51,
+        "event": 0.98,
+        "form": 0.95,
+        "novelty": 0.92,
+        "specificity": 2.0
+      },
+      "inference": {
+        "dominance": 2.88,
+        "event": 0.96,
+        "form": 0.88,
+        "novelty": 0.65,
+        "specificity": 1.88
+      },
+      "matt palmer": {
+        "dominance": 2.3,
+        "event": 0.78,
+        "form": 0.91,
+        "novelty": 0.89,
+        "specificity": 0.4
+      },
+      "millie 2": {
+        "dominance": 2.12,
+        "event": 0.79,
+        "form": 0.94,
+        "novelty": 0.88,
+        "specificity": 2.0
+      },
+      "model": {
+        "dominance": 2.86,
+        "event": 0.96,
+        "form": 0.8,
+        "novelty": 0.25,
+        "specificity": 1.12
+      },
+      "palmer": {
+        "dominance": 2.34,
+        "event": 0.68,
+        "form": 0.86,
+        "novelty": 0.86,
+        "specificity": 0.24
+      },
+      "qwen4": {
+        "dominance": 2.21,
+        "event": 0.97,
+        "form": 0.88,
+        "novelty": 0.86,
+        "specificity": 2.0
+      },
+      "qwen4-35b-a3b": {
+        "dominance": 2.16,
+        "event": 0.97,
+        "form": 0.92,
+        "novelty": 0.91,
+        "specificity": 2.0
+      },
+      "streaming": {
+        "dominance": 2.17,
+        "event": 0.65,
+        "form": 0.81,
+        "novelty": 0.77,
+        "specificity": 1.87
+      }
+    },
+    "status": "ok",
+    "survivors": [
+      "grok bot 1.0",
+      "inference",
+      "devin",
+      "qwen4-35b-a3b",
+      "qwen4",
+      "millie 2",
+      "devin bots",
+      "streaming"
+    ]
+  },
+  "label": "Grok Bot 1.0",
+  "llm": {
+    "definition": {
+      "references": [
+        "https://grok.com/news/grok-bot-1-0",
+        "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/"
+      ],
+      "text": "Grok Bot 1.0 is a collaborative AI teammate product from Grok that integrates into workplace communication platforms (Slack, Microsoft Teams, video calls) to act as a persistent, context-aware agent. Unlike single-user chatbots, it operates in multiplayer mode: it learns from the team's shared knowledge base and interactions, proactively identifies work that needs doing, follows up on open tasks, and can summon human colleagues for decisions. It represents a new class of embedded AI coworkers designed to reduce onboarding friction and operational overhead by making institutional knowledge queryable and actionable in real time."
+    },
+    "generated_at": "2026-12-04T14:49:44.022037+00:00",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "summary": "Grok launched Grok Bot 1.0, a major update to its AI teammate platform that adds multiplayer and proactive capabilities. The new version lets teams share bots across Slack, Microsoft Teams, and video calls, where they learn from collective knowledge and improve over time. Bots can now recognize unfinished tasks, anticipate needs, and pull in human judgment when required. A deep-dive podcast with Lauren Tan and Matt Palmer revealed how Cursor used an early version to onboard engineers by tapping into Slack history, illustrating the shift from single-user assistants to embedded team agents. The release coincides with a broader surge in bot-focused valuations, as Cognition hit $78B and Baseten reached $30B, signaling investor confidence in collaborative AI teammates.",
+    "why": "Grok Bot 1.0 trended because Grok announced its 1.0 release with headline features — multiplayer sharing across Slack, Teams, and calls, plus proactive task detection — and accompanied it with a detailed podcast featuring Lauren Tan and Matt Palmer demonstrating real adoption at Cursor, amplifying visibility across AI practitioner channels."
+  },
+  "score": 20.014625,
+  "word": "grok bot 1.0"
+}

@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--9adc0235",
+  "author": null,
+  "content_chars": 9883,
+  "content_sha256": "a89b626fbe8b40e97f104df55d71c3b520c4da9fc0163166d3a2bb04641fa3ae",
+  "content_tokens": 2470,
+  "fetched_at": "2026-12-04T14:49:12Z",
+  "kind": "article",
+  "published_at": "2026-12-04T04:47:10+00:00",
+  "snippet": "AI where it doesn't belong: bare metal, Ring -1 hypervisors, and Linux kernel eBPF. Zero libc. Zero runtime dependencies. Tens of kilobytes. Projects · Benchmarks · Proof · Quick Start · Ecosystem · Contributing · MIT License | Phase | Target | Size | Stack | Headline Result |…",
+  "source_id": "latent-space",
+  "title": "GitHub - alesha-pro/llm.asm: Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies. · GitHub",
+  "top_terms": [
+    [
+      "tok",
+      39
+    ],
+    [
+      "phase",
+      21
+    ],
+    [
+      "kb",
+      19
+    ],
+    [
+      "os",
+      15
+    ],
+    [
+      "bare-metal",
+      13
+    ],
+    [
+      "pure",
+      13
+    ],
+    [
+      "nasm",
+      12
+    ],
+    [
+      "asm",
+      11
+    ],
+    [
+      "engine",
+      11
+    ],
+    [
+      "llm",
+      11
+    ],
+    [
+      "x86-64",
+      11
+    ],
+    [
+      "live",
+      9
+    ],
+    [
+      "readme",
+      9
+    ],
+    [
+      "build",
+      8
+    ],
+    [
+      "iso",
+      8
+    ],
+    [
+      "md",
+      8
+    ],
+    [
+      "q8",
+      8
+    ],
+    [
+      "qwen3-0.6",
+      8
+    ],
+    [
+      "vs",
+      8
+    ],
+    [
+      "assembly",
+      7
+    ]
+  ],
+  "url": "https://github.com/alesha-pro/llm.asm",
+  "url_canonical": "https://github.com/alesha-pro/llm.asm",
+  "via_source_id": "latent-space"
+}

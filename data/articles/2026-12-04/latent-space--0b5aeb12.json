@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--0b5aeb12",
+  "author": null,
+  "content_chars": 2743,
+  "content_sha256": "e3ab355615eb243f4f5b6655706e0f394b25e73c287ee1b00fc548805ee7d666",
+  "content_tokens": 685,
+  "fetched_at": "2026-12-04T14:49:14Z",
+  "kind": "article",
+  "published_at": "2026-12-04T04:47:10+00:00",
+  "snippet": "Conversation …n EXL3 pack, in whole 128-column FF bands An EXL3 pack's CPU lane split each expert in at most two column parts (NH = min(2, nodes)) and ignored DS4_COPY_NUMA, which only the RAM-copy path (mw00#463) read. On a host with more than two NUMA nodes (EPYC in NPS4, 3-4…",
+  "source_id": "latent-space",
+  "title": "DeepSeek EXL3: DS4_COPY_NUMA sets the CPU lane's NUMA parts (up to 4, uneven 128-column FF bands) by m-christen · Pull Request #1504 · mw00/project-maya · GitHub",
+  "top_terms": [
+    [
+      "applied",
+      11
+    ],
+    [
+      "be applied",
+      10
+    ],
+    [
+      "ds4",
+      8
+    ],
+    [
+      "ff",
+      8
+    ],
+    [
+      "bands",
+      7
+    ],
+    [
+      "cannot be applied",
+      7
+    ],
+    [
+      "numa",
+      7
+    ],
+    [
+      "parts",
+      7
+    ],
+    [
+      "suggestion",
+      7
+    ],
+    [
+      "suggestions",
+      7
+    ],
+    [
+      "copy",
+      6
+    ],
+    [
+      "nh",
+      6
+    ],
+    [
+      "suggestions cannot",
+      6
+    ],
+    [
+      "suggestions cannot be",
+      6
+    ],
+    [
+      "column",
+      5
+    ],
+    [
+      "two",
+      5
+    ],
+    [
+      "cpu",
+      4
+    ],
+    [
+      "exl3",
+      4
+    ],
+    [
+      "this suggestion",
+      4
+    ],
+    [
+      "applied while",
+      3
+    ]
+  ],
+  "url": "https://github.com/mw00/project-maya/pull/1504",
+  "url_canonical": "https://github.com/mw00/project-maya/pull/1504",
+  "via_source_id": "latent-space"
+}

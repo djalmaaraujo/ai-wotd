@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--4e798bbb",
+  "author": null,
+  "content_chars": 11521,
+  "content_sha256": "52075477d3ff0519c3c64173835043c96a42e6cb7da3ce16b62d36e8a01f229c",
+  "content_tokens": 2880,
+  "fetched_at": "2026-12-04T14:49:15Z",
+  "kind": "article",
+  "published_at": "2026-12-04T04:47:10+00:00",
+  "snippet": "Conversation This was referenced Dec 3, 2026 Dankpaws pushed a commit to Dankpaws/DankAttn that referenced this pull request Dec 3, 2026 … Metal) transformers merged Qwen4 (huggingface/transformers#51678, e5f7ee3). qwen4_moe is qwen4_exp under a new name (every compute class…",
+  "source_id": "latent-space",
+  "title": "Add qwen4 by vasqu · Pull Request #51678 · huggingface/transformers · GitHub",
+  "top_terms": [
+    [
+      "qwen4",
+      50
+    ],
+    [
+      "moe",
+      31
+    ],
+    [
+      "transformers",
+      22
+    ],
+    [
+      "exp",
+      17
+    ],
+    [
+      "mlx-vlm",
+      16
+    ],
+    [
+      "model",
+      16
+    ],
+    [
+      "tests",
+      14
+    ],
+    [
+      "config",
+      12
+    ],
+    [
+      "mlx",
+      12
+    ],
+    [
+      "mlx-lm",
+      12
+    ],
+    [
+      "applied",
+      11
+    ],
+    [
+      "tokenizer",
+      11
+    ],
+    [
+      "be applied",
+      10
+    ],
+    [
+      "py",
+      10
+    ],
+    [
+      "type",
+      10
+    ],
+    [
+      "code",
+      9
+    ],
+    [
+      "gate",
+      9
+    ],
+    [
+      "json",
+      9
+    ],
+    [
+      "dense",
+      8
+    ],
+    [
+      "pull",
+      8
+    ]
+  ],
+  "url": "https://github.com/huggingface/transformers/pull/51678",
+  "url_canonical": "https://github.com/huggingface/transformers/pull/51678",
+  "via_source_id": "latent-space"
+}

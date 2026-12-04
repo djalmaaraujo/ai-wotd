@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--c26da035",
+  "author": null,
+  "content_chars": 3164,
+  "content_sha256": "f9e7ed0578cf58bee8eea8e82ca87d8b8cf64f123f6f89e952aa7c38427bfb52",
+  "content_tokens": 791,
+  "fetched_at": "2026-12-04T14:49:13Z",
+  "kind": "article",
+  "published_at": "2026-12-04T04:47:10+00:00",
+  "snippet": "Millie Runtime is LLMs For All's inference runtime, built on llama.cpp. It uses expert streaming and attention streaming to run models whose weights and attention cache exceed available memory. The Millie 2 paper describes both methods. The runtime also uses custom quantization…",
+  "source_id": "latent-space",
+  "title": "GitHub - llmsforall/millie-runtime · GitHub",
+  "top_terms": [
+    [
+      "millie",
+      9
+    ],
+    [
+      "runtime",
+      8
+    ],
+    [
+      "download",
+      6
+    ],
+    [
+      "model",
+      5
+    ],
+    [
+      "server",
+      5
+    ],
+    [
+      "cli",
+      4
+    ],
+    [
+      "directory",
+      4
+    ],
+    [
+      "gguf",
+      4
+    ],
+    [
+      "millie 2",
+      4
+    ],
+    [
+      "millie-1.1",
+      4
+    ],
+    [
+      "millie-2-q3",
+      4
+    ],
+    [
+      "models",
+      4
+    ],
+    [
+      "path",
+      4
+    ],
+    [
+      "run",
+      4
+    ],
+    [
+      "ternary",
+      4
+    ],
+    [
+      "the server",
+      4
+    ],
+    [
+      "uses",
+      4
+    ],
+    [
+      "attention",
+      3
+    ],
+    [
+      "build",
+      3
+    ],
+    [
+      "face",
+      3
+    ]
+  ],
+  "url": "https://github.com/llmsforall/millie-runtime",
+  "url_canonical": "https://github.com/llmsforall/millie-runtime",
+  "via_source_id": "latent-space"
+}

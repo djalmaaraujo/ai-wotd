@@ -1,0 +1,98 @@
+{
+  "article_id": "huggingface-blog--dc869d7e",
+  "author": "Hugging Face Blog",
+  "content_chars": 13424,
+  "content_sha256": "56292e75dc0eacdd46a2f940e5b15be1992d7c5128613aae6146c2acfc406429",
+  "content_tokens": 3356,
+  "fetched_at": "2026-12-04T14:46:16Z",
+  "kind": "article",
+  "published_at": "2026-12-04T00:00:00+00:00",
+  "snippet": "Qwen4-35B-A3B by the Alibaba Qwen Team is out on Hugging Face! Following the architectural preview in Qwen3.8-Flash-Next, Qwen4-35B-A3B brings Qwen's full next-generation hybrid design into production. It is a natively multimodal Mixture-of-Experts (MoE) model with ~35B main…",
+  "source_id": "huggingface-blog",
+  "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+  "top_terms": [
+    [
+      "model",
+      37
+    ],
+    [
+      "tokens",
+      21
+    ],
+    [
+      "true",
+      20
+    ],
+    [
+      "qwen4-35b-a3b",
+      17
+    ],
+    [
+      "llama",
+      16
+    ],
+    [
+      "processor",
+      16
+    ],
+    [
+      "messages",
+      14
+    ],
+    [
+      "inputs",
+      13
+    ],
+    [
+      "outputs",
+      13
+    ],
+    [
+      "qwen",
+      13
+    ],
+    [
+      "return",
+      13
+    ],
+    [
+      "text",
+      13
+    ],
+    [
+      "inference",
+      12
+    ],
+    [
+      "hf",
+      10
+    ],
+    [
+      "the model",
+      10
+    ],
+    [
+      "token",
+      10
+    ],
+    [
+      "video",
+      10
+    ],
+    [
+      "device",
+      9
+    ],
+    [
+      "effort",
+      9
+    ],
+    [
+      "reasoning",
+      9
+    ]
+  ],
+  "url": "https://huggingface.co/blog/qwen4",
+  "url_canonical": "https://huggingface.co/blog/qwen4",
+  "via_source_id": null
+}

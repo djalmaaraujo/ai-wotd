@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--8e920f14",
+  "author": null,
+  "content_chars": 2254,
+  "content_sha256": "151356198609176203620300bc4a0cb4c7219a7dbdd269fc5257df77d64f348a",
+  "content_tokens": 563,
+  "fetched_at": "2026-12-04T14:49:14Z",
+  "kind": "article",
+  "published_at": "2026-12-04T04:47:10+00:00",
+  "snippet": "Computer Science > Computation and Language Title:Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context View PDF HTML (experimental)Abstract:Millie 2 runs a 177-billion-parameter language model with a million-token context on a phone with…",
+  "source_id": "latent-space",
+  "title": "[2611.41874] Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context",
+  "top_terms": [
+    [
+      "model",
+      10
+    ],
+    [
+      "weights",
+      6
+    ],
+    [
+      "attention",
+      5
+    ],
+    [
+      "context",
+      5
+    ],
+    [
+      "language",
+      5
+    ],
+    [
+      "millie",
+      5
+    ],
+    [
+      "millie 2",
+      5
+    ],
+    [
+      "arxivlabs",
+      4
+    ],
+    [
+      "data",
+      4
+    ],
+    [
+      "language model",
+      4
+    ],
+    [
+      "million-token",
+      4
+    ],
+    [
+      "ram",
+      4
+    ],
+    [
+      "values",
+      4
+    ],
+    [
+      "billion-parameter",
+      3
+    ],
+    [
+      "billion-parameter language",
+      3
+    ],
+    [
+      "billion-parameter language model",
+      3
+    ],
+    [
+      "blocks",
+      3
+    ],
+    [
+      "community",
+      3
+    ],
+    [
+      "compressed",
+      3
+    ],
+    [
+      "compressed weights",
+      3
+    ]
+  ],
+  "url": "https://arxiv.org/abs/2611.41874",
+  "url_canonical": "https://arxiv.org/abs/2611.41874",
+  "via_source_id": "latent-space"
+}
