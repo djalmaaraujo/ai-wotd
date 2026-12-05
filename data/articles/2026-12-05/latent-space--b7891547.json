@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--b7891547",
+  "author": null,
+  "content_chars": 8571,
+  "content_sha256": "0ab2b95074be3d4b5827237e0198faa7ab7f465a76a3c2d378fe9a6fb3a20527",
+  "content_tokens": 2142,
+  "fetched_at": "2026-12-05T15:36:15Z",
+  "kind": "article",
+  "published_at": "2026-12-05T02:53:58+00:00",
+  "snippet": "Last updated: December 4, 2026 Qwen4-35B-A3B is Qwen’s new 35B (3B active) MoE model built for agentic coding and vision. With a 1M context window, it’s the strongest model under 50B parameters, scoring 61.8 on DeepSWE v1.1 and 21.2 on Terminal-Bench 4.1. Run Qwen4 locally with…",
+  "source_id": "latent-space",
+  "title": "Qwen4 35B-A3B: How to Run Locally | Unsloth Documentation",
+  "top_terms": [
+    [
+      "gb",
+      32
+    ],
+    [
+      "unsloth",
+      26
+    ],
+    [
+      "xl",
+      18
+    ],
+    [
+      "engram",
+      13
+    ],
+    [
+      "bit",
+      12
+    ],
+    [
+      "desktop",
+      10
+    ],
+    [
+      "qwen4",
+      10
+    ],
+    [
+      "thinking",
+      10
+    ],
+    [
+      "unsloth desktop",
+      9
+    ],
+    [
+      "context",
+      8
+    ],
+    [
+      "run",
+      8
+    ],
+    [
+      "the engram",
+      8
+    ],
+    [
+      "tokens",
+      8
+    ],
+    [
+      "ud-q4",
+      8
+    ],
+    [
+      "cpp",
+      7
+    ],
+    [
+      "depth",
+      7
+    ],
+    [
+      "kld",
+      7
+    ],
+    [
+      "llama",
+      7
+    ],
+    [
+      "mlx",
+      7
+    ],
+    [
+      "layer",
+      6
+    ]
+  ],
+  "url": "https://unsloth.ai/docs/models/qwen4",
+  "url_canonical": "https://unsloth.ai/docs/models/qwen4",
+  "via_source_id": "latent-space"
+}

@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Qwen4 architecture — 2026-12-05 · AI WOTD</title>
+  <link rel="stylesheet" href="/ai-wotd/style.css">
+  <link rel="alternate" type="application/rss+xml" title="AI WOTD feed" href="/ai-wotd/feed.xml">
+</head>
+<body>
+  <header>
+    <a class="brand" href="/ai-wotd/">AI Word Of The Day</a>
+    <nav>
+      <a href="/ai-wotd/">Today</a>
+      <a href="/ai-wotd/archive/">Archive</a>
+      <a href="https://github.com/djalmaaraujo/ai-wotd">GitHub</a>
+    </nav>
+  </header>
+  <main>
+<article class="day">
+  <p class="date">2026-12-05</p>
+  <h1>Qwen4 architecture</h1>
+
+  <p class="why">Qwen4 architecture trended today because the Qwen4-35B-A3B model weights were published on Hugging Face alongside Unsloth&#39;s optimized GGUF builds that showcase novel Engram SSD offloading and MTP inference acceleration, making high-quality MoE models practical for local deployment on modest hardware.</p>
+
+  <section class="definition">
+    <h2>Definition</h2>
+    <p>Qwen4 architecture is Alibaba&#39;s latest large language model design, exemplified by the Qwen4-35B-A3B mixture-of-experts model with 35 billion total parameters and 3 billion active parameters per forward pass. It is engineered for efficient inference through innovations like Engram, which offloads less-frequently accessed parameters to SSD storage to reduce VRAM/RAM requirements, and Multi-Token Prediction (MTP), which accelerates decoding by predicting multiple tokens per step. The architecture supports both cloud deployment via Qwen Cloud API and local inference through quantized GGUF formats compatible with llama.cpp and Unsloth tooling.</p>
+    <ul class="def-refs">
+      <li><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" rel="noreferrer">https://huggingface.co/Qwen/Qwen4-35B-A3B</a></li>
+      <li><a href="https://github.com/QwenLM/Qwen" rel="noreferrer">https://github.com/QwenLM/Qwen</a></li>
+      <li><a href="https://github.com/unslothai/unsloth" rel="noreferrer">https://github.com/unslothai/unsloth</a></li>
+    </ul>
+  </section>
+
+  <section class="summary">
+    <h2>Today in AI</h2>
+    <p>Alibaba&#39;s Qwen team released the Qwen4-35B-A3B mixture-of-experts model on Hugging Face, making 35B total parameters with 3B active weights available in Transformers, vLLM, and SGLang formats. The release coincides with Unsloth&#39;s GGUF quantizations that introduce Engram SSD offloading, enabling 3-bit inference on 18GB RAM, and optional Multi-Token Prediction (MTP) for faster decoding. Qwen Cloud provides a managed API under the model name qwen4-35b-a3b with built-in tooling. The community has rapidly adopted the architecture for local deployment via llama.cpp and Unsloth Desktop, highlighting a shift toward efficient inference on consumer hardware.</p>
+  </section>
+
+  <section class="evidence">
+    <h2>Evidence (2)</h2>
+    <ul>
+      <li>
+        <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" rel="noreferrer">Qwen/Qwen4-35B-A3B · Hugging Face</a>
+        <span class="meta">
+          latent-space          · 2026-12-05
+        </span>
+<blockquote>This repository contains model weights and configuration files for the post-trained model in the Hugging Face Transformers format. These artifacts are compatible with Hugging Face Transformers, vLLM, SGLang, TokenSpeed, etc. For users seeking managed, scalable inference without…</blockquote>      </li>
+      <li>
+        <a href="https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF" rel="noreferrer">unsloth/Qwen4-35B-A3B-GGUF · Hugging Face</a>
+        <span class="meta">
+          latent-space          · 2026-12-05
+        </span>
+<blockquote>Read our How to Run Qwen4-35B-A3B Guide! Unsloth Dynamic v3.1 GGUFs achieve superior accuracy for local inference. - Qwen4’s Engram offloads to SSD, reducing RAM/VRAM use. Unsloth Desktop automates this, enabling 3-bit GGUF run on 18GB RAM. You can swap n-grams. Engram Guide…</blockquote>      </li>
+    </ul>
+  </section>
+
+  <section class="candidates">
+    <h2>Candidates</h2>
+    <ol>
+      <li>eci <span class="meta">tf=51, df=2, score=282.12</span></li>
+      <li>niko1221 <span class="meta">tf=24, df=2, score=108.15</span></li>
+      <li>mlx-vlm <span class="meta">tf=17, df=2, score=68.79</span></li>
+      <li>pretraining loss <span class="meta">tf=16, df=2, score=63.46</span></li>
+      <li>pacing <span class="meta">tf=15, df=2, score=58.22</span></li>
+      <li>the qwen4 <span class="meta">tf=13, df=3, score=54.89</span></li>
+      <li>repetition <span class="meta">tf=11, df=3, score=43.73</span></li>
+      <li>unsloth desktop <span class="meta">tf=12, df=2, score=43.09</span></li>
+      <li>loss <span class="meta">tf=79, df=3, score=40.91</span></li>
+      <li>circles <span class="meta">tf=10, df=2, score=33.57</span></li>
+    </ol>
+  </section>
+
+  <section class="queried-links">
+    <details>
+      <summary>All queried links (10)</summary>
+      <ul>
+        <li>
+          <a href="https://bair.berkeley.edu/blog/2026/12/05/fantasticml" rel="noreferrer">Fantastic ML Discoveries and Where to Find Them</a>
+          <span class="meta">
+            bair · Berkeley AI Research Blog          </span>
+        </li>
+        <li>
+          <a href="https://github.com/ggml-org/llama.cpp/pull/33626" rel="noreferrer">model: qwen4 by ngxson · Pull Request #33626 · ggml-org/llama.cpp · GitHub</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://github.com/Niko1221/Strata/pull/7807" rel="noreferrer">[Engine] Support Qwen4-35B-A3B (q4_lite): fused tensors, MTP skip, and qwen4 tokenizer by J-Reed700 · Pull Request #7807 · Niko1221/Strata · GitHub</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://epoch.ai/eci?view=table" rel="noreferrer">Epoch Capabilities Index | Epoch AI</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://unsloth.ai/docs/models/qwen4" rel="noreferrer">Qwen4 35B-A3B: How to Run Locally | Unsloth Documentation</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" rel="noreferrer">Qwen/Qwen4-35B-A3B · Hugging Face</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF" rel="noreferrer">unsloth/Qwen4-35B-A3B-GGUF · Hugging Face</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier" rel="noreferrer">Measuring model capabilities for pacing the frontier \ Anthropic</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve" rel="noreferrer">[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.</a>
+          <span class="meta">
+            latent-space · swyx .ai          </span>
+        </li>
+        <li>
+          <a href="https://simonwillison.net/2026/Dec/5/lawrence-lessig" rel="noreferrer">Quoting Lawrence Lessig</a>
+          <span class="meta">
+            simonwillison · Simon Willison          </span>
+        </li>
+      </ul>
+    </details>
+  </section>
+
+  <nav class="pager">
+<a href="/ai-wotd/d/2026-12-04/">← 2026-12-04</a>  </nav>
+</article>
+  </main>
+  <footer>
+    <p>Updated 2026-12-05T15:36:55+00:00. Built from public RSS, newsletters, and X.
+    Short attributed snippets shown under fair use; full text is never
+    redistributed. <a href="https://github.com/djalmaaraujo/ai-wotd">Source</a>.</p>
+  </footer>
+</body>
+</html>

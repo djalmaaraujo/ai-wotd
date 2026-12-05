@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--c62093c4",
+  "author": null,
+  "content_chars": 14104,
+  "content_sha256": "790d483f4e252022b9718ae4742453571aec9f320fd2e71aef2b2e9b4715c167",
+  "content_tokens": 3526,
+  "fetched_at": "2026-12-05T15:36:11Z",
+  "kind": "article",
+  "published_at": "2026-12-05T02:53:58+00:00",
+  "snippet": "This repository contains model weights and configuration files for the post-trained model in the Hugging Face Transformers format. These artifacts are compatible with Hugging Face Transformers, vLLM, SGLang, TokenSpeed, etc. For users seeking managed, scalable inference without…",
+  "source_id": "latent-space",
+  "title": "Qwen/Qwen4-35B-A3B · Hugging Face",
+  "top_terms": [
+    [
+      "reasoning",
+      26
+    ],
+    [
+      "content",
+      21
+    ],
+    [
+      "model",
+      19
+    ],
+    [
+      "delta",
+      14
+    ],
+    [
+      "qwen",
+      14
+    ],
+    [
+      "inference",
+      13
+    ],
+    [
+      "qwen4",
+      13
+    ],
+    [
+      "thinking",
+      13
+    ],
+    [
+      "qwen4-35b-a3b",
+      12
+    ],
+    [
+      "true",
+      11
+    ],
+    [
+      "video",
+      11
+    ],
+    [
+      "messages",
+      10
+    ],
+    [
+      "architecture",
+      9
+    ],
+    [
+      "effort",
+      9
+    ],
+    [
+      "penalty",
+      9
+    ],
+    [
+      "url",
+      9
+    ],
+    [
+      "sampling",
+      8
+    ],
+    [
+      "tasks",
+      8
+    ],
+    [
+      "token",
+      8
+    ],
+    [
+      "top",
+      8
+    ]
+  ],
+  "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+  "url_canonical": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+  "via_source_id": "latent-space"
+}

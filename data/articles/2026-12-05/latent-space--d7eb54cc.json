@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--d7eb54cc",
+  "author": null,
+  "content_chars": 21166,
+  "content_sha256": "7428d376f78399341355d8200db0a5dc3d9b09801e5f284ea1153e5726fea3f3",
+  "content_tokens": 5291,
+  "fetched_at": "2026-12-05T15:36:10Z",
+  "kind": "article",
+  "published_at": "2026-12-05T02:53:58+00:00",
+  "snippet": "By Jared Kaplan, Co-founder and Chief Science Officer, Anthropic. Last month Jakub Pachocki, OpenAI’s Chief Scientist, published OpenAI’s pretraining loss trend over time, going back to GPT-3.5. He proposed that labs could individually use this measure to help pace the frontier…",
+  "source_id": "latent-space",
+  "title": "Measuring model capabilities for pacing the frontier \\ Anthropic",
+  "top_terms": [
+    [
+      "loss",
+      72
+    ],
+    [
+      "model",
+      42
+    ],
+    [
+      "models",
+      39
+    ],
+    [
+      "rl",
+      37
+    ],
+    [
+      "pretraining",
+      35
+    ],
+    [
+      "capabilities",
+      20
+    ],
+    [
+      "training",
+      15
+    ],
+    [
+      "capability",
+      14
+    ],
+    [
+      "limit",
+      14
+    ],
+    [
+      "anthropic",
+      13
+    ],
+    [
+      "eci",
+      13
+    ],
+    [
+      "pacing",
+      13
+    ],
+    [
+      "claude",
+      12
+    ],
+    [
+      "labs",
+      12
+    ],
+    [
+      "pretraining loss",
+      12
+    ],
+    [
+      "without",
+      11
+    ],
+    [
+      "aeci",
+      10
+    ],
+    [
+      "openai",
+      10
+    ],
+    [
+      "internal",
+      9
+    ],
+    [
+      "lab",
+      9
+    ]
+  ],
+  "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+  "url_canonical": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+  "via_source_id": "latent-space"
+}

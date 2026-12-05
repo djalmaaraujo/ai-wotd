@@ -1,0 +1,98 @@
+{
+  "article_id": "bair--49dd1ed0",
+  "author": "Berkeley AI Research Blog",
+  "content_chars": 7237,
+  "content_sha256": "833ab3cfda03e607b89c32325e177e5b100a727e80dec33c7676138f11ef946d",
+  "content_tokens": 1809,
+  "fetched_at": "2026-12-05T15:36:06Z",
+  "kind": "article",
+  "published_at": "2026-12-02T09:00:00+00:00",
+  "snippet": "Work from CoRL 2026, presented at the poster session. Many essential robotic manipulation tasks – ranging from food preparation to surgery and craftsmanship – remain stubbornly out of reach for autonomous systems. What makes these tasks so difficult? Unlike standard operations…",
+  "source_id": "bair",
+  "title": "How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference",
+  "top_terms": [
+    [
+      "human",
+      15
+    ],
+    [
+      "learning",
+      15
+    ],
+    [
+      "peel",
+      11
+    ],
+    [
+      "task",
+      11
+    ],
+    [
+      "policy",
+      10
+    ],
+    [
+      "learn",
+      9
+    ],
+    [
+      "produce",
+      8
+    ],
+    [
+      "robot",
+      7
+    ],
+    [
+      "knife",
+      6
+    ],
+    [
+      "peeling",
+      6
+    ],
+    [
+      "reward",
+      6
+    ],
+    [
+      "success",
+      6
+    ],
+    [
+      "tasks",
+      6
+    ],
+    [
+      "base",
+      5
+    ],
+    [
+      "data",
+      5
+    ],
+    [
+      "fine-grained",
+      5
+    ],
+    [
+      "imitation",
+      5
+    ],
+    [
+      "imitation learning",
+      5
+    ],
+    [
+      "manipulation",
+      5
+    ],
+    [
+      "policies",
+      5
+    ]
+  ],
+  "url": "https://bair.berkeley.edu/blog/2026/12/02/peel/",
+  "url_canonical": "https://bair.berkeley.edu/blog/2026/12/02/peel",
+  "via_source_id": null
+}

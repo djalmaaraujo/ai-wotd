@@ -1,0 +1,267 @@
+{
+  "candidates": [
+    {
+      "articles": [
+        "latent-space--933e20b8",
+        "latent-space--d7eb54cc"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 282.118802,
+      "term": "eci",
+      "tf_today": 51
+    },
+    {
+      "articles": [
+        "latent-space--8d748607",
+        "latent-space--f88290b4"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 108.154228,
+      "term": "niko1221",
+      "tf_today": 24
+    },
+    {
+      "articles": [
+        "latent-space--0f17f579",
+        "latent-space--c62093c4"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 68.790848,
+      "term": "mlx-vlm",
+      "tf_today": 17
+    },
+    {
+      "articles": [
+        "latent-space--d7eb54cc",
+        "latent-space--f88290b4"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 63.463979,
+      "term": "pretraining loss",
+      "tf_today": 16
+    },
+    {
+      "articles": [
+        "latent-space--d7eb54cc",
+        "latent-space--f88290b4"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 58.224363,
+      "term": "pacing",
+      "tf_today": 15
+    },
+    {
+      "articles": [
+        "latent-space--c62093c4",
+        "latent-space--d29f943a",
+        "latent-space--f88290b4"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 3,
+      "score": 54.892392,
+      "term": "the qwen4",
+      "tf_today": 13
+    },
+    {
+      "articles": [
+        "latent-space--b7891547",
+        "latent-space--c62093c4",
+        "latent-space--d29f943a"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 3,
+      "score": 43.734357,
+      "term": "repetition",
+      "tf_today": 11
+    },
+    {
+      "articles": [
+        "latent-space--b7891547",
+        "latent-space--d29f943a"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 43.091149,
+      "term": "unsloth desktop",
+      "tf_today": 12
+    },
+    {
+      "articles": [
+        "bair--b9e1ecbf",
+        "latent-space--d7eb54cc",
+        "latent-space--f88290b4"
+      ],
+      "avg_tf_baseline": 6.7692,
+      "df_today": 3,
+      "score": 40.912194,
+      "term": "loss",
+      "tf_today": 79
+    },
+    {
+      "articles": [
+        "latent-space--c62093c4",
+        "latent-space--d29f943a"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 33.570534,
+      "term": "circles",
+      "tf_today": 10
+    }
+  ],
+  "date": "2026-12-05",
+  "evidence_article_ids": [
+    "latent-space--c62093c4",
+    "latent-space--d29f943a"
+  ],
+  "judge": {
+    "input_tokens": 24340,
+    "model": "jev-1.14.0",
+    "pool_size": 49,
+    "signals": {
+      "capabilities": {
+        "dominance": 2.65,
+        "event": 0.83,
+        "form": 0.84,
+        "novelty": 0.53,
+        "specificity": 1.24
+      },
+      "curve": {
+        "dominance": 2.23,
+        "event": 0.87,
+        "form": 0.75,
+        "novelty": 0.72,
+        "specificity": 1.89
+      },
+      "eci": {
+        "dominance": 2.09,
+        "event": 0.32,
+        "form": 0.57,
+        "novelty": 0.8,
+        "specificity": 1.96
+      },
+      "locally": {
+        "dominance": 2.64,
+        "event": 0.71,
+        "form": 0.48,
+        "novelty": 0.62,
+        "specificity": 0.89
+      },
+      "loss": {
+        "dominance": 2.12,
+        "event": 0.83,
+        "form": 0.81,
+        "novelty": 0.68,
+        "specificity": 1.97
+      },
+      "model capabilities": {
+        "dominance": 2.9,
+        "event": 0.89,
+        "form": 0.9,
+        "novelty": 0.38,
+        "specificity": 1.3
+      },
+      "moe": {
+        "dominance": 2.58,
+        "event": 0.61,
+        "form": 0.66,
+        "novelty": 0.71,
+        "specificity": 1.98
+      },
+      "pacing": {
+        "dominance": 2.34,
+        "event": 0.88,
+        "form": 0.82,
+        "novelty": 0.75,
+        "specificity": 1.85
+      },
+      "pretraining curve": {
+        "dominance": 2.23,
+        "event": 0.93,
+        "form": 0.88,
+        "novelty": 0.78,
+        "specificity": 1.99
+      },
+      "pretraining loss": {
+        "dominance": 2.21,
+        "event": 0.93,
+        "form": 0.92,
+        "novelty": 0.78,
+        "specificity": 2.0
+      },
+      "q4": {
+        "dominance": 2.45,
+        "event": 0.53,
+        "form": 0.62,
+        "novelty": 0.73,
+        "specificity": 1.57
+      },
+      "qwen4 35 b-a3b": {
+        "dominance": 2.93,
+        "event": 0.77,
+        "form": 0.7,
+        "novelty": 0.81,
+        "specificity": 2.0
+      },
+      "qwen4 architecture": {
+        "dominance": 2.96,
+        "event": 0.84,
+        "form": 0.81,
+        "novelty": 0.76,
+        "specificity": 2.0
+      },
+      "qwen4-35b-a3b": {
+        "dominance": 2.92,
+        "event": 0.79,
+        "form": 0.92,
+        "novelty": 0.81,
+        "specificity": 2.0
+      },
+      "run locally": {
+        "dominance": 2.66,
+        "event": 0.7,
+        "form": 0.41,
+        "novelty": 0.63,
+        "specificity": 1.0
+      },
+      "support qwen4-35b-a3b": {
+        "dominance": 2.88,
+        "event": 0.77,
+        "form": 0.39,
+        "novelty": 0.71,
+        "specificity": 2.0
+      }
+    },
+    "status": "ok",
+    "survivors": [
+      "qwen4 architecture",
+      "qwen4-35b-a3b",
+      "pacing",
+      "pretraining curve",
+      "pretraining loss",
+      "loss"
+    ]
+  },
+  "label": "Qwen4 architecture",
+  "llm": {
+    "definition": {
+      "references": [
+        "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "https://github.com/QwenLM/Qwen",
+        "https://github.com/unslothai/unsloth"
+      ],
+      "text": "Qwen4 architecture is Alibaba's latest large language model design, exemplified by the Qwen4-35B-A3B mixture-of-experts model with 35 billion total parameters and 3 billion active parameters per forward pass. It is engineered for efficient inference through innovations like Engram, which offloads less-frequently accessed parameters to SSD storage to reduce VRAM/RAM requirements, and Multi-Token Prediction (MTP), which accelerates decoding by predicting multiple tokens per step. The architecture supports both cloud deployment via Qwen Cloud API and local inference through quantized GGUF formats compatible with llama.cpp and Unsloth tooling."
+    },
+    "generated_at": "2026-12-05T15:36:52.379294+00:00",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "summary": "Alibaba's Qwen team released the Qwen4-35B-A3B mixture-of-experts model on Hugging Face, making 35B total parameters with 3B active weights available in Transformers, vLLM, and SGLang formats. The release coincides with Unsloth's GGUF quantizations that introduce Engram SSD offloading, enabling 3-bit inference on 18GB RAM, and optional Multi-Token Prediction (MTP) for faster decoding. Qwen Cloud provides a managed API under the model name qwen4-35b-a3b with built-in tooling. The community has rapidly adopted the architecture for local deployment via llama.cpp and Unsloth Desktop, highlighting a shift toward efficient inference on consumer hardware.",
+    "why": "Qwen4 architecture trended today because the Qwen4-35B-A3B model weights were published on Hugging Face alongside Unsloth's optimized GGUF builds that showcase novel Engram SSD offloading and MTP inference acceleration, making high-quality MoE models practical for local deployment on modest hardware."
+  },
+  "score": 20.378527,
+  "word": "qwen4 architecture"
+}

@@ -1,0 +1,98 @@
+{
+  "article_id": "google-research--37b8ff37",
+  "author": "Google Research Blog",
+  "content_chars": 8718,
+  "content_sha256": "46402068dfc8c368dc7b6fa535475c963ad03a49043bb3fb084a4f96ae639590",
+  "content_tokens": 2179,
+  "fetched_at": "2026-12-05T15:36:05Z",
+  "kind": "article",
+  "published_at": "2026-12-04T16:05:12+00:00",
+  "snippet": "December 4, 2026 Chu-Cheng Lin, Software Engineer, and Eugene Ie, Senior Engineering Director, Google Cloud We introduce a family of post-training losses JQ, a family of post-training losses for reasoning models whose single commitment parameter interpolates between…",
+  "source_id": "google-research",
+  "title": "Commitment tuning: Training reasoning models without annotated rationales",
+  "top_terms": [
+    [
+      "commitment",
+      22
+    ],
+    [
+      "model",
+      18
+    ],
+    [
+      "start",
+      14
+    ],
+    [
+      "the model",
+      14
+    ],
+    [
+      "cold",
+      13
+    ],
+    [
+      "cold start",
+      12
+    ],
+    [
+      "reasoning",
+      10
+    ],
+    [
+      "training",
+      10
+    ],
+    [
+      "escapes",
+      9
+    ],
+    [
+      "escape",
+      8
+    ],
+    [
+      "sft",
+      8
+    ],
+    [
+      "qwen",
+      7
+    ],
+    [
+      "qwen 3",
+      7
+    ],
+    [
+      "answer",
+      6
+    ],
+    [
+      "garl",
+      6
+    ],
+    [
+      "gradient",
+      6
+    ],
+    [
+      "high",
+      6
+    ],
+    [
+      "never",
+      6
+    ],
+    [
+      "single",
+      6
+    ],
+    [
+      "alone",
+      5
+    ]
+  ],
+  "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+  "url_canonical": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales",
+  "via_source_id": null
+}

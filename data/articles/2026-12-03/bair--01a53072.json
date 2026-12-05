@@ -1,0 +1,98 @@
+{
+  "article_id": "bair--01a53072",
+  "author": "Berkeley AI Research Blog",
+  "content_chars": 13340,
+  "content_sha256": "b652090358272913544654f1cb9ccd54c988645d81ae269945335bb95b4670ad",
+  "content_tokens": 3335,
+  "fetched_at": "2026-12-05T15:36:06Z",
+  "kind": "article",
+  "published_at": "2026-12-03T09:00:00+00:00",
+  "snippet": "FrontierCS 2 is a benchmark of 48 open-ended research and development tasks in 13 areas of computer science, among them ML systems, HPC, databases, cryptography and robotics. Each task is built from a published paper: we delete the paper’s key contribution from its repository…",
+  "source_id": "bair",
+  "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+  "top_terms": [
+    [
+      "run",
+      22
+    ],
+    [
+      "agent",
+      20
+    ],
+    [
+      "every",
+      16
+    ],
+    [
+      "tasks",
+      16
+    ],
+    [
+      "claude",
+      15
+    ],
+    [
+      "reference",
+      15
+    ],
+    [
+      "paper",
+      14
+    ],
+    [
+      "task",
+      14
+    ],
+    [
+      "code",
+      13
+    ],
+    [
+      "frontiercs",
+      12
+    ],
+    [
+      "gemini",
+      12
+    ],
+    [
+      "gemini 4",
+      12
+    ],
+    [
+      "pass",
+      12
+    ],
+    [
+      "score",
+      12
+    ],
+    [
+      "the paper",
+      12
+    ],
+    [
+      "opus",
+      11
+    ],
+    [
+      "the agent",
+      11
+    ],
+    [
+      "two",
+      11
+    ],
+    [
+      "authors",
+      10
+    ],
+    [
+      "fci",
+      10
+    ]
+  ],
+  "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+  "url_canonical": "https://bair.berkeley.edu/blog/2026/12/03/fcs2",
+  "via_source_id": null
+}

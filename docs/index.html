@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Grok Bot 1.0 — 2026-12-04 · AI WOTD</title>
+  <title>Qwen4 architecture — 2026-12-05 · AI WOTD</title>
   <link rel="stylesheet" href="/ai-wotd/style.css">
   <link rel="alternate" type="application/rss+xml" title="AI WOTD feed" href="/ai-wotd/feed.xml">
 </head>
@@ -18,148 +18,113 @@
   </header>
   <main>
 <article class="day">
-  <p class="date">2026-12-04</p>
-  <h1>Grok Bot 1.0</h1>
+  <p class="date">2026-12-05</p>
+  <h1>Qwen4 architecture</h1>
 
-  <p class="why">Grok Bot 1.0 trended because Grok announced its 1.0 release with headline features — multiplayer sharing across Slack, Teams, and calls, plus proactive task detection — and accompanied it with a detailed podcast featuring Lauren Tan and Matt Palmer demonstrating real adoption at Cursor, amplifying visibility across AI practitioner channels.</p>
+  <p class="why">Qwen4 architecture trended today because the Qwen4-35B-A3B model weights were published on Hugging Face alongside Unsloth&#39;s optimized GGUF builds that showcase novel Engram SSD offloading and MTP inference acceleration, making high-quality MoE models practical for local deployment on modest hardware.</p>
 
   <section class="definition">
     <h2>Definition</h2>
-    <p>Grok Bot 1.0 is a collaborative AI teammate product from Grok that integrates into workplace communication platforms (Slack, Microsoft Teams, video calls) to act as a persistent, context-aware agent. Unlike single-user chatbots, it operates in multiplayer mode: it learns from the team&#39;s shared knowledge base and interactions, proactively identifies work that needs doing, follows up on open tasks, and can summon human colleagues for decisions. It represents a new class of embedded AI coworkers designed to reduce onboarding friction and operational overhead by making institutional knowledge queryable and actionable in real time.</p>
+    <p>Qwen4 architecture is Alibaba&#39;s latest large language model design, exemplified by the Qwen4-35B-A3B mixture-of-experts model with 35 billion total parameters and 3 billion active parameters per forward pass. It is engineered for efficient inference through innovations like Engram, which offloads less-frequently accessed parameters to SSD storage to reduce VRAM/RAM requirements, and Multi-Token Prediction (MTP), which accelerates decoding by predicting multiple tokens per step. The architecture supports both cloud deployment via Qwen Cloud API and local inference through quantized GGUF formats compatible with llama.cpp and Unsloth tooling.</p>
     <ul class="def-refs">
-      <li><a href="https://grok.com/news/grok-bot-1-0" rel="noreferrer">https://grok.com/news/grok-bot-1-0</a></li>
-      <li><a href="https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/" rel="noreferrer">https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/</a></li>
+      <li><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" rel="noreferrer">https://huggingface.co/Qwen/Qwen4-35B-A3B</a></li>
+      <li><a href="https://github.com/QwenLM/Qwen" rel="noreferrer">https://github.com/QwenLM/Qwen</a></li>
+      <li><a href="https://github.com/unslothai/unsloth" rel="noreferrer">https://github.com/unslothai/unsloth</a></li>
     </ul>
   </section>
 
   <section class="summary">
     <h2>Today in AI</h2>
-    <p>Grok launched Grok Bot 1.0, a major update to its AI teammate platform that adds multiplayer and proactive capabilities. The new version lets teams share bots across Slack, Microsoft Teams, and video calls, where they learn from collective knowledge and improve over time. Bots can now recognize unfinished tasks, anticipate needs, and pull in human judgment when required. A deep-dive podcast with Lauren Tan and Matt Palmer revealed how Cursor used an early version to onboard engineers by tapping into Slack history, illustrating the shift from single-user assistants to embedded team agents. The release coincides with a broader surge in bot-focused valuations, as Cognition hit $78B and Baseten reached $30B, signaling investor confidence in collaborative AI teammates.</p>
+    <p>Alibaba&#39;s Qwen team released the Qwen4-35B-A3B mixture-of-experts model on Hugging Face, making 35B total parameters with 3B active weights available in Transformers, vLLM, and SGLang formats. The release coincides with Unsloth&#39;s GGUF quantizations that introduce Engram SSD offloading, enabling 3-bit inference on 18GB RAM, and optional Multi-Token Prediction (MTP) for faster decoding. Qwen Cloud provides a managed API under the model name qwen4-35b-a3b with built-in tooling. The community has rapidly adopted the architecture for local deployment via llama.cpp and Unsloth Desktop, highlighting a shift toward efficient inference on consumer hardware.</p>
   </section>
 
   <section class="evidence">
-    <h2>Evidence (3)</h2>
+    <h2>Evidence (2)</h2>
     <ul>
       <li>
-        <a href="https://grok.com/news/grok-bot-1-0" rel="noreferrer">Introducing Grok Bot 1.0 | Grok</a>
+        <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" rel="noreferrer">Qwen/Qwen4-35B-A3B · Hugging Face</a>
         <span class="meta">
-          latent-space          · 2026-12-04
+          latent-space          · 2026-12-05
         </span>
-<blockquote>Today we’re launching Grok Bot 1.0, a major update to our AI teammates. Since introducing Grok Bot in beta, we’ve made three major improvements: Multiplayer teammates. You can share Bots and bring them into Slack, Microsoft Teams, and video calls. Bots learn from everyone they…</blockquote>      </li>
+<blockquote>This repository contains model weights and configuration files for the post-trained model in the Hugging Face Transformers format. These artifacts are compatible with Hugging Face Transformers, vLLM, SGLang, TokenSpeed, etc. For users seeking managed, scalable inference without…</blockquote>      </li>
       <li>
-        <a href="https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi" rel="noreferrer">Deep Dive on Grok Bot 1.0 — Lauren Tan &amp; Matt Palmer, SpaceXSI</a>
+        <a href="https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF" rel="noreferrer">unsloth/Qwen4-35B-A3B-GGUF · Hugging Face</a>
         <span class="meta">
-          latent-space · Latent.Space          · 2026-12-04
+          latent-space          · 2026-12-05
         </span>
-<blockquote>When Matt Palmer (@mattyp) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and started asking it the questions he would normally ask…</blockquote>      </li>
-      <li>
-        <a href="https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot" rel="noreferrer">[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!</a>
-        <span class="meta">
-          latent-space · swyx .ai          · 2026-12-04
-        </span>
-<blockquote>Our general title story policy is to cover decacorn rounds as approximate milestones of the most important companies in our space, but it is increasingly hard to do when 1) multiple companies report these monster rounds on the same day, 2) each round also includes multiple tens…</blockquote>      </li>
+<blockquote>Read our How to Run Qwen4-35B-A3B Guide! Unsloth Dynamic v3.1 GGUFs achieve superior accuracy for local inference. - Qwen4’s Engram offloads to SSD, reducing RAM/VRAM use. Unsloth Desktop automates this, enabling 3-bit GGUF run on 18GB RAM. You can swap n-grams. Engram Guide…</blockquote>      </li>
     </ul>
   </section>
 
   <section class="candidates">
     <h2>Candidates</h2>
     <ol>
-      <li>be applied <span class="meta">tf=20, df=2, score=76.11</span></li>
-      <li>tan <span class="meta">tf=17, df=3, score=67.56</span></li>
-      <li>qwen4-35b-a3b <span class="meta">tf=18, df=2, score=66.25</span></li>
-      <li>bot <span class="meta">tf=54, df=6, score=63.12</span></li>
-      <li>bare-metal <span class="meta">tf=17, df=2, score=61.42</span></li>
-      <li>millie <span class="meta">tf=15, df=3, score=57.18</span></li>
-      <li>cannot be applied <span class="meta">tf=14, df=2, score=47.39</span></li>
-      <li>nasm <span class="meta">tf=13, df=2, score=42.88</span></li>
-      <li>bots <span class="meta">tf=29, df=5, score=40.07</span></li>
-      <li>asm <span class="meta">tf=12, df=2, score=38.47</span></li>
+      <li>eci <span class="meta">tf=51, df=2, score=282.12</span></li>
+      <li>niko1221 <span class="meta">tf=24, df=2, score=108.15</span></li>
+      <li>mlx-vlm <span class="meta">tf=17, df=2, score=68.79</span></li>
+      <li>pretraining loss <span class="meta">tf=16, df=2, score=63.46</span></li>
+      <li>pacing <span class="meta">tf=15, df=2, score=58.22</span></li>
+      <li>the qwen4 <span class="meta">tf=13, df=3, score=54.89</span></li>
+      <li>repetition <span class="meta">tf=11, df=3, score=43.73</span></li>
+      <li>unsloth desktop <span class="meta">tf=12, df=2, score=43.09</span></li>
+      <li>loss <span class="meta">tf=79, df=3, score=40.91</span></li>
+      <li>circles <span class="meta">tf=10, df=2, score=33.57</span></li>
     </ol>
   </section>
 
   <section class="queried-links">
     <details>
-      <summary>All queried links (16)</summary>
+      <summary>All queried links (10)</summary>
       <ul>
         <li>
-          <a href="https://codenewsletter.ai/p/this-vision-model-beats-rivals-5x-its-size-in-airplane-mode" rel="noreferrer">This vision model beats rivals 5x its size in airplane mode</a>
+          <a href="https://bair.berkeley.edu/blog/2026/12/05/fantasticml" rel="noreferrer">Fantastic ML Discoveries and Where to Find Them</a>
           <span class="meta">
-            codenewsletter · Code Newsletter          </span>
+            bair · Berkeley AI Research Blog          </span>
         </li>
         <li>
-          <a href="https://huggingface.co/blog/qwen4" rel="noreferrer">Welcome Qwen 4: Cutting-edge intelligence on-device</a>
-          <span class="meta">
-            huggingface-blog · Hugging Face Blog          </span>
-        </li>
-        <li>
-          <a href="https://github.com/mw00/project-maya/pull/1504" rel="noreferrer">DeepSeek EXL3: DS4_COPY_NUMA sets the CPU lane&#39;s NUMA parts (up to 4, uneven 128-column FF bands) by m-christen · Pull Request #1504 · mw00/project-maya · GitHub</a>
+          <a href="https://github.com/ggml-org/llama.cpp/pull/33626" rel="noreferrer">model: qwen4 by ngxson · Pull Request #33626 · ggml-org/llama.cpp · GitHub</a>
           <span class="meta">
             latent-space          </span>
         </li>
         <li>
-          <a href="https://grok.com/news/grok-bot-1-0" rel="noreferrer">Introducing Grok Bot 1.0 | Grok</a>
+          <a href="https://github.com/Niko1221/Strata/pull/7807" rel="noreferrer">[Engine] Support Qwen4-35B-A3B (q4_lite): fused tensors, MTP skip, and qwen4 tokenizer by J-Reed700 · Pull Request #7807 · Niko1221/Strata · GitHub</a>
           <span class="meta">
             latent-space          </span>
         </li>
         <li>
-          <a href="https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi" rel="noreferrer">Deep Dive on Grok Bot 1.0 — Lauren Tan &amp; Matt Palmer, SpaceXSI</a>
-          <span class="meta">
-            latent-space · Latent.Space          </span>
-        </li>
-        <li>
-          <a href="https://dx.tips/video" rel="noreferrer">Make videos devs love</a>
+          <a href="https://epoch.ai/eci?view=table" rel="noreferrer">Epoch Capabilities Index | Epoch AI</a>
           <span class="meta">
             latent-space          </span>
         </li>
         <li>
-          <a href="https://devin.ai/bots" rel="noreferrer">Devin Bots | Devin</a>
+          <a href="https://unsloth.ai/docs/models/qwen4" rel="noreferrer">Qwen4 35B-A3B: How to Run Locally | Unsloth Documentation</a>
           <span class="meta">
             latent-space          </span>
         </li>
         <li>
-          <a href="https://cognition.com/blog/cognition-at-78b" rel="noreferrer">Cognition at $78B: Building and Securing the World’s Software</a>
+          <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" rel="noreferrer">Qwen/Qwen4-35B-A3B · Hugging Face</a>
           <span class="meta">
             latent-space          </span>
         </li>
         <li>
-          <a href="https://github.com/huggingface/transformers/pull/51678" rel="noreferrer">Add qwen4 by vasqu · Pull Request #51678 · huggingface/transformers · GitHub</a>
+          <a href="https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF" rel="noreferrer">unsloth/Qwen4-35B-A3B-GGUF · Hugging Face</a>
           <span class="meta">
             latent-space          </span>
         </li>
         <li>
-          <a href="https://github.com/ggml-org/llama.cpp" rel="noreferrer">GitHub - ggml-org/llama.cpp: LLM inference in C/C++ · GitHub</a>
+          <a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier" rel="noreferrer">Measuring model capabilities for pacing the frontier \ Anthropic</a>
           <span class="meta">
             latent-space          </span>
         </li>
         <li>
-          <a href="https://arxiv.org/abs/2611.41874" rel="noreferrer">[2611.41874] Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context</a>
-          <span class="meta">
-            latent-space          </span>
-        </li>
-        <li>
-          <a href="https://github.com/alesha-pro/llm.asm" rel="noreferrer">GitHub - alesha-pro/llm.asm: Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies. · GitHub</a>
-          <span class="meta">
-            latent-space          </span>
-        </li>
-        <li>
-          <a href="https://github.com/llmsforall/millie-runtime" rel="noreferrer">GitHub - llmsforall/millie-runtime · GitHub</a>
-          <span class="meta">
-            latent-space          </span>
-        </li>
-        <li>
-          <a href="https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot" rel="noreferrer">[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!</a>
+          <a href="https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve" rel="noreferrer">[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.</a>
           <span class="meta">
             latent-space · swyx .ai          </span>
         </li>
         <li>
-          <a href="https://cognition.com/blog/series-e" rel="noreferrer">Do it all with Devin: Announcing our Series E | Cognition</a>
+          <a href="https://simonwillison.net/2026/Dec/5/lawrence-lessig" rel="noreferrer">Quoting Lawrence Lessig</a>
           <span class="meta">
-            latent-space          </span>
-        </li>
-        <li>
-          <a href="https://ai.engineer/talks/O_zcc6Xl12g-all-code-is-slop-except-mine" rel="noreferrer">All Code Is Slop (Except Mine) — Lauren Tan, SpaceXSI | AI Engineer</a>
-          <span class="meta">
-            latent-space          </span>
+            simonwillison · Simon Willison          </span>
         </li>
       </ul>
     </details>
@@ -170,7 +135,7 @@
 </article>
   </main>
   <footer>
-    <p>Updated 2026-12-04T14:49:47+00:00. Built from public RSS, newsletters, and X.
+    <p>Updated 2026-12-05T15:36:55+00:00. Built from public RSS, newsletters, and X.
     Short attributed snippets shown under fair use; full text is never
     redistributed. <a href="https://github.com/djalmaaraujo/ai-wotd">Source</a>.</p>
   </footer>
