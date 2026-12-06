@@ -4,7 +4,14 @@
     <title>AI Word Of The Day</title>
     <link>https://djalmaaraujo.github.io/ai-wotd/</link>
     <description>Daily AI term picked from RSS, newsletters, and X.</description>
-    <lastBuildDate>2026-12-05T15:36:55+00:00</lastBuildDate>
+    <lastBuildDate>2026-12-06T15:37:42+00:00</lastBuildDate>
+    <item>
+      <title>Speculative Decoding (2026-12-06)</title>
+      <link>https://djalmaaraujo.github.io/ai-wotd/d/2026-12-06/</link>
+      <guid isPermaLink="false">wotd-2026-12-06</guid>
+      <pubDate>2026-12-06</pubDate>
+      <description>Speculative Decoding trended today because two new preprints — DFlash and DSpark — were published on arXiv within days of each other, each proposing novel architectural improvements: diffusion-based block drafting and confidence-scheduled verification, respectively. The concurrent appearance of these papers highlights active competition to overcome the acceptance-rate decay and sequential drafting limits that have constrained prior speculative decoding methods.</description>
+    </item>
     <item>
       <title>Qwen4 architecture (2026-12-05)</title>
       <link>https://djalmaaraujo.github.io/ai-wotd/d/2026-12-05/</link>
@@ -347,13 +354,6 @@
       <guid isPermaLink="false">wotd-2026-10-13</guid>
       <pubDate>2026-10-13</pubDate>
       <description>Meta Muse Wonder trended today because latent.space published a detailed launch breakdown of the model family as part of its October 10–12 AI News digest, framing it as the &#39;final ball drop&#39; in MSL&#39;s 14-month journey to frontier-lab status. The article&#39;s benchmark comparisons against Fable and Astra and its analysis of the model&#39;s tier positioning drove immediate technical discussion.</description>
-    </item>
-    <item>
-      <title>None (2026-10-12)</title>
-      <link>https://djalmaaraujo.github.io/ai-wotd/d/2026-10-12/</link>
-      <guid isPermaLink="false">wotd-2026-10-12</guid>
-      <pubDate>2026-10-12</pubDate>
-      <description>Word of the day: None</description>
     </item>
   </channel>
 </rss>

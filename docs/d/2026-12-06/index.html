@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Speculative Decoding — 2026-12-06 · AI WOTD</title>
+  <link rel="stylesheet" href="/ai-wotd/style.css">
+  <link rel="alternate" type="application/rss+xml" title="AI WOTD feed" href="/ai-wotd/feed.xml">
+</head>
+<body>
+  <header>
+    <a class="brand" href="/ai-wotd/">AI Word Of The Day</a>
+    <nav>
+      <a href="/ai-wotd/">Today</a>
+      <a href="/ai-wotd/archive/">Archive</a>
+      <a href="https://github.com/djalmaaraujo/ai-wotd">GitHub</a>
+    </nav>
+  </header>
+  <main>
+<article class="day">
+  <p class="date">2026-12-06</p>
+  <h1>Speculative Decoding</h1>
+
+  <p class="why">Speculative Decoding trended today because two new preprints — DFlash and DSpark — were published on arXiv within days of each other, each proposing novel architectural improvements: diffusion-based block drafting and confidence-scheduled verification, respectively. The concurrent appearance of these papers highlights active competition to overcome the acceptance-rate decay and sequential drafting limits that have constrained prior speculative decoding methods.</p>
+
+  <section class="definition">
+    <h2>Definition</h2>
+    <p>Speculative decoding is an inference acceleration technique for large language models where a smaller, faster draft model generates candidate tokens that are then verified in parallel by the larger target model. Tokens accepted by the target model are kept; rejected tokens trigger a fallback to standard autoregressive generation. This reduces latency by amortizing the target model&#39;s compute over multiple draft tokens per forward pass, improving GPU utilization without sacrificing output quality.</p>
+    <ul class="def-refs">
+      <li><a href="https://arxiv.org/abs/2211.17192" rel="noreferrer">https://arxiv.org/abs/2211.17192</a></li>
+      <li><a href="https://arxiv.org/abs/2302.01318" rel="noreferrer">https://arxiv.org/abs/2302.01318</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Speculative_decoding" rel="noreferrer">https://en.wikipedia.org/wiki/Speculative_decoding</a></li>
+    </ul>
+  </section>
+
+  <section class="summary">
+    <h2>Today in AI</h2>
+    <p>New research on arXiv shows speculative decoding remains a focal point for accelerating LLM inference. The DFlash paper introduces block diffusion drafting to replace autoregressive draft models, enabling parallel token proposal and verification in a single forward pass. Meanwhile, DSpark proposes confidence-scheduled verification with semi-autoregressive generation to curb acceptance decay in long draft blocks. Both approaches target the sequential bottleneck that limits GPU utilization during autoregressive decoding. The flurry of diffusion-based and scheduling innovations signals a shift from simple draft-model heuristics toward structured parallel drafting mechanisms.</p>
+  </section>
+
+  <section class="evidence">
+    <h2>Evidence (2)</h2>
+    <ul>
+      <li>
+        <a href="https://arxiv.org/abs/2602.06036" rel="noreferrer">[2602.06036] DFlash: Block Diffusion for Flash Speculative Decoding</a>
+        <span class="meta">
+          latent-space          · 2026-12-06
+        </span>
+<blockquote>Computer Science &gt; Computation and Language Title:DFlash: Block Diffusion for Flash Speculative Decoding View PDF HTML (experimental)Abstract:Autoregressive large language models (LLMs) deliver strong performance but require inherently sequential decoding, leading to high…</blockquote>      </li>
+      <li>
+        <a href="https://arxiv.org/abs/2607.05147" rel="noreferrer">[2607.05147] DSpark: Confidence-Scheduled Speculative Decoding with Semi-Autoregressive Generation</a>
+        <span class="meta">
+          latent-space          · 2026-12-06
+        </span>
+<blockquote>Computer Science &gt; Artificial Intelligence Title:DSpark: Confidence-Scheduled Speculative Decoding with Semi-Autoregressive Generation View PDF HTML (experimental)Abstract:Speculative decoding accelerates Large Language Model (LLM) inference by decoupling draft generation from…</blockquote>      </li>
+    </ul>
+  </section>
+
+  <section class="candidates">
+    <h2>Candidates</h2>
+    <ol>
+      <li>lejepa <span class="meta">tf=8, df=3, score=26.37</span></li>
+      <li>dflash <span class="meta">tf=8, df=2, score=23.44</span></li>
+      <li>mind viruses <span class="meta">tf=8, df=2, score=23.44</span></li>
+      <li>viruses <span class="meta">tf=8, df=2, score=23.44</span></li>
+      <li>fixed-point <span class="meta">tf=7, df=2, score=19.41</span></li>
+      <li>neurips <span class="meta">tf=7, df=2, score=19.41</span></li>
+      <li>collaborators <span class="meta">tf=18, df=9, score=18.07</span></li>
+      <li>community <span class="meta">tf=27, df=9, score=17.60</span></li>
+      <li>experimental <span class="meta">tf=18, df=9, score=17.43</span></li>
+      <li>alphaxiv <span class="meta">tf=6, df=2, score=15.57</span></li>
+    </ol>
+  </section>
+
+  <section class="queried-links">
+    <details>
+      <summary>All queried links (12)</summary>
+      <ul>
+        <li>
+          <a href="https://codenewsletter.ai/p/how-devs-ship-securely-with-coding-agents" rel="noreferrer">How devs ship securely with coding agents</a>
+          <span class="meta">
+            codenewsletter · Code Newsletter          </span>
+        </li>
+        <li>
+          <a href="https://arxiv.org/abs/2606.18206" rel="noreferrer">[2606.18206] Fixed-Point Reasoners: Stable and Adaptive Deep Looped Transformers</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://arxiv.org/abs/2608.10218" rel="noreferrer">[2608.10218] Mind Viruses: Self-Propagating Ideas in Multi-Agent LLM Systems</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://www.alphaxiv.org/conferences/neurips/2026" rel="noreferrer">NeurIPS 2026 papers | alphaXiv</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://arxiv.org/abs/2610.02140" rel="noreferrer">[2610.02140] Finetuning with Sampling: SFT Learns Better Than You Think</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://arxiv.org/abs/2512.18792" rel="noreferrer">[2512.18792] The Dead Salmons of AI Interpretability</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://arxiv.org/abs/2511.08544" rel="noreferrer">[2511.08544] LeJEPA: Provable and Scalable Self-Supervised Learning Without the Heuristics</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://arxiv.org/abs/2602.06036" rel="noreferrer">[2602.06036] DFlash: Block Diffusion for Flash Speculative Decoding</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv" rel="noreferrer">Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv</a>
+          <span class="meta">
+            latent-space · Latent.Space          </span>
+        </li>
+        <li>
+          <a href="https://arxiv.org/abs/2604.21106" rel="noreferrer">[2604.21106] How Much Is One Recurrence Worth? Iso-Depth Scaling Laws for Looped Language Models</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://arxiv.org/abs/2607.05147" rel="noreferrer">[2607.05147] DSpark: Confidence-Scheduled Speculative Decoding with Semi-Autoregressive Generation</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://arxiv.org/abs/2610.11959" rel="noreferrer">[2610.11959] MiMo-V2.6: Scaling Reinforcement Learning Towards Self-Improvement</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+      </ul>
+    </details>
+  </section>
+
+  <nav class="pager">
+<a href="/ai-wotd/d/2026-12-05/">← 2026-12-05</a>  </nav>
+</article>
+  </main>
+  <footer>
+    <p>Updated 2026-12-06T15:37:42+00:00. Built from public RSS, newsletters, and X.
+    Short attributed snippets shown under fair use; full text is never
+    redistributed. <a href="https://github.com/djalmaaraujo/ai-wotd">Source</a>.</p>
+  </footer>
+</body>
+</html>

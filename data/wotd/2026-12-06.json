@@ -1,0 +1,318 @@
+{
+  "candidates": [
+    {
+      "articles": [
+        "latent-space--6e8b58f3",
+        "latent-space--85b6f439",
+        "latent-space--92da75bc"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 3,
+      "score": 26.366695,
+      "term": "lejepa",
+      "tf_today": 8
+    },
+    {
+      "articles": [
+        "latent-space--8cb7b411",
+        "latent-space--92da75bc"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 23.437062,
+      "term": "dflash",
+      "tf_today": 8
+    },
+    {
+      "articles": [
+        "latent-space--6c5a600a",
+        "latent-space--92da75bc"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 23.437062,
+      "term": "mind viruses",
+      "tf_today": 8
+    },
+    {
+      "articles": [
+        "latent-space--6c5a600a",
+        "latent-space--92da75bc"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 23.437062,
+      "term": "viruses",
+      "tf_today": 8
+    },
+    {
+      "articles": [
+        "latent-space--48af527c",
+        "latent-space--92da75bc"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 19.408121,
+      "term": "fixed-point",
+      "tf_today": 7
+    },
+    {
+      "articles": [
+        "latent-space--6e8b58f3",
+        "latent-space--92da75bc"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 19.408121,
+      "term": "neurips",
+      "tf_today": 7
+    },
+    {
+      "articles": [
+        "latent-space--48af527c",
+        "latent-space--6c5a600a",
+        "latent-space--70661453",
+        "latent-space--85471aec",
+        "latent-space--85b6f439",
+        "latent-space--8cb7b411",
+        "latent-space--d647d526",
+        "latent-space--f5821730",
+        "latent-space--fc7d8e69"
+      ],
+      "avg_tf_baseline": 3.6667,
+      "df_today": 9,
+      "score": 18.068148,
+      "term": "collaborators",
+      "tf_today": 18
+    },
+    {
+      "articles": [
+        "latent-space--48af527c",
+        "latent-space--6c5a600a",
+        "latent-space--70661453",
+        "latent-space--85471aec",
+        "latent-space--85b6f439",
+        "latent-space--8cb7b411",
+        "latent-space--d647d526",
+        "latent-space--f5821730",
+        "latent-space--fc7d8e69"
+      ],
+      "avg_tf_baseline": 6.3889,
+      "df_today": 9,
+      "score": 17.602733,
+      "term": "community",
+      "tf_today": 27
+    },
+    {
+      "articles": [
+        "latent-space--48af527c",
+        "latent-space--6c5a600a",
+        "latent-space--70661453",
+        "latent-space--85471aec",
+        "latent-space--85b6f439",
+        "latent-space--8cb7b411",
+        "latent-space--d647d526",
+        "latent-space--f5821730",
+        "latent-space--fc7d8e69"
+      ],
+      "avg_tf_baseline": 3.8,
+      "df_today": 9,
+      "score": 17.434178,
+      "term": "experimental",
+      "tf_today": 18
+    },
+    {
+      "articles": [
+        "latent-space--6e8b58f3",
+        "latent-space--92da75bc"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 15.567281,
+      "term": "alphaxiv",
+      "tf_today": 6
+    }
+  ],
+  "date": "2026-12-06",
+  "evidence_article_ids": [
+    "latent-space--8cb7b411",
+    "latent-space--f5821730"
+  ],
+  "judge": {
+    "input_tokens": 28589,
+    "model": "jev-1.14.0",
+    "pool_size": 59,
+    "signals": {
+      "adaptive deep looped transformers": {
+        "dominance": 1.92,
+        "event": 0.9,
+        "form": 0.9,
+        "novelty": 0.72,
+        "specificity": 1.99
+      },
+      "block diffusion": {
+        "dominance": 1.83,
+        "event": 0.86,
+        "form": 0.91,
+        "novelty": 0.68,
+        "specificity": 1.99
+      },
+      "confidence-scheduled speculative decoding": {
+        "dominance": 1.79,
+        "event": 0.89,
+        "form": 0.92,
+        "novelty": 0.7,
+        "specificity": 2.0
+      },
+      "dead salmons": {
+        "dominance": 1.83,
+        "event": 0.68,
+        "form": 0.93,
+        "novelty": 0.7,
+        "specificity": 1.91
+      },
+      "decoding": {
+        "dominance": 2.01,
+        "event": 0.73,
+        "form": 0.86,
+        "novelty": 0.73,
+        "specificity": 1.98
+      },
+      "deep looped transformers": {
+        "dominance": 2.04,
+        "event": 0.92,
+        "form": 0.92,
+        "novelty": 0.73,
+        "specificity": 1.99
+      },
+      "dflash": {
+        "dominance": 1.81,
+        "event": 0.79,
+        "form": 0.8,
+        "novelty": 0.69,
+        "specificity": 1.97
+      },
+      "fixed-point reasoners": {
+        "dominance": 1.87,
+        "event": 0.88,
+        "form": 0.95,
+        "novelty": 0.75,
+        "specificity": 1.98
+      },
+      "flash speculative decoding": {
+        "dominance": 1.94,
+        "event": 0.9,
+        "form": 0.88,
+        "novelty": 0.72,
+        "specificity": 2.0
+      },
+      "lejepa": {
+        "dominance": 1.86,
+        "event": 0.86,
+        "form": 0.83,
+        "novelty": 0.76,
+        "specificity": 1.99
+      },
+      "llm systems": {
+        "dominance": 2.74,
+        "event": 0.89,
+        "form": 0.73,
+        "novelty": 0.3,
+        "specificity": 1.48
+      },
+      "looped": {
+        "dominance": 2.46,
+        "event": 0.83,
+        "form": 0.59,
+        "novelty": 0.82,
+        "specificity": 1.95
+      },
+      "mimo-v2.6": {
+        "dominance": 1.76,
+        "event": 0.83,
+        "form": 0.9,
+        "novelty": 0.69,
+        "specificity": 2.0
+      },
+      "mind viruses": {
+        "dominance": 1.92,
+        "event": 0.91,
+        "form": 0.95,
+        "novelty": 0.67,
+        "specificity": 1.79
+      },
+      "neurips": {
+        "dominance": 2.34,
+        "event": 0.68,
+        "form": 0.86,
+        "novelty": 0.67,
+        "specificity": 1.96
+      },
+      "neurips 2026": {
+        "dominance": 2.24,
+        "event": 0.72,
+        "form": 0.91,
+        "novelty": 0.68,
+        "specificity": 1.92
+      },
+      "papers": {
+        "dominance": 2.92,
+        "event": 0.81,
+        "form": 0.8,
+        "novelty": 0.74,
+        "specificity": 0.9
+      },
+      "recurrence": {
+        "dominance": 2.2,
+        "event": 0.73,
+        "form": 0.91,
+        "novelty": 0.76,
+        "specificity": 1.98
+      },
+      "scalable self-supervised learning without": {
+        "dominance": 1.86,
+        "event": 0.87,
+        "form": 0.16,
+        "novelty": 0.69,
+        "specificity": 1.72
+      },
+      "speculative decoding": {
+        "dominance": 2.31,
+        "event": 0.83,
+        "form": 0.94,
+        "novelty": 0.76,
+        "specificity": 2.0
+      }
+    },
+    "status": "ok",
+    "survivors": [
+      "speculative decoding",
+      "recurrence",
+      "neurips",
+      "neurips 2026",
+      "deep looped transformers",
+      "decoding",
+      "flash speculative decoding",
+      "adaptive deep looped transformers",
+      "lejepa",
+      "fixed-point reasoners"
+    ]
+  },
+  "label": "Speculative Decoding",
+  "llm": {
+    "definition": {
+      "references": [
+        "https://arxiv.org/abs/2211.17192",
+        "https://arxiv.org/abs/2302.01318",
+        "https://en.wikipedia.org/wiki/Speculative_decoding"
+      ],
+      "text": "Speculative decoding is an inference acceleration technique for large language models where a smaller, faster draft model generates candidate tokens that are then verified in parallel by the larger target model. Tokens accepted by the target model are kept; rejected tokens trigger a fallback to standard autoregressive generation. This reduces latency by amortizing the target model's compute over multiple draft tokens per forward pass, improving GPU utilization without sacrificing output quality."
+    },
+    "generated_at": "2026-12-06T15:37:39.870812+00:00",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "summary": "New research on arXiv shows speculative decoding remains a focal point for accelerating LLM inference. The DFlash paper introduces block diffusion drafting to replace autoregressive draft models, enabling parallel token proposal and verification in a single forward pass. Meanwhile, DSpark proposes confidence-scheduled verification with semi-autoregressive generation to curb acceptance decay in long draft blocks. Both approaches target the sequential bottleneck that limits GPU utilization during autoregressive decoding. The flurry of diffusion-based and scheduling innovations signals a shift from simple draft-model heuristics toward structured parallel drafting mechanisms.",
+    "why": "Speculative Decoding trended today because two new preprints — DFlash and DSpark — were published on arXiv within days of each other, each proposing novel architectural improvements: diffusion-based block drafting and confidence-scheduled verification, respectively. The concurrent appearance of these papers highlights active competition to overcome the acceptance-rate decay and sequential drafting limits that have constrained prior speculative decoding methods."
+  },
+  "score": 3.947289,
+  "word": "speculative decoding"
+}

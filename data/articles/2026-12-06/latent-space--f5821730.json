@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--f5821730",
+  "author": null,
+  "content_chars": 2562,
+  "content_sha256": "5e27449d01d75512cad7c65d4f143248ec8d857d5f067264d51fbc834c60d131",
+  "content_tokens": 640,
+  "fetched_at": "2026-12-06T15:37:24Z",
+  "kind": "article",
+  "published_at": "2026-12-06T05:37:01+00:00",
+  "snippet": "Computer Science > Artificial Intelligence Title:DSpark: Confidence-Scheduled Speculative Decoding with Semi-Autoregressive Generation View PDF HTML (experimental)Abstract:Speculative decoding accelerates Large Language Model (LLM) inference by decoupling draft generation from…",
+  "source_id": "latent-space",
+  "title": "[2607.05147] DSpark: Confidence-Scheduled Speculative Decoding with Semi-Autoregressive Generation",
+  "top_terms": [
+    [
+      "dspark",
+      8
+    ],
+    [
+      "generation",
+      5
+    ],
+    [
+      "verification",
+      5
+    ],
+    [
+      "arxivlabs",
+      4
+    ],
+    [
+      "decoding",
+      4
+    ],
+    [
+      "parallel",
+      4
+    ],
+    [
+      "speculative",
+      4
+    ],
+    [
+      "speculative decoding",
+      4
+    ],
+    [
+      "throughput",
+      4
+    ],
+    [
+      "community",
+      3
+    ],
+    [
+      "confidence-scheduled",
+      3
+    ],
+    [
+      "semi-autoregressive",
+      3
+    ],
+    [
+      "serving",
+      3
+    ],
+    [
+      "system",
+      3
+    ],
+    [
+      "accelerates",
+      2
+    ],
+    [
+      "accepted",
+      2
+    ],
+    [
+      "arxiv",
+      2
+    ],
+    [
+      "collaborators",
+      2
+    ],
+    [
+      "confidence-scheduled speculative",
+      2
+    ],
+    [
+      "confidence-scheduled speculative decoding",
+      2
+    ]
+  ],
+  "url": "https://arxiv.org/abs/2607.05147",
+  "url_canonical": "https://arxiv.org/abs/2607.05147",
+  "via_source_id": "latent-space"
+}

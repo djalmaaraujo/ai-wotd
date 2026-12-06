@@ -1,0 +1,98 @@
+{
+  "article_id": "simonwillison--c2631740",
+  "author": "Simon Willison",
+  "content_chars": 845,
+  "content_sha256": "00f544e797dae1538940cde903b018354677ab86fec1635767213de2ed37e48c",
+  "content_tokens": 211,
+  "fetched_at": "2026-12-06T15:37:20Z",
+  "kind": "article",
+  "published_at": "2026-12-05T23:12:52+00:00",
+  "snippet": "5th December 2026 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM. datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API…",
+  "source_id": "simonwillison",
+  "title": "datasette-llm 0.2a0",
+  "top_terms": [
+    [
+      "llm",
+      7
+    ],
+    [
+      "datasette",
+      6
+    ],
+    [
+      "november",
+      4
+    ],
+    [
+      "november 2026",
+      4
+    ],
+    [
+      "th",
+      4
+    ],
+    [
+      "datasette-llm",
+      3
+    ],
+    [
+      "th november",
+      3
+    ],
+    [
+      "th november 2026",
+      3
+    ],
+    [
+      "datasette llm",
+      2
+    ],
+    [
+      "key",
+      2
+    ],
+    [
+      "pulls",
+      2
+    ],
+    [
+      "pulls in",
+      2
+    ],
+    [
+      "a0",
+      1
+    ],
+    [
+      "a0 5",
+      1
+    ],
+    [
+      "a0 5 th",
+      1
+    ],
+    [
+      "adds",
+      1
+    ],
+    [
+      "agent",
+      1
+    ],
+    [
+      "agent always",
+      1
+    ],
+    [
+      "agent always pulls",
+      1
+    ],
+    [
+      "ai illustrations",
+      1
+    ]
+  ],
+  "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+  "url_canonical": "https://simonwillison.net/2026/Dec/5/datasette-llm",
+  "via_source_id": null
+}

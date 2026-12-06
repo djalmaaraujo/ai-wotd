@@ -1,0 +1,98 @@
+{
+  "article_id": "import-ai--df4eb01d",
+  "author": null,
+  "content_chars": 2169,
+  "content_sha256": "c22fd6335beff80f0f84484510291512723e72f555945f8eff99d6c5a8cb1e05",
+  "content_tokens": 542,
+  "fetched_at": "2026-12-06T15:36:36Z",
+  "kind": "article",
+  "published_at": "2026-11-16T14:01:15+00:00",
+  "snippet": "This repository provides the implementation of LEMMO. It converts raw complex I/Q samples into continuous signal tokens and conditions a language model to answer electromagnetic-signal questions. Two inference variants are implemented: | Variant | Intended use | IQ length |…",
+  "source_id": "import-ai",
+  "title": "GitHub - N1rv4n4/LEMMO: Implementation of LEMMO, an electromagnetic large model for raw I/Q signal recognition and description · GitHub",
+  "top_terms": [
+    [
+      "lemmo",
+      20
+    ],
+    [
+      "recognition",
+      13
+    ],
+    [
+      "description",
+      10
+    ],
+    [
+      "signal",
+      6
+    ],
+    [
+      "python",
+      5
+    ],
+    [
+      "iq",
+      4
+    ],
+    [
+      "model",
+      4
+    ],
+    [
+      "validated",
+      4
+    ],
+    [
+      "weights",
+      4
+    ],
+    [
+      "configs",
+      3
+    ],
+    [
+      "cuda",
+      3
+    ],
+    [
+      "infer",
+      3
+    ],
+    [
+      "npy",
+      3
+    ],
+    [
+      "path",
+      3
+    ],
+    [
+      "py",
+      3
+    ],
+    [
+      "question",
+      3
+    ],
+    [
+      "venv",
+      3
+    ],
+    [
+      "been validated",
+      2
+    ],
+    [
+      "complex",
+      2
+    ],
+    [
+      "config",
+      2
+    ]
+  ],
+  "url": "https://github.com/N1rv4n4/LEMMO",
+  "url_canonical": "https://github.com/N1rv4n4/LEMMO",
+  "via_source_id": "import-ai"
+}

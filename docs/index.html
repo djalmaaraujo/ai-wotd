@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Qwen4 architecture — 2026-12-05 · AI WOTD</title>
+  <title>Speculative Decoding — 2026-12-06 · AI WOTD</title>
   <link rel="stylesheet" href="/ai-wotd/style.css">
   <link rel="alternate" type="application/rss+xml" title="AI WOTD feed" href="/ai-wotd/feed.xml">
 </head>
@@ -18,113 +18,123 @@
   </header>
   <main>
 <article class="day">
-  <p class="date">2026-12-05</p>
-  <h1>Qwen4 architecture</h1>
+  <p class="date">2026-12-06</p>
+  <h1>Speculative Decoding</h1>
 
-  <p class="why">Qwen4 architecture trended today because the Qwen4-35B-A3B model weights were published on Hugging Face alongside Unsloth&#39;s optimized GGUF builds that showcase novel Engram SSD offloading and MTP inference acceleration, making high-quality MoE models practical for local deployment on modest hardware.</p>
+  <p class="why">Speculative Decoding trended today because two new preprints — DFlash and DSpark — were published on arXiv within days of each other, each proposing novel architectural improvements: diffusion-based block drafting and confidence-scheduled verification, respectively. The concurrent appearance of these papers highlights active competition to overcome the acceptance-rate decay and sequential drafting limits that have constrained prior speculative decoding methods.</p>
 
   <section class="definition">
     <h2>Definition</h2>
-    <p>Qwen4 architecture is Alibaba&#39;s latest large language model design, exemplified by the Qwen4-35B-A3B mixture-of-experts model with 35 billion total parameters and 3 billion active parameters per forward pass. It is engineered for efficient inference through innovations like Engram, which offloads less-frequently accessed parameters to SSD storage to reduce VRAM/RAM requirements, and Multi-Token Prediction (MTP), which accelerates decoding by predicting multiple tokens per step. The architecture supports both cloud deployment via Qwen Cloud API and local inference through quantized GGUF formats compatible with llama.cpp and Unsloth tooling.</p>
+    <p>Speculative decoding is an inference acceleration technique for large language models where a smaller, faster draft model generates candidate tokens that are then verified in parallel by the larger target model. Tokens accepted by the target model are kept; rejected tokens trigger a fallback to standard autoregressive generation. This reduces latency by amortizing the target model&#39;s compute over multiple draft tokens per forward pass, improving GPU utilization without sacrificing output quality.</p>
     <ul class="def-refs">
-      <li><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" rel="noreferrer">https://huggingface.co/Qwen/Qwen4-35B-A3B</a></li>
-      <li><a href="https://github.com/QwenLM/Qwen" rel="noreferrer">https://github.com/QwenLM/Qwen</a></li>
-      <li><a href="https://github.com/unslothai/unsloth" rel="noreferrer">https://github.com/unslothai/unsloth</a></li>
+      <li><a href="https://arxiv.org/abs/2211.17192" rel="noreferrer">https://arxiv.org/abs/2211.17192</a></li>
+      <li><a href="https://arxiv.org/abs/2302.01318" rel="noreferrer">https://arxiv.org/abs/2302.01318</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Speculative_decoding" rel="noreferrer">https://en.wikipedia.org/wiki/Speculative_decoding</a></li>
     </ul>
   </section>
 
   <section class="summary">
     <h2>Today in AI</h2>
-    <p>Alibaba&#39;s Qwen team released the Qwen4-35B-A3B mixture-of-experts model on Hugging Face, making 35B total parameters with 3B active weights available in Transformers, vLLM, and SGLang formats. The release coincides with Unsloth&#39;s GGUF quantizations that introduce Engram SSD offloading, enabling 3-bit inference on 18GB RAM, and optional Multi-Token Prediction (MTP) for faster decoding. Qwen Cloud provides a managed API under the model name qwen4-35b-a3b with built-in tooling. The community has rapidly adopted the architecture for local deployment via llama.cpp and Unsloth Desktop, highlighting a shift toward efficient inference on consumer hardware.</p>
+    <p>New research on arXiv shows speculative decoding remains a focal point for accelerating LLM inference. The DFlash paper introduces block diffusion drafting to replace autoregressive draft models, enabling parallel token proposal and verification in a single forward pass. Meanwhile, DSpark proposes confidence-scheduled verification with semi-autoregressive generation to curb acceptance decay in long draft blocks. Both approaches target the sequential bottleneck that limits GPU utilization during autoregressive decoding. The flurry of diffusion-based and scheduling innovations signals a shift from simple draft-model heuristics toward structured parallel drafting mechanisms.</p>
   </section>
 
   <section class="evidence">
     <h2>Evidence (2)</h2>
     <ul>
       <li>
-        <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" rel="noreferrer">Qwen/Qwen4-35B-A3B · Hugging Face</a>
+        <a href="https://arxiv.org/abs/2602.06036" rel="noreferrer">[2602.06036] DFlash: Block Diffusion for Flash Speculative Decoding</a>
         <span class="meta">
-          latent-space          · 2026-12-05
+          latent-space          · 2026-12-06
         </span>
-<blockquote>This repository contains model weights and configuration files for the post-trained model in the Hugging Face Transformers format. These artifacts are compatible with Hugging Face Transformers, vLLM, SGLang, TokenSpeed, etc. For users seeking managed, scalable inference without…</blockquote>      </li>
+<blockquote>Computer Science &gt; Computation and Language Title:DFlash: Block Diffusion for Flash Speculative Decoding View PDF HTML (experimental)Abstract:Autoregressive large language models (LLMs) deliver strong performance but require inherently sequential decoding, leading to high…</blockquote>      </li>
       <li>
-        <a href="https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF" rel="noreferrer">unsloth/Qwen4-35B-A3B-GGUF · Hugging Face</a>
+        <a href="https://arxiv.org/abs/2607.05147" rel="noreferrer">[2607.05147] DSpark: Confidence-Scheduled Speculative Decoding with Semi-Autoregressive Generation</a>
         <span class="meta">
-          latent-space          · 2026-12-05
+          latent-space          · 2026-12-06
         </span>
-<blockquote>Read our How to Run Qwen4-35B-A3B Guide! Unsloth Dynamic v3.1 GGUFs achieve superior accuracy for local inference. - Qwen4’s Engram offloads to SSD, reducing RAM/VRAM use. Unsloth Desktop automates this, enabling 3-bit GGUF run on 18GB RAM. You can swap n-grams. Engram Guide…</blockquote>      </li>
+<blockquote>Computer Science &gt; Artificial Intelligence Title:DSpark: Confidence-Scheduled Speculative Decoding with Semi-Autoregressive Generation View PDF HTML (experimental)Abstract:Speculative decoding accelerates Large Language Model (LLM) inference by decoupling draft generation from…</blockquote>      </li>
     </ul>
   </section>
 
   <section class="candidates">
     <h2>Candidates</h2>
     <ol>
-      <li>eci <span class="meta">tf=51, df=2, score=282.12</span></li>
-      <li>niko1221 <span class="meta">tf=24, df=2, score=108.15</span></li>
-      <li>mlx-vlm <span class="meta">tf=17, df=2, score=68.79</span></li>
-      <li>pretraining loss <span class="meta">tf=16, df=2, score=63.46</span></li>
-      <li>pacing <span class="meta">tf=15, df=2, score=58.22</span></li>
-      <li>the qwen4 <span class="meta">tf=13, df=3, score=54.89</span></li>
-      <li>repetition <span class="meta">tf=11, df=3, score=43.73</span></li>
-      <li>unsloth desktop <span class="meta">tf=12, df=2, score=43.09</span></li>
-      <li>loss <span class="meta">tf=79, df=3, score=40.91</span></li>
-      <li>circles <span class="meta">tf=10, df=2, score=33.57</span></li>
+      <li>lejepa <span class="meta">tf=8, df=3, score=26.37</span></li>
+      <li>dflash <span class="meta">tf=8, df=2, score=23.44</span></li>
+      <li>mind viruses <span class="meta">tf=8, df=2, score=23.44</span></li>
+      <li>viruses <span class="meta">tf=8, df=2, score=23.44</span></li>
+      <li>fixed-point <span class="meta">tf=7, df=2, score=19.41</span></li>
+      <li>neurips <span class="meta">tf=7, df=2, score=19.41</span></li>
+      <li>collaborators <span class="meta">tf=18, df=9, score=18.07</span></li>
+      <li>community <span class="meta">tf=27, df=9, score=17.60</span></li>
+      <li>experimental <span class="meta">tf=18, df=9, score=17.43</span></li>
+      <li>alphaxiv <span class="meta">tf=6, df=2, score=15.57</span></li>
     </ol>
   </section>
 
   <section class="queried-links">
     <details>
-      <summary>All queried links (10)</summary>
+      <summary>All queried links (12)</summary>
       <ul>
         <li>
-          <a href="https://bair.berkeley.edu/blog/2026/12/05/fantasticml" rel="noreferrer">Fantastic ML Discoveries and Where to Find Them</a>
+          <a href="https://codenewsletter.ai/p/how-devs-ship-securely-with-coding-agents" rel="noreferrer">How devs ship securely with coding agents</a>
           <span class="meta">
-            bair · Berkeley AI Research Blog          </span>
+            codenewsletter · Code Newsletter          </span>
         </li>
         <li>
-          <a href="https://github.com/ggml-org/llama.cpp/pull/33626" rel="noreferrer">model: qwen4 by ngxson · Pull Request #33626 · ggml-org/llama.cpp · GitHub</a>
+          <a href="https://arxiv.org/abs/2606.18206" rel="noreferrer">[2606.18206] Fixed-Point Reasoners: Stable and Adaptive Deep Looped Transformers</a>
           <span class="meta">
             latent-space          </span>
         </li>
         <li>
-          <a href="https://github.com/Niko1221/Strata/pull/7807" rel="noreferrer">[Engine] Support Qwen4-35B-A3B (q4_lite): fused tensors, MTP skip, and qwen4 tokenizer by J-Reed700 · Pull Request #7807 · Niko1221/Strata · GitHub</a>
+          <a href="https://arxiv.org/abs/2608.10218" rel="noreferrer">[2608.10218] Mind Viruses: Self-Propagating Ideas in Multi-Agent LLM Systems</a>
           <span class="meta">
             latent-space          </span>
         </li>
         <li>
-          <a href="https://epoch.ai/eci?view=table" rel="noreferrer">Epoch Capabilities Index | Epoch AI</a>
+          <a href="https://www.alphaxiv.org/conferences/neurips/2026" rel="noreferrer">NeurIPS 2026 papers | alphaXiv</a>
           <span class="meta">
             latent-space          </span>
         </li>
         <li>
-          <a href="https://unsloth.ai/docs/models/qwen4" rel="noreferrer">Qwen4 35B-A3B: How to Run Locally | Unsloth Documentation</a>
+          <a href="https://arxiv.org/abs/2610.02140" rel="noreferrer">[2610.02140] Finetuning with Sampling: SFT Learns Better Than You Think</a>
           <span class="meta">
             latent-space          </span>
         </li>
         <li>
-          <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" rel="noreferrer">Qwen/Qwen4-35B-A3B · Hugging Face</a>
+          <a href="https://arxiv.org/abs/2512.18792" rel="noreferrer">[2512.18792] The Dead Salmons of AI Interpretability</a>
           <span class="meta">
             latent-space          </span>
         </li>
         <li>
-          <a href="https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF" rel="noreferrer">unsloth/Qwen4-35B-A3B-GGUF · Hugging Face</a>
+          <a href="https://arxiv.org/abs/2511.08544" rel="noreferrer">[2511.08544] LeJEPA: Provable and Scalable Self-Supervised Learning Without the Heuristics</a>
           <span class="meta">
             latent-space          </span>
         </li>
         <li>
-          <a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier" rel="noreferrer">Measuring model capabilities for pacing the frontier \ Anthropic</a>
+          <a href="https://arxiv.org/abs/2602.06036" rel="noreferrer">[2602.06036] DFlash: Block Diffusion for Flash Speculative Decoding</a>
           <span class="meta">
             latent-space          </span>
         </li>
         <li>
-          <a href="https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve" rel="noreferrer">[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.</a>
+          <a href="https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv" rel="noreferrer">Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv</a>
           <span class="meta">
-            latent-space · swyx .ai          </span>
+            latent-space · Latent.Space          </span>
         </li>
         <li>
-          <a href="https://simonwillison.net/2026/Dec/5/lawrence-lessig" rel="noreferrer">Quoting Lawrence Lessig</a>
+          <a href="https://arxiv.org/abs/2604.21106" rel="noreferrer">[2604.21106] How Much Is One Recurrence Worth? Iso-Depth Scaling Laws for Looped Language Models</a>
           <span class="meta">
-            simonwillison · Simon Willison          </span>
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://arxiv.org/abs/2607.05147" rel="noreferrer">[2607.05147] DSpark: Confidence-Scheduled Speculative Decoding with Semi-Autoregressive Generation</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://arxiv.org/abs/2610.11959" rel="noreferrer">[2610.11959] MiMo-V2.6: Scaling Reinforcement Learning Towards Self-Improvement</a>
+          <span class="meta">
+            latent-space          </span>
         </li>
       </ul>
     </details>
@@ -135,7 +145,7 @@
 </article>
   </main>
   <footer>
-    <p>Updated 2026-12-05T15:36:55+00:00. Built from public RSS, newsletters, and X.
+    <p>Updated 2026-12-06T15:37:42+00:00. Built from public RSS, newsletters, and X.
     Short attributed snippets shown under fair use; full text is never
     redistributed. <a href="https://github.com/djalmaaraujo/ai-wotd">Source</a>.</p>
   </footer>

@@ -1,0 +1,98 @@
+{
+  "article_id": "import-ai--09ea2480",
+  "author": null,
+  "content_chars": 36916,
+  "content_sha256": "c20baaf7d1f0a8d82b7df1267e935ec3cc85e6b2af45986823849c4db0eb74bd",
+  "content_tokens": 9229,
+  "fetched_at": "2026-12-06T15:36:37Z",
+  "kind": "article",
+  "published_at": "2026-11-09T13:31:34+00:00",
+  "snippet": "Distributed Shampoo is a preconditioned stochastic gradient optimizer in the adaptive gradient (Adagrad) family of methods [1, 2]. It converges faster by leveraging neural network-specific structures to achieve comparable model quality/accuracy in fewer iterations or epochs at…",
+  "source_id": "import-ai",
+  "title": "optimizers/distributed_shampoo/README.md at main · facebookresearch/optimizers · GitHub",
+  "top_terms": [
+    [
+      "model",
+      83
+    ],
+    [
+      "shampoo",
+      57
+    ],
+    [
+      "distributed",
+      55
+    ],
+    [
+      "import",
+      51
+    ],
+    [
+      "torch",
+      48
+    ],
+    [
+      "meta",
+      46
+    ],
+    [
+      "optimizer",
+      43
+    ],
+    [
+      "parameters",
+      41
+    ],
+    [
+      "rank",
+      40
+    ],
+    [
+      "config",
+      39
+    ],
+    [
+      "decay",
+      38
+    ],
+    [
+      "preconditioner",
+      38
+    ],
+    [
+      "weight",
+      37
+    ],
+    [
+      "lr",
+      34
+    ],
+    [
+      "device",
+      31
+    ],
+    [
+      "distributedshampoo",
+      31
+    ],
+    [
+      "world",
+      31
+    ],
+    [
+      "epsilon",
+      28
+    ],
+    [
+      "frequency",
+      28
+    ],
+    [
+      "momentum",
+      26
+    ]
+  ],
+  "url": "https://github.com/facebookresearch/optimizers/blob/main/distributed_shampoo/README.md",
+  "url_canonical": "https://github.com/facebookresearch/optimizers/blob/main/distributed_shampoo/README.md",
+  "via_source_id": "import-ai"
+}
