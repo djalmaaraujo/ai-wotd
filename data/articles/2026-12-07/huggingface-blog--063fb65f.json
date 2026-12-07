@@ -1,0 +1,98 @@
+{
+  "article_id": "huggingface-blog--063fb65f",
+  "author": "Hugging Face Blog",
+  "content_chars": 32845,
+  "content_sha256": "fa2ddad884b88b185b053298a3589294a5fe936ad739f0f55c0201e5b4d2c8b2",
+  "content_tokens": 8211,
+  "fetched_at": "2026-12-07T19:10:23Z",
+  "kind": "article",
+  "published_at": "2026-12-07T00:00:00+00:00",
+  "snippet": "The community is training harness adapters to make open-weight models work better in the tools people already use. We’ll show what we learned from training Inkling 2 Mini adapters for six harnesses, how we chose tasks and evaluated the results, and how to use the same recipe to…",
+  "source_id": "huggingface-blog",
+  "title": "Harness Adapters for All, Now!",
+  "top_terms": [
+    [
+      "tasks",
+      85
+    ],
+    [
+      "model",
+      47
+    ],
+    [
+      "training",
+      45
+    ],
+    [
+      "figure",
+      43
+    ],
+    [
+      "harness",
+      42
+    ],
+    [
+      "pi",
+      38
+    ],
+    [
+      "across",
+      37
+    ],
+    [
+      "task",
+      34
+    ],
+    [
+      "base",
+      28
+    ],
+    [
+      "adapter",
+      26
+    ],
+    [
+      "groups",
+      24
+    ],
+    [
+      "step",
+      24
+    ],
+    [
+      "rollouts",
+      23
+    ],
+    [
+      "hard",
+      22
+    ],
+    [
+      "tokens",
+      22
+    ],
+    [
+      "run",
+      19
+    ],
+    [
+      "adapters",
+      16
+    ],
+    [
+      "base model",
+      16
+    ],
+    [
+      "calls",
+      16
+    ],
+    [
+      "reward",
+      16
+    ]
+  ],
+  "url": "https://huggingface.co/blog/harness-adapters-for-all",
+  "url_canonical": "https://huggingface.co/blog/harness-adapters-for-all",
+  "via_source_id": null
+}

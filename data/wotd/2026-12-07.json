@@ -1,0 +1,257 @@
+{
+  "candidates": [
+    {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "avg_tf_baseline": 7.2941,
+      "df_today": 2,
+      "score": 21.258223,
+      "term": "harness",
+      "tf_today": 45
+    },
+    {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "avg_tf_baseline": 8.5882,
+      "df_today": 4,
+      "score": 18.297867,
+      "term": "hard",
+      "tf_today": 34
+    },
+    {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "avg_tf_baseline": 27.1667,
+      "df_today": 3,
+      "score": 16.215879,
+      "term": "tasks",
+      "tf_today": 89
+    },
+    {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 16.125835,
+      "term": "in half",
+      "tf_today": 5
+    },
+    {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "avg_tf_baseline": 13.0,
+      "df_today": 2,
+      "score": 11.59568,
+      "term": "figure",
+      "tf_today": 44
+    },
+    {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 11.587953,
+      "term": "stopping",
+      "tf_today": 4
+    },
+    {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 11.587953,
+      "term": "to track",
+      "tf_today": 4
+    },
+    {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "avg_tf_baseline": 11.8846,
+      "df_today": 3,
+      "score": 8.726636,
+      "term": "step",
+      "tf_today": 28
+    },
+    {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "avg_tf_baseline": 19.9259,
+      "df_today": 3,
+      "score": 8.20023,
+      "term": "across",
+      "tf_today": 40
+    },
+    {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 7.48599,
+      "term": "and evaluation",
+      "tf_today": 3
+    }
+  ],
+  "date": "2026-12-07",
+  "evidence_article_ids": [
+    "codenewsletter--c6731740",
+    "huggingface-blog--063fb65f"
+  ],
+  "judge": {
+    "input_tokens": 17270,
+    "model": "jev-1.14.0",
+    "pool_size": 36,
+    "signals": {
+      "agents": {
+        "dominance": 2.13,
+        "event": 0.9,
+        "form": 0.83,
+        "novelty": 0.44,
+        "specificity": 1.37
+      },
+      "coding": {
+        "dominance": 1.99,
+        "event": 0.84,
+        "form": 0.87,
+        "novelty": 0.39,
+        "specificity": 0.6
+      },
+      "companies": {
+        "dominance": 1.79,
+        "event": 0.72,
+        "form": 0.73,
+        "novelty": 0.36,
+        "specificity": 0.08
+      },
+      "comparison": {
+        "dominance": 1.43,
+        "event": 0.62,
+        "form": 0.86,
+        "novelty": 0.2,
+        "specificity": 0.26
+      },
+      "evaluation": {
+        "dominance": 1.63,
+        "event": 0.59,
+        "form": 0.9,
+        "novelty": 0.28,
+        "specificity": 1.27
+      },
+      "half": {
+        "dominance": 1.1,
+        "event": 0.62,
+        "form": 0.57,
+        "novelty": 0.45,
+        "specificity": 0.02
+      },
+      "harness": {
+        "dominance": 1.9,
+        "event": 0.72,
+        "form": 0.85,
+        "novelty": 0.65,
+        "specificity": 1.94
+      },
+      "public": {
+        "dominance": 1.19,
+        "event": 0.48,
+        "form": 0.8,
+        "novelty": 0.41,
+        "specificity": 0.08
+      },
+      "soon": {
+        "dominance": 1.48,
+        "event": 0.77,
+        "form": 0.44,
+        "novelty": 0.29,
+        "specificity": 0.12
+      },
+      "stopping": {
+        "dominance": 1.77,
+        "event": 0.27,
+        "form": 0.68,
+        "novelty": 0.61,
+        "specificity": 0.39
+      },
+      "talk": {
+        "dominance": 1.41,
+        "event": 0.74,
+        "form": 0.67,
+        "novelty": 0.18,
+        "specificity": 0.19
+      },
+      "three days": {
+        "dominance": 1.26,
+        "event": 0.58,
+        "form": 0.61,
+        "novelty": 0.45,
+        "specificity": 0.01
+      },
+      "tool": {
+        "dominance": 1.55,
+        "event": 0.66,
+        "form": 0.88,
+        "novelty": 0.35,
+        "specificity": 1.13
+      },
+      "training": {
+        "dominance": 1.81,
+        "event": 0.73,
+        "form": 0.78,
+        "novelty": 0.56,
+        "specificity": 1.54
+      },
+      "warned": {
+        "dominance": 1.3,
+        "event": 0.25,
+        "form": 0.25,
+        "novelty": 0.35,
+        "specificity": 0.06
+      }
+    },
+    "status": "ok",
+    "survivors": [
+      "harness"
+    ]
+  },
+  "label": "harness",
+  "llm": {
+    "definition": {
+      "references": [
+        "https://huggingface.co/blog/harness-adapters-for-all",
+        "https://github.com/microsoft/autogen",
+        "https://arxiv.org/abs/2304.08244"
+      ],
+      "text": "In AI, a harness is a software framework that standardizes how a language model or agent interacts with external tools, environments, or APIs — handling prompt formatting, tool calling, state management, and evaluation. Harnesses let developers swap models or tasks without rewriting integration code, and they enable systematic benchmarking of agent capabilities. Adapters are small, trainable weight modules that fine-tune a base model to a specific harness's conventions, improving tool-use accuracy without full retraining."
+    },
+    "generated_at": "2026-12-07T19:14:15.493049+00:00",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "summary": "Microsoft Research released a new coding harness that reduces agent compute costs by half, while Hugging Face published a framework for training harness adapters — lightweight weight sets that teach open-weight models to operate six distinct tool harnesses. The dual announcements highlight a shift toward making AI agents cheaper and more interoperable with existing software stacks. Meanwhile, an AI lab experiment gave three leading models $15,000 and three days to launch real companies, testing whether autonomous agents can execute complex, multi-step tasks without human intervention. The results underscore both the promise and the current limits of agentic workflows.",
+    "why": "The term 'harness' spiked because two high-profile posts on the same day used it as a central technical concept: Microsoft unveiled a coding harness that cuts agent inference costs, and Hugging Face detailed a recipe for training adapters that connect open models to six different harnesses. Both pieces frame harnesses as the critical middleware between models and tools."
+  },
+  "score": 21.258223,
+  "word": "harness"
+}

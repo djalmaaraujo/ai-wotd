@@ -1,0 +1,9133 @@
+{
+  "article_ids": [
+    "codenewsletter--c6731740",
+    "huggingface-blog--063fb65f",
+    "mit-tech-review-ai--4a2cc131",
+    "mit-tech-review-ai--b8ebc8f3",
+    "simonwillison--33bcafe6"
+  ],
+  "date": "2026-12-07",
+  "document_count": 5,
+  "terms": {
+    "able": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "able to": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "across": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 40
+    },
+    "across the": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 6
+    },
+    "added": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "James O'Donnell"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "adding": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Simon Willison"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "agent": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "Simon Willison"
+      ],
+      "df": 3,
+      "tf": 21
+    },
+    "agentic": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 4
+    },
+    "agentic web": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "agentic web is": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "agents": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 32
+    },
+    "ai assistants": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "ai companies": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "ai safety": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 4
+    },
+    "ai safety folks": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "ai world": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "ai world an": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "alarming": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "alone": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--4a2cc131"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "James O'Donnell"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "already": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "James O'Donnell"
+      ],
+      "df": 2,
+      "tf": 6
+    },
+    "always": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "James O'Donnell"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "an agent": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Simon Willison"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "an exclusive": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "an exclusive interview": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "and better": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "and business": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "and evaluation": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "and google": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "and safety": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "and serve": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "and test": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "another": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 5
+    },
+    "anthropic": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 19
+    },
+    "anymore": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "apartment": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "are hard": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "are hard to": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "around": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 3
+    },
+    "assistants": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "at anthropic": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "at it wrong": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "at least": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 4
+    },
+    "audit": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "Simon Willison"
+      ],
+      "df": 3,
+      "tf": 4
+    },
+    "automate": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "automated": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "average": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 6
+    },
+    "avoid": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Simon Willison"
+      ],
+      "df": 2,
+      "tf": 5
+    },
+    "away": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "back": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 5
+    },
+    "bad": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "based": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "based on": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "bash": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "batch": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "benchmark": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "benchmarks": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 9
+    },
+    "benign": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "James O'Donnell"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "best": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 4,
+      "tf": 4
+    },
+    "better": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 12
+    },
+    "beyond": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "big": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 4
+    },
+    "blog": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Simon Willison",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 6
+    },
+    "blog post": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 4
+    },
+    "blog post has": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "breaks": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 6
+    },
+    "breaks down": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "breakthroughs": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 5
+    },
+    "broad": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "broken": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "James O'Donnell"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "build": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 4,
+      "tf": 10
+    },
+    "building": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 4
+    },
+    "built": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 10
+    },
+    "business": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 5
+    },
+    "called": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 4
+    },
+    "calls": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 17
+    },
+    "cammarata": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "can't": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Simon Willison"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "card": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "Simon Willison"
+      ],
+      "df": 3,
+      "tf": 3
+    },
+    "catch": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "caught": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "caught up": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "celebrating": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "ceo": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 7
+    },
+    "ceo of": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "change": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 4
+    },
+    "check": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 8
+    },
+    "check how": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "check how well": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "checkpoints": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 7
+    },
+    "checkpoints for": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "chief": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 4
+    },
+    "choose": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "claim": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "claim that": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "claiming": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "claude": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "James O'Donnell",
+        "Simon Willison",
+        "Will Douglas Heaven"
+      ],
+      "df": 4,
+      "tf": 10
+    },
+    "claude to": {
+      "articles": [
+        "mit-tech-review-ai--b8ebc8f3",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Simon Willison",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "claude to help": {
+      "articles": [
+        "mit-tech-review-ai--b8ebc8f3",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Simon Willison",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "clean": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 5
+    },
+    "clean my": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "clean my apartment": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "clean san": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "clean san francisco": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "clear": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 3
+    },
+    "clearest": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "clearly": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "code": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 12
+    },
+    "code and": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "codex": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 8
+    },
+    "codex and": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "coding": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "Simon Willison",
+        "Will Douglas Heaven"
+      ],
+      "df": 4,
+      "tf": 18
+    },
+    "collected": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Simon Willison"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "coming": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "common": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 4
+    },
+    "companies": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 17
+    },
+    "company": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 9
+    },
+    "compare": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 8
+    },
+    "compared": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 4
+    },
+    "comparing": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 5
+    },
+    "comparison": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 7
+    },
+    "complete": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "compute": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "computer": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "computers": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 3
+    },
+    "confirmed": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "James O'Donnell"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "connected": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "connected get": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "connected get the": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "container": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "context": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "Simon Willison"
+      ],
+      "df": 3,
+      "tf": 6
+    },
+    "contribute": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "contribute to": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "control": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 8
+    },
+    "copy": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Simon Willison"
+      ],
+      "df": 2,
+      "tf": 4
+    },
+    "cost": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "could soon": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "create": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 5
+    },
+    "cryptography": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--4a2cc131"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "James O'Donnell"
+      ],
+      "df": 2,
+      "tf": 12
+    },
+    "cybersecurity": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--4a2cc131"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "James O'Donnell"
+      ],
+      "df": 2,
+      "tf": 4
+    },
+    "data": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 10
+    },
+    "days": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 4
+    },
+    "december": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--b8ebc8f3",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Simon Willison",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 3
+    },
+    "decided": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "decided to": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "dedicated": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Simon Willison"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "deep": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "deep dive": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "deep dive artificial": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "definitely": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "describes": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Simon Willison"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "design": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Simon Willison"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "designed": {
+      "articles": [
+        "mit-tech-review-ai--b8ebc8f3",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Simon Willison",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "designed to": {
+      "articles": [
+        "mit-tech-review-ai--b8ebc8f3",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Simon Willison",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "dev": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 7
+    },
+    "development": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 10
+    },
+    "different": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 14
+    },
+    "disaster": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "discover": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "discover special": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "discover special offers": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "dive": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 3
+    },
+    "dive artificial": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "dive artificial intelligence": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "docs": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 5
+    },
+    "domains": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 7
+    },
+    "drive": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "dropped": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 4
+    },
+    "earlier": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 4
+    },
+    "early": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 5
+    },
+    "eight": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "either": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "James O'Donnell"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "elon": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "elon musk": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "encryption": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--4a2cc131"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "James O'Donnell"
+      ],
+      "df": 2,
+      "tf": 5
+    },
+    "enough": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "entire": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "essay": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 4
+    },
+    "etc": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Simon Willison"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "evaluation": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 7
+    },
+    "events": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "every": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "James O'Donnell",
+        "Simon Willison"
+      ],
+      "df": 4,
+      "tf": 21
+    },
+    "everyone": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Simon Willison"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "example": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 5
+    },
+    "exclusive": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "exclusive interview": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "exclusive interview with": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "existing": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 4
+    },
+    "experimental": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "experiments": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Simon Willison"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "explosive": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "explosive claim": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "explosive claim that": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "false": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "familiar": {
+      "articles": [
+        "mit-tech-review-ai--b8ebc8f3",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Simon Willison",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "far": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "faster": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 4
+    },
+    "felt": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "felt like": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "field": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "James O'Donnell"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "figure": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 44
+    },
+    "file": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Simon Willison"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "files": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Simon Willison"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "final": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "finished": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "first": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "James O'Donnell",
+        "Simon Willison",
+        "Will Douglas Heaven"
+      ],
+      "df": 5,
+      "tf": 9
+    },
+    "five": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "fix": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 5
+    },
+    "folks": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "folks celebrating": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "follow": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "for example": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 4
+    },
+    "for humans": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "for humans anymore": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "francisco": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "francisco homes": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "from mit": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "from mit technology": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "frontier": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "full": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 4
+    },
+    "future": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 10
+    },
+    "gains": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "gave": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 7
+    },
+    "gemini": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "generates": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "genuine": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "get the latest": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "git": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "give": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 9
+    },
+    "give it": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 4
+    },
+    "give the": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "gives": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 6
+    },
+    "good": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 5
+    },
+    "google": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 7
+    },
+    "group": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "James O'Donnell"
+      ],
+      "df": 2,
+      "tf": 6
+    },
+    "guidance": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "guide": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "hack": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "half": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 6
+    },
+    "hand": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "hard": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 4,
+      "tf": 34
+    },
+    "hard to": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 7
+    },
+    "harness": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 45
+    },
+    "has ai safety": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "help": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "James O'Donnell",
+        "Simon Willison",
+        "Will Douglas Heaven"
+      ],
+      "df": 5,
+      "tf": 12
+    },
+    "help the": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "James O'Donnell"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "helps": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 4
+    },
+    "high": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 11
+    },
+    "history": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "hit": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 7
+    },
+    "homes": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "human": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 7
+    },
+    "human guidance": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "humanoid": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 4
+    },
+    "humanoid robot": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "humanoid robot clean": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "humanoid robots": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "humanoid robots to": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "humans": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 5
+    },
+    "humans anymore": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "image": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Simon Willison"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "images": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Simon Willison"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "immediate": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--4a2cc131"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "James O'Donnell"
+      ],
+      "df": 2,
+      "tf": 4
+    },
+    "immediate threat": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--4a2cc131"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "James O'Donnell"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "impact": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "important": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "improving": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "in half": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 5
+    },
+    "in the past": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "in-house": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "including": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "James O'Donnell"
+      ],
+      "df": 2,
+      "tf": 5
+    },
+    "increasingly": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "industry": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 6
+    },
+    "industry and": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "information": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 5
+    },
+    "information and": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "initial": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "input": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Simon Willison"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "inside": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 5
+    },
+    "instead": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 8
+    },
+    "instead of": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 4
+    },
+    "internet": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 4
+    },
+    "internet isn't": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "internet isn't just": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "interview": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "interview with": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "interview with nick": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "is sending": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "is sending humanoid": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "isn't": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "isn't just": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "isn't just for": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "issues": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "it felt": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "it felt like": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "it wrong": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "jobs": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 7
+    },
+    "joint": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--4a2cc131"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "James O'Donnell"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "just for humans": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "keep": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "James O'Donnell"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "key": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "knows": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "labs": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 7
+    },
+    "larger": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "James O'Donnell"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "last": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 8
+    },
+    "last week": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 3
+    },
+    "latest": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 3
+    },
+    "latest updates": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "latest updates from": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "launch": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "leakage": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Simon Willison"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "learning": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 8
+    },
+    "learns": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "least": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 4
+    },
+    "left": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "legitimate": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "James O'Donnell"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "let": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "James O'Donnell"
+      ],
+      "df": 3,
+      "tf": 5
+    },
+    "likely": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "James O'Donnell"
+      ],
+      "df": 2,
+      "tf": 4
+    },
+    "likely to": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "James O'Donnell"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "limit": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 13
+    },
+    "limits": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 3
+    },
+    "limits on": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "little": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Simon Willison"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "llm": {
+      "articles": [
+        "mit-tech-review-ai--b8ebc8f3",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Simon Willison",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 5
+    },
+    "locally": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Simon Willison"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "long": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 4,
+      "tf": 8
+    },
+    "longer": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "James O'Donnell"
+      ],
+      "df": 2,
+      "tf": 4
+    },
+    "looking": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "looking at": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "looking at it": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "loops": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "lost": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "lots": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "lots of": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "lots of human": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "low": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 9
+    },
+    "main": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "makes": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "making": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 4
+    },
+    "marketing": {
+      "articles": [
+        "mit-tech-review-ai--b8ebc8f3",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Simon Willison",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "math": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 5
+    },
+    "matter": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "matter of": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "matters": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "measure": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 6
+    },
+    "measured": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "measures": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "measuring": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "media": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "James O'Donnell"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "merge": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "metric": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 4
+    },
+    "metrics": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 3
+    },
+    "mit": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 4
+    },
+    "mit technology": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "mit technology review": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "model": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "Simon Willison",
+        "Will Douglas Heaven"
+      ],
+      "df": 4,
+      "tf": 56
+    },
+    "model in": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "model in the": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "models": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "Simon Willison",
+        "Will Douglas Heaven"
+      ],
+      "df": 4,
+      "tf": 33
+    },
+    "models can": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "models to": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 4
+    },
+    "monitoring": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "move": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 5
+    },
+    "moving": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "musk": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "must": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 4
+    },
+    "my apartment": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "need lots": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "need lots of": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "network": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 4
+    },
+    "next": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 4,
+      "tf": 11
+    },
+    "nick": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "nick cammarata": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "nothing": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "november": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Simon Willison"
+      ],
+      "df": 2,
+      "tf": 5
+    },
+    "nsa": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--4a2cc131"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "James O'Donnell"
+      ],
+      "df": 2,
+      "tf": 4
+    },
+    "number": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "number of": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "of comparison": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "of human": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "of human guidance": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "of personal": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "of personal ai": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "of the future": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "offers": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "ones": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "James O'Donnell"
+      ],
+      "df": 2,
+      "tf": 5
+    },
+    "open": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "openai": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 21
+    },
+    "operating": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "opposite": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "James O'Donnell"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "outcomes": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "output": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 16
+    },
+    "page": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Simon Willison"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "particular": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 4
+    },
+    "pass": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Simon Willison"
+      ],
+      "df": 2,
+      "tf": 10
+    },
+    "past": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 5
+    },
+    "people": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 6
+    },
+    "perform": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "performance": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "performed": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "personal": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 3
+    },
+    "personal ai": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "personal ai assistants": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "place": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "James O'Donnell"
+      ],
+      "df": 2,
+      "tf": 4
+    },
+    "plan": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--4a2cc131"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "James O'Donnell"
+      ],
+      "df": 2,
+      "tf": 4
+    },
+    "point": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 7
+    },
+    "points": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Simon Willison"
+      ],
+      "df": 2,
+      "tf": 10
+    },
+    "possibly": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "James O'Donnell"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "posted": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "posted on": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "potential": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 4
+    },
+    "private": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 4
+    },
+    "problem": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 6
+    },
+    "problems": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 5
+    },
+    "process": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 4
+    },
+    "processed": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Simon Willison"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "produces": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "professor": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--4a2cc131"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "James O'Donnell"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "projects": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Simon Willison"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "projects and": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Simon Willison"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "prompt": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 6
+    },
+    "prompts": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "provides": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "public": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 10
+    },
+    "publish": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "published": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 4,
+      "tf": 8
+    },
+    "put": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Simon Willison"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "quantum": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--4a2cc131"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "James O'Donnell"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "quantum computers": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--4a2cc131"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "James O'Donnell"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "ran": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 5
+    },
+    "rarely": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 3
+    },
+    "rate": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 16
+    },
+    "rate of": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "rather": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 5
+    },
+    "raw": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "re learning": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "real": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 9
+    },
+    "reason": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 3
+    },
+    "reasoning": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 13
+    },
+    "recap": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "recent": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Simon Willison",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 3
+    },
+    "referring": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "release": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Simon Willison",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 4
+    },
+    "release of": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "released": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "James O'Donnell"
+      ],
+      "df": 3,
+      "tf": 4
+    },
+    "requires": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "research": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 6
+    },
+    "researcher": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 5
+    },
+    "researcher whose": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "researchers": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "result": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 6
+    },
+    "results": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 9
+    },
+    "reveals": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "review": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 5
+    },
+    "review discover": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "review discover special": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "right": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 8
+    },
+    "rise": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "rise of": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "rise of personal": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "risk": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 4
+    },
+    "robot": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "robot clean": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "robot clean my": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "robotics": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "robotics is": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "robotics is sending": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "robots": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "robots to": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "robots to clean": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "rose": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "roughly": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 6
+    },
+    "run": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "James O'Donnell",
+        "Simon Willison"
+      ],
+      "df": 4,
+      "tf": 24
+    },
+    "runaway": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "running": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 4
+    },
+    "runs": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 20
+    },
+    "safe": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "James O'Donnell"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "safety": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 8
+    },
+    "safety folks": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "safety folks celebrating": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "said": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 12
+    },
+    "san": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "san francisco": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "san francisco homes": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "sandbox": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 6
+    },
+    "sandboxes": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "scanning": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "science": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 3
+    },
+    "scientific": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "score": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 4
+    },
+    "scores": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 11
+    },
+    "scores rose": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "second": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 4
+    },
+    "security": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 5
+    },
+    "seeing": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "self-improvement": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 6
+    },
+    "sending": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 3
+    },
+    "sending humanoid": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "sending humanoid robots": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "sensitive": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "sent": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "James O'Donnell"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "series": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "series of": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "serve": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "server": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Simon Willison"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "set": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 14
+    },
+    "setting": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "setups": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "several": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "shaping": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "share": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 9
+    },
+    "shared": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 9
+    },
+    "show": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Simon Willison"
+      ],
+      "df": 2,
+      "tf": 4
+    },
+    "show up": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Simon Willison"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "shows": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 6
+    },
+    "sign": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 5
+    },
+    "signals": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 4
+    },
+    "silicon": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "silicon valley": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "simple": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "simply": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "since": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 5
+    },
+    "since the": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "single": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 8
+    },
+    "six": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 5
+    },
+    "small": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 6
+    },
+    "smaller": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "social": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--4a2cc131"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "James O'Donnell"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "solve": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 8
+    },
+    "solved": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Simon Willison"
+      ],
+      "df": 2,
+      "tf": 15
+    },
+    "something": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "James O'Donnell",
+        "Simon Willison",
+        "Will Douglas Heaven"
+      ],
+      "df": 4,
+      "tf": 7
+    },
+    "soon": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 4,
+      "tf": 8
+    },
+    "source": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 5
+    },
+    "space": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "spacexai": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "special": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "special offers": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "specific": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "standard": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "start": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "Simon Willison"
+      ],
+      "df": 3,
+      "tf": 6
+    },
+    "startup": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "James O'Donnell",
+        "Simon Willison",
+        "Will Douglas Heaven"
+      ],
+      "df": 4,
+      "tf": 5
+    },
+    "startup tau": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "startup tau robotics": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "statement": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--4a2cc131"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "James O'Donnell"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "statements": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "stay": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "stay connected": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "stay connected get": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "step": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 28
+    },
+    "still": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 4,
+      "tf": 12
+    },
+    "still need": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "still need lots": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "stopping": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 4
+    },
+    "stories": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 4
+    },
+    "story": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--4a2cc131"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "James O'Donnell"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "stronger": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "James O'Donnell"
+      ],
+      "df": 2,
+      "tf": 4
+    },
+    "stuck": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "superhuman": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "support": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "systems": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 9
+    },
+    "talk": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "talk about": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "target": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "James O'Donnell"
+      ],
+      "df": 2,
+      "tf": 6
+    },
+    "task": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 35
+    },
+    "tasks": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 89
+    },
+    "tasks in": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 5
+    },
+    "tasks such": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "tasks such as": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "taste": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 4
+    },
+    "taste of": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "taste of the": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "tau": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "tau robotics": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "tau robotics is": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "teach": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "team": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--4a2cc131"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "James O'Donnell"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "technology": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 9
+    },
+    "technology review": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "technology review discover": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "term": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "test": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 15
+    },
+    "tests": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 5
+    },
+    "text": {
+      "articles": [
+        "mit-tech-review-ai--b8ebc8f3",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Simon Willison",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "that people": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "the agent": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "the agentic": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "the agentic web": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "the ai world": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "the average": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 5
+    },
+    "the best": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 3
+    },
+    "the company": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "the cryptography": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--4a2cc131"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "James O'Donnell"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "the development": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "the explosive": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "the explosive claim": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "the final": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "the first": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 4,
+      "tf": 5
+    },
+    "the full": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "the future": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 4
+    },
+    "the industry": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "the industry and": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "the internet": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "the internet isn't": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "the latest": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "the latest updates": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "the model": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Simon Willison",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 16
+    },
+    "the next": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 4,
+      "tf": 7
+    },
+    "the past": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "the public": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 7
+    },
+    "the raw": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "the researcher": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "the researcher whose": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "the results": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "James O'Donnell"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "the right": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "the rise": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "the rise of": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "the startup": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "the startup tau": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "the test": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "the top": {
+      "articles": [
+        "mit-tech-review-ai--b8ebc8f3",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Simon Willison",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "the weekend": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "James O'Donnell"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "they still": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "they still need": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "thing": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "threat": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--4a2cc131"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "James O'Donnell"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "three": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "James O'Donnell",
+        "Simon Willison",
+        "Will Douglas Heaven"
+      ],
+      "df": 5,
+      "tf": 16
+    },
+    "three days": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "threshold": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 4
+    },
+    "times": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 4
+    },
+    "to avoid": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Simon Willison"
+      ],
+      "df": 2,
+      "tf": 5
+    },
+    "to build": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 5
+    },
+    "to check": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "to check how": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "to clean": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "to clean san": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "to compare": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 5
+    },
+    "to control": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "to fix": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "to help": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "James O'Donnell",
+        "Simon Willison",
+        "Will Douglas Heaven"
+      ],
+      "df": 5,
+      "tf": 7
+    },
+    "to reason": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "to solve": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "to track": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 4
+    },
+    "to turn": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "together": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "token": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 14
+    },
+    "tokens": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 23
+    },
+    "told": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "tool": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "Simon Willison",
+        "Will Douglas Heaven"
+      ],
+      "df": 4,
+      "tf": 19
+    },
+    "tool that": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Simon Willison"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "tools": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "Simon Willison"
+      ],
+      "df": 3,
+      "tf": 6
+    },
+    "top": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "James O'Donnell",
+        "Simon Willison",
+        "Will Douglas Heaven"
+      ],
+      "df": 5,
+      "tf": 13
+    },
+    "top of": {
+      "articles": [
+        "mit-tech-review-ai--b8ebc8f3",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Simon Willison",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "top stories": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "total": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "toward": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "track": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 4
+    },
+    "train": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 13
+    },
+    "trained": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 12
+    },
+    "training": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 48
+    },
+    "training and": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "training and evaluation": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "treat": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "true": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "James O'Donnell"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "trust": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 3
+    },
+    "try": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 5
+    },
+    "turn": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 5
+    },
+    "turns": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 4
+    },
+    "two": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 9
+    },
+    "types": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "James O'Donnell"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "unexpected": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "upcoming": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "upcoming events": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "updates": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 4,
+      "tf": 7
+    },
+    "updates from": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "updates from mit": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "upended": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "upended the": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "upended the ai": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "us": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 4,
+      "tf": 12
+    },
+    "useful": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "Simon Willison",
+        "Will Douglas Heaven"
+      ],
+      "df": 4,
+      "tf": 6
+    },
+    "uses": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "Simon Willison"
+      ],
+      "df": 3,
+      "tf": 3
+    },
+    "using claude": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "valley": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "value": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "version": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "versions": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 6
+    },
+    "viral": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 4
+    },
+    "viral blog": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "viral blog post": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "vs": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "vulnerabilities": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "warned": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--4a2cc131"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "James O'Donnell"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "warnings": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "watch": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 4
+    },
+    "watched": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "way": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 7
+    },
+    "ways": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "ways to": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "we decided": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "we decided to": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "we were looking": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "web": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "web is": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "web is here": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "weekend": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "James O'Donnell"
+      ],
+      "df": 2,
+      "tf": 4
+    },
+    "went": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 4
+    },
+    "were looking": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "were looking at": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "whether": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 7
+    },
+    "whether it": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "whose": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 4
+    },
+    "wide": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "with nick": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "with nick cammarata": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "with the rise": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "without": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "James O'Donnell",
+        "Simon Willison",
+        "Will Douglas Heaven"
+      ],
+      "df": 5,
+      "tf": 12
+    },
+    "word": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 3
+    },
+    "word viral": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "word viral blog": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "work": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 12
+    },
+    "work on": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "workflows": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 5
+    },
+    "working": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--4a2cc131"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "James O'Donnell"
+      ],
+      "df": 2,
+      "tf": 6
+    },
+    "works": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 4
+    },
+    "world": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 4
+    },
+    "world an": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "world an exclusive": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "worth": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Simon Willison"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "write": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 5
+    },
+    "writing": {
+      "articles": [
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 3
+    },
+    "wrong": {
+      "articles": [
+        "mit-tech-review-ai--4a2cc131",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "James O'Donnell",
+        "Will Douglas Heaven"
+      ],
+      "df": 2,
+      "tf": 2
+    },
+    "wrote": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f",
+        "mit-tech-review-ai--b8ebc8f3"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 7
+    },
+    "yet": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "mit-tech-review-ai--b8ebc8f3",
+        "simonwillison--33bcafe6"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Simon Willison",
+        "Will Douglas Heaven"
+      ],
+      "df": 3,
+      "tf": 7
+    },
+    "your agent": {
+      "articles": [
+        "codenewsletter--c6731740",
+        "huggingface-blog--063fb65f"
+      ],
+      "authors": [
+        "Code Newsletter",
+        "Hugging Face Blog"
+      ],
+      "df": 2,
+      "tf": 5
+    }
+  }
+}

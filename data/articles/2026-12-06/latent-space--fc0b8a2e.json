@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--fc0b8a2e",
+  "author": null,
+  "content_chars": 4737,
+  "content_sha256": "2e116495dc1bdc7ed06f6833374e4163a056b56d9abc47958954a69aba6a5818",
+  "content_tokens": 1184,
+  "fetched_at": "2026-12-07T19:13:46Z",
+  "kind": "article",
+  "published_at": "2026-12-06T21:52:58+00:00",
+  "snippet": "In computer science, I/O bound refers to a condition in which the time it takes to complete a computation is determined principally by the period spent waiting for input/output operations to be completed, which can be juxtaposed with being CPU bound. This circumstance arises…",
+  "source_id": "latent-space",
+  "title": "I/O bound - Wikipedia",
+  "top_terms": [
+    [
+      "cpu",
+      23
+    ],
+    [
+      "data",
+      15
+    ],
+    [
+      "the cpu",
+      13
+    ],
+    [
+      "processes",
+      12
+    ],
+    [
+      "bound",
+      10
+    ],
+    [
+      "memory",
+      9
+    ],
+    [
+      "rate",
+      8
+    ],
+    [
+      "process",
+      7
+    ],
+    [
+      "cpu and",
+      6
+    ],
+    [
+      "cpu-bound",
+      5
+    ],
+    [
+      "cpu-bound process",
+      5
+    ],
+    [
+      "faster",
+      5
+    ],
+    [
+      "main",
+      5
+    ],
+    [
+      "main memory",
+      5
+    ],
+    [
+      "o-bound",
+      5
+    ],
+    [
+      "speed",
+      5
+    ],
+    [
+      "the rate",
+      5
+    ],
+    [
+      "move",
+      4
+    ],
+    [
+      "neumann",
+      4
+    ],
+    [
+      "possible",
+      4
+    ]
+  ],
+  "url": "https://en.wikipedia.org/wiki/I/O_bound",
+  "url_canonical": "https://en.wikipedia.org/wiki/I/O_bound",
+  "via_source_id": "latent-space"
+}
