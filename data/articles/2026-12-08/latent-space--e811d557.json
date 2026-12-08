@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--e811d557",
+  "author": null,
+  "content_chars": 16936,
+  "content_sha256": "724992d1c6f37dccc3b4d160f1c32521f6459bc0712767235806c763434f43f0",
+  "content_tokens": 4234,
+  "fetched_at": "2026-12-08T18:19:11Z",
+  "kind": "article",
+  "published_at": "2026-12-08T04:26:52+00:00",
+  "snippet": "Non-uniform GGUF quantizations of a 35B-parameter, 256-expert hybrid-attention MoE, produced with GSQ and RCO. This repository provides GGUF quantizations of Qwen4-35B-A3B at four sizes: IQ2_S (2.75 bits per weight), Q2_K_XL (3.00), IQ3_XXS (3.25) and IQ3_S (3.50). In contrast…",
+  "source_id": "latent-space",
+  "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF · Hugging Face",
+  "top_terms": [
+    [
+      "gguf",
+      41
+    ],
+    [
+      "iq3",
+      33
+    ],
+    [
+      "gb",
+      32
+    ],
+    [
+      "iq2",
+      30
+    ],
+    [
+      "xxs",
+      26
+    ],
+    [
+      "table",
+      25
+    ],
+    [
+      "build",
+      21
+    ],
+    [
+      "model",
+      20
+    ],
+    [
+      "n-gram",
+      20
+    ],
+    [
+      "embedding",
+      18
+    ],
+    [
+      "file",
+      18
+    ],
+    [
+      "quantization",
+      18
+    ],
+    [
+      "token",
+      18
+    ],
+    [
+      "every",
+      17
+    ],
+    [
+      "n-gram table",
+      15
+    ],
+    [
+      "bf16",
+      13
+    ],
+    [
+      "download",
+      13
+    ],
+    [
+      "layer",
+      13
+    ],
+    [
+      "xs",
+      13
+    ],
+    [
+      "ngram",
+      12
+    ]
+  ],
+  "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+  "url_canonical": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+  "via_source_id": "latent-space"
+}

@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>harness — 2026-12-07 · AI WOTD</title>
+  <title>Point-in-Time Web Search — 2026-12-08 · AI WOTD</title>
   <link rel="stylesheet" href="/ai-wotd/style.css">
   <link rel="alternate" type="application/rss+xml" title="AI WOTD feed" href="/ai-wotd/feed.xml">
 </head>
@@ -18,88 +18,224 @@
   </header>
   <main>
 <article class="day">
-  <p class="date">2026-12-07</p>
-  <h1>harness</h1>
+  <p class="date">2026-12-08</p>
+  <h1>Point-in-Time Web Search</h1>
 
-  <p class="why">The term &#39;harness&#39; spiked because two high-profile posts on the same day used it as a central technical concept: Microsoft unveiled a coding harness that cuts agent inference costs, and Hugging Face detailed a recipe for training adapters that connect open models to six different harnesses. Both pieces frame harnesses as the critical middleware between models and tools.</p>
+  <p class="why">Point-in-Time Web Search trended because Parallel publicly launched Lookback, a production API for historical web retrieval, and Latent Space published a comparative analysis of four vendors (Parallel, Perplexity, Exa, Epochal) offering this capability for model post-training. The coverage highlights a concrete product release and a field-level survey, making the term immediately relevant to AI engineers building forecasting systems.</p>
 
   <section class="definition">
     <h2>Definition</h2>
-    <p>In AI, a harness is a software framework that standardizes how a language model or agent interacts with external tools, environments, or APIs — handling prompt formatting, tool calling, state management, and evaluation. Harnesses let developers swap models or tasks without rewriting integration code, and they enable systematic benchmarking of agent capabilities. Adapters are small, trainable weight modules that fine-tune a base model to a specific harness&#39;s conventions, improving tool-use accuracy without full retraining.</p>
+    <p>Point-in-Time Web Search is a retrieval capability that returns search results, page content, or extracted data as they existed at a specific historical timestamp, rather than the current live web. It is implemented via archived indexes (e.g., Common Crawl snapshots, Wayback Machine) or vendor-maintained temporal indexes. In AI, it prevents data leakage during model training and evaluation by ensuring models only see information available up to a cutoff date, which is critical for forecasting, backtesting, and reproducible research.</p>
     <ul class="def-refs">
-      <li><a href="https://huggingface.co/blog/harness-adapters-for-all" rel="noreferrer">https://huggingface.co/blog/harness-adapters-for-all</a></li>
-      <li><a href="https://github.com/microsoft/autogen" rel="noreferrer">https://github.com/microsoft/autogen</a></li>
-      <li><a href="https://arxiv.org/abs/2304.08244" rel="noreferrer">https://arxiv.org/abs/2304.08244</a></li>
+      <li><a href="https://docs.parallel.ai/search/lookback" rel="noreferrer">https://docs.parallel.ai/search/lookback</a></li>
+      <li><a href="https://latent.space/p/time-travel/" rel="noreferrer">https://latent.space/p/time-travel/</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Wayback_Machine" rel="noreferrer">https://en.wikipedia.org/wiki/Wayback_Machine</a></li>
     </ul>
   </section>
 
   <section class="summary">
     <h2>Today in AI</h2>
-    <p>Microsoft Research released a new coding harness that reduces agent compute costs by half, while Hugging Face published a framework for training harness adapters — lightweight weight sets that teach open-weight models to operate six distinct tool harnesses. The dual announcements highlight a shift toward making AI agents cheaper and more interoperable with existing software stacks. Meanwhile, an AI lab experiment gave three leading models $15,000 and three days to launch real companies, testing whether autonomous agents can execute complex, multi-step tasks without human intervention. The results underscore both the promise and the current limits of agentic workflows.</p>
+    <p>Parallel launched Lookback, a point-in-time web search API that returns search and extraction results as of any past date, joining Perplexity, Exa, and Epochal in offering &#34;web time travel&#34; capabilities. The feature targets model labs post-training forecasting agents, enabling them to retrieve historical web snapshots without contamination from future information. Parallel product lead Ipshita Agarwal announced the Parallel for Model Labs initiative alongside the release. Mantic demonstrated the utility by generating 100,000 forecasts for S&amp;P 500 companies across 50 scenarios using similar temporal retrieval. The trend reflects growing demand for reproducible, leakage-free training data in financial and geopolitical forecasting.</p>
   </section>
 
   <section class="evidence">
-    <h2>Evidence (2)</h2>
+    <h2>Evidence (3)</h2>
     <ul>
       <li>
-        <a href="https://codenewsletter.ai/p/this-lab-gave-ai-agents-15k-to-build-real-companies" rel="noreferrer">This lab gave AI agents $15K to build real companies</a>
+        <a href="https://docs.parallel.ai/search/lookback" rel="noreferrer">Lookback: Point-in-Time Web Search - Parallel</a>
         <span class="meta">
-          codenewsletter · Code Newsletter          · 2026-12-07
+          latent-space          · 2026-12-08
         </span>
-<blockquote>This lab gave AI agents $15K to build real companies This lab gave AI agents $15K to build real companies Also: How a Senior dev runs parallel agents Dec 7, 2026 Welcome back. Can an AI agent start a company and turn a real profit with no human help? One AI lab gave three top…</blockquote>      </li>
+<blockquote>For AI agents: a documentation index is available at https://docs.parallel.ai/llms.txt. The full text of all docs is at https://docs.parallel.ai/llms-full.txt. You may also fetch any page as Markdown by appending Lookback returns Search and Extract results as of a past date and…</blockquote>      </li>
       <li>
-        <a href="https://huggingface.co/blog/harness-adapters-for-all" rel="noreferrer">Harness Adapters for All, Now!</a>
+        <a href="https://latent.space/p/time-travel" rel="noreferrer">How Web Time Travel Helps Post-Train Models in Forecasting</a>
         <span class="meta">
-          huggingface-blog · Hugging Face Blog          · 2026-12-07
+          latent-space · Richard MacManus          · 2026-12-08
         </span>
-<blockquote>The community is training harness adapters to make open-weight models work better in the tools people already use. We’ll show what we learned from training Inkling 2 Mini adapters for six harnesses, how we chose tasks and evaluated the results, and how to use the same recipe to…</blockquote>      </li>
+<blockquote>The Wayback Machine has always been a valued part of the web ecosystem, because it lets you look back at a previous version of a website and compare it to the current version. Now, looking back at the web’s history is starting to be used in model post-training — especially for…</blockquote>      </li>
+      <li>
+        <a href="https://blog.mantic.com/p/training-a-scalable-forecasting-agent" rel="noreferrer">Training a scalable forecasting agent - Mantic</a>
+        <span class="meta">
+          latent-space          · 2026-12-08
+        </span>
+<blockquote>This week, we published a post with Thinking Machines on how we post-trained Inkling 2 Small to match Fable 5.2 medium at 1/15th the cost. Read the full post here. Using our agent, we produced 100,000 forecasts for S&amp;P 500 companies’ 2027 revenue and earnings per share across 50…</blockquote>      </li>
     </ul>
   </section>
 
   <section class="candidates">
     <h2>Candidates</h2>
     <ol>
-      <li>harness <span class="meta">tf=45, df=2, score=21.26</span></li>
-      <li>hard <span class="meta">tf=34, df=4, score=18.30</span></li>
-      <li>tasks <span class="meta">tf=89, df=3, score=16.22</span></li>
-      <li>in half <span class="meta">tf=5, df=2, score=16.13</span></li>
-      <li>figure <span class="meta">tf=44, df=2, score=11.60</span></li>
-      <li>stopping <span class="meta">tf=4, df=2, score=11.59</span></li>
-      <li>to track <span class="meta">tf=4, df=2, score=11.59</span></li>
-      <li>step <span class="meta">tf=28, df=3, score=8.73</span></li>
-      <li>across <span class="meta">tf=40, df=3, score=8.20</span></li>
-      <li>and evaluation <span class="meta">tf=3, df=2, score=7.49</span></li>
+      <li>scraper <span class="meta">tf=61, df=3, score=300.48</span></li>
+      <li>apify <span class="meta">tf=52, df=3, score=246.41</span></li>
+      <li>cjk <span class="meta">tf=31, df=5, score=142.10</span></li>
+      <li>iq4 <span class="meta">tf=30, df=4, score=129.61</span></li>
+      <li>leaks <span class="meta">tf=28, df=5, score=124.70</span></li>
+      <li>mantic <span class="meta">tf=28, df=4, score=118.62</span></li>
+      <li>web search <span class="meta">tf=23, df=8, score=110.82</span></li>
+      <li>rp-bench <span class="meta">tf=25, df=5, score=107.73</span></li>
+      <li>qwen4-35b-a3b-unbound <span class="meta">tf=23, df=5, score=96.67</span></li>
+      <li>gb vram <span class="meta">tf=21, df=4, score=81.66</span></li>
     </ol>
   </section>
 
   <section class="queried-links">
     <details>
-      <summary>All queried links (5)</summary>
+      <summary>All queried links (31)</summary>
       <ul>
         <li>
-          <a href="https://codenewsletter.ai/p/this-lab-gave-ai-agents-15k-to-build-real-companies" rel="noreferrer">This lab gave AI agents $15K to build real companies</a>
+          <a href="https://aibreakfast.beehiiv.com/p/openai-and-anthropic-say-their-models-found-major-weaknesses-in-cryptography-in-use-today" rel="noreferrer">OpenAI and Anthropic say their models found major weaknesses in cryptography in use today</a>
+          <span class="meta">
+            aibreakfast · AI Breakfast          </span>
+        </li>
+        <li>
+          <a href="https://codenewsletter.ai/p/this-new-model-comes-with-real-time-vision-and-unlimited-memory" rel="noreferrer">This new model comes with real-time vision and unlimited memory</a>
           <span class="meta">
             codenewsletter · Code Newsletter          </span>
         </li>
         <li>
-          <a href="https://huggingface.co/blog/harness-adapters-for-all" rel="noreferrer">Harness Adapters for All, Now!</a>
+          <a href="https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images" rel="noreferrer">Nano Banana 3 brings precise creative control to your images</a>
+          <span class="meta">
+            google-deepmind · Google DeepMind Blog          </span>
+        </li>
+        <li>
+          <a href="https://huggingface.co/blog/ssh-post-quantum" rel="noreferrer">Post-quantum SSH on the Hub</a>
           <span class="meta">
             huggingface-blog · Hugging Face Blog          </span>
         </li>
         <li>
-          <a href="https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away" rel="noreferrer">AI’s cryptography scare exposed a communication problem that isn’t going away</a>
+          <a href="https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-GGUF" rel="noreferrer">nokeepai/Qwen4-35B-A3B-Unbound-GGUF · Hugging Face</a>
           <span class="meta">
-            mit-tech-review-ai · James O&#39;Donnell          </span>
+            latent-space          </span>
         </li>
         <li>
-          <a href="https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point" rel="noreferrer">OpenAI’s chief scientist: “We must establish a stopping point”</a>
+          <a href="https://latent.space/p/apify" rel="noreferrer">⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify</a>
           <span class="meta">
-            mit-tech-review-ai · Will Douglas Heaven          </span>
+            latent-space · Latent.Space          </span>
         </li>
         <li>
-          <a href="https://simonwillison.net/2026/Dec/7/llm-ui-smells" rel="noreferrer">LLM UI Smells &amp; How to Avoid Them</a>
+          <a href="https://blog.neurips.cc/2026/12/07/announcing-the-2026-sejnowski-hinton-prize" rel="noreferrer">Announcing the 2026 Sejnowski-Hinton Prize – NeurIPS Blog</a>
           <span class="meta">
-            simonwillison · Simon Willison          </span>
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://exa.ai/blog/exa-snapshot" rel="noreferrer">Introducing Exa Snapshot, A New Way to Search the Past | Exa Blog</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/tree/main/MTP" rel="noreferrer">MTP/ · unsloth/Qwen4-35B-A3B-GGUF at main</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://exa.ai/blog/announcing-series-c" rel="noreferrer">Exa Raises $250M Series C to Build the Search Engine for AIs | Exa Blog</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report" rel="noreferrer">[AINews] Top 100 Papers of 2026 and  NeurIPS 2026 field report</a>
+          <span class="meta">
+            latent-space · swyx .ai          </span>
+        </li>
+        <li>
+          <a href="https://docs.parallel.ai/search/lookback" rel="noreferrer">Lookback: Point-in-Time Web Search - Parallel</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://lukaszgawenda.com/benchmarks" rel="noreferrer">Benchmarks · Łukasz Gawenda</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://parallel.ai/blog/series-b" rel="noreferrer">Parallel Raises Series B at a $2B Valuation | Parallel</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://latent.space/p/time-travel" rel="noreferrer">How Web Time Travel Helps Post-Train Models in Forecasting</a>
+          <span class="meta">
+            latent-space · Richard MacManus          </span>
+        </li>
+        <li>
+          <a href="https://thinkingmachines.ai/news/training-a-scalable-forecasting-agent" rel="noreferrer">Training a Scalable Forecasting Agent (Guest Post with Mantic) - Thinking Machines Lab</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://parallel.ai/blog/parallel-for-model-labs" rel="noreferrer">Parallel for Model Labs: one web stack from training to production | Parallel</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound" rel="noreferrer">nokeepai/Qwen4-35B-A3B-Unbound · Hugging Face</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://blog.mantic.com/p/training-a-scalable-forecasting-agent" rel="noreferrer">Training a scalable forecasting agent - Mantic</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://blog.apify.com/run-by-apify-2026-keynote" rel="noreferrer">Run by Apify 2026 keynote: software&#39;s next user is an agent</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://nokeep.ai/labs/models/qwen4-unbound" rel="noreferrer">Qwen4-35B-A3B-Unbound v1.1 · nokeep labs</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://parallel.ai/blog/decisions-api" rel="noreferrer">Parallel Decisions API: web-grounded classification | Parallel</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://blogs.nvidia.com/blog/neurips-open-models-research" rel="noreferrer">NVIDIA Open Models Invite Researchers to Break Ground Across Fields | NVIDIA Blog</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://github.com/IST-DASLab/GSQ-RCO-eval" rel="noreferrer">GitHub - IST-DASLab/GSQ-RCO-eval: Evaluation guide for GSQ-RCO models on GPQA-Diamond, AIME25, and LiveCodeBench v6 using vLLM or llama.cpp. · GitHub</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://nokeep.ai/" rel="noreferrer">nokeep — Private AI for Chat, Images &amp; Video</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF" rel="noreferrer">ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF · Hugging Face</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://apify.com/store" rel="noreferrer">Apify Store - 153,000+ web data and automation tools · Apify</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://mantic.com/" rel="noreferrer">Mantic | Superhuman AI forecasting</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://blog.archive.org/2025/10/31/one-trillion-web-pages-archived-internet-archive-celebrates-a-civilization-scale-milestone" rel="noreferrer">One Trillion Web Pages Archived: Internet Archive Celebrates a Civilization-Scale Milestone - Internet Archive Blogs</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world" rel="noreferrer">The creator of Pokémon Go has built an AI model that mirrors the real world</a>
+          <span class="meta">
+            mit-tech-review-ai · Amit Katwala          </span>
+        </li>
+        <li>
+          <a href="https://openai.com/index/millennium-expands-openai-access" rel="noreferrer">Millennium expands access to OpenAI models and expertise</a>
+          <span class="meta">
+            openai-blog · OpenAI Blog          </span>
         </li>
       </ul>
     </details>
@@ -110,7 +246,7 @@
 </article>
   </main>
   <footer>
-    <p>Updated 2026-12-07T19:14:19+00:00. Built from public RSS, newsletters, and X.
+    <p>Updated 2026-12-08T18:19:47+00:00. Built from public RSS, newsletters, and X.
     Short attributed snippets shown under fair use; full text is never
     redistributed. <a href="https://github.com/djalmaaraujo/ai-wotd">Source</a>.</p>
   </footer>

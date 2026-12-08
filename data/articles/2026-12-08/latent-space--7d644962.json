@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--7d644962",
+  "author": null,
+  "content_chars": 3807,
+  "content_sha256": "27fff413d5855306a2af8f65866d3ff4cd64b55e1d9cc2c8a637283cee866292",
+  "content_tokens": 951,
+  "fetched_at": "2026-12-08T18:19:08Z",
+  "kind": "article",
+  "published_at": "2026-12-08T15:00:00+00:00",
+  "snippet": "This week, we published a post with Thinking Machines on how we post-trained Inkling 2 Small to match Fable 5.2 medium at 1/15th the cost. Read the full post here. Using our agent, we produced 100,000 forecasts for S&P 500 companies’ 2027 revenue and earnings per share across 50…",
+  "source_id": "latent-space",
+  "title": "Training a scalable forecasting agent - Mantic",
+  "top_terms": [
+    [
+      "model",
+      8
+    ],
+    [
+      "agent",
+      6
+    ],
+    [
+      "decision",
+      5
+    ],
+    [
+      "decision models",
+      4
+    ],
+    [
+      "forecast",
+      4
+    ],
+    [
+      "forecasting",
+      4
+    ],
+    [
+      "models",
+      4
+    ],
+    [
+      "point-in-time",
+      4
+    ],
+    [
+      "tools",
+      4
+    ],
+    [
+      "web",
+      4
+    ],
+    [
+      "asked",
+      3
+    ],
+    [
+      "cloudflare",
+      3
+    ],
+    [
+      "cost",
+      3
+    ],
+    [
+      "data",
+      3
+    ],
+    [
+      "fable",
+      3
+    ],
+    [
+      "point-in-time web",
+      3
+    ],
+    [
+      "point-in-time web search",
+      3
+    ],
+    [
+      "research",
+      3
+    ],
+    [
+      "search",
+      3
+    ],
+    [
+      "training",
+      3
+    ]
+  ],
+  "url": "https://blog.mantic.com/p/training-a-scalable-forecasting-agent",
+  "url_canonical": "https://blog.mantic.com/p/training-a-scalable-forecasting-agent",
+  "via_source_id": "latent-space"
+}

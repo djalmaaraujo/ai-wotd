@@ -4,7 +4,14 @@
     <title>AI Word Of The Day</title>
     <link>https://djalmaaraujo.github.io/ai-wotd/</link>
     <description>Daily AI term picked from RSS, newsletters, and X.</description>
-    <lastBuildDate>2026-12-07T19:14:19+00:00</lastBuildDate>
+    <lastBuildDate>2026-12-08T18:19:47+00:00</lastBuildDate>
+    <item>
+      <title>Point-in-Time Web Search (2026-12-08)</title>
+      <link>https://djalmaaraujo.github.io/ai-wotd/d/2026-12-08/</link>
+      <guid isPermaLink="false">wotd-2026-12-08</guid>
+      <pubDate>2026-12-08</pubDate>
+      <description>Point-in-Time Web Search trended because Parallel publicly launched Lookback, a production API for historical web retrieval, and Latent Space published a comparative analysis of four vendors (Parallel, Perplexity, Exa, Epochal) offering this capability for model post-training. The coverage highlights a concrete product release and a field-level survey, making the term immediately relevant to AI engineers building forecasting systems.</description>
+    </item>
     <item>
       <title>harness (2026-12-07)</title>
       <link>https://djalmaaraujo.github.io/ai-wotd/d/2026-12-07/</link>
@@ -347,13 +354,6 @@
       <guid isPermaLink="false">wotd-2026-10-15</guid>
       <pubDate>2026-10-15</pubDate>
       <description>Word of the day: None</description>
-    </item>
-    <item>
-      <title>Gemini 4 Argon (2026-10-14)</title>
-      <link>https://djalmaaraujo.github.io/ai-wotd/d/2026-10-14/</link>
-      <guid isPermaLink="false">wotd-2026-10-14</guid>
-      <pubDate>2026-10-14</pubDate>
-      <description>Gemini 4 Argon trended because it officially launched to general availability today and was the centerpiece of the AI Engineer NYC conference, where independent benchmarking (CursorBench) validated its previously announced capabilities. The convergence of a major model release, a large industry gathering, and third-party verification drove simultaneous discussion across technical and financial audiences.</description>
     </item>
   </channel>
 </rss>

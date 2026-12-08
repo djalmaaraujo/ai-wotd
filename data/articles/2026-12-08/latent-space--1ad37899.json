@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--1ad37899",
+  "author": null,
+  "content_chars": 4339,
+  "content_sha256": "cf3ac274a3de5ac2aa147086357f75007d3916785fd4670de5925264a6f6d7da",
+  "content_tokens": 1084,
+  "fetched_at": "2026-12-08T18:19:13Z",
+  "kind": "article",
+  "published_at": "2026-12-08T04:26:52+00:00",
+  "snippet": "- Notebooks - Google Colab - Kaggle - Local Apps Settings - llama.cpp How to use unsloth/Qwen4-35B-A3B-GGUF with llama.cpp: Install (macOS, Linux) curl -LsSf https://llama.app/install.sh | sh # Start a local OpenAI-compatible server with a web UI: llama serve -hf…",
+  "source_id": "latent-space",
+  "title": "MTP/ · unsloth/Qwen4-35B-A3B-GGUF at main",
+  "top_terms": [
+    [
+      "unsloth",
+      29
+    ],
+    [
+      "qwen4-35b-a3b-gguf",
+      28
+    ],
+    [
+      "llama",
+      25
+    ],
+    [
+      "install",
+      19
+    ],
+    [
+      "ud-q4",
+      17
+    ],
+    [
+      "cpp",
+      14
+    ],
+    [
+      "model",
+      14
+    ],
+    [
+      "hf",
+      13
+    ],
+    [
+      "server",
+      13
+    ],
+    [
+      "run",
+      12
+    ],
+    [
+      "hermes",
+      11
+    ],
+    [
+      "local",
+      11
+    ],
+    [
+      "start",
+      11
+    ],
+    [
+      "hf unsloth",
+      9
+    ],
+    [
+      "openclaw",
+      8
+    ],
+    [
+      "pi",
+      8
+    ],
+    [
+      "qwen4-35b-a3b-gguf with",
+      8
+    ],
+    [
+      "serve",
+      8
+    ],
+    [
+      "to use unsloth",
+      8
+    ],
+    [
+      "use unsloth",
+      8
+    ]
+  ],
+  "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/tree/main/MTP",
+  "url_canonical": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/tree/main/MTP",
+  "via_source_id": "latent-space"
+}

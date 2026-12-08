@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--a8b99193",
+  "author": null,
+  "content_chars": 15393,
+  "content_sha256": "66eb24e519d08affec9dddc61494d3bef8911051aba96c12cf528e0e4a1e96e5",
+  "content_tokens": 3848,
+  "fetched_at": "2026-12-08T18:19:14Z",
+  "kind": "article",
+  "published_at": "2026-12-08T04:26:52+00:00",
+  "snippet": "- GPQA Diamond (v1.1) - 84.3% - 167/198 (+2.54 vs v1.0) · HumanEval 96.34% · MMLU 76.33% - v1.0: 81.8% GPQA · 93.9% HE - stray Hanzi leak cut - −99.1% - 0.25% CJK (1/408) across 18 langs · 16/17 at 0.0% · zh-Hans intact - Stock: 28.43% · v1.0: 1.23% - RP-Bench R4 Tier A (#1…",
+  "source_id": "latent-space",
+  "title": "Qwen4-35B-A3B-Unbound v1.1 · nokeep labs",
+  "top_terms": [
+    [
+      "gb",
+      59
+    ],
+    [
+      "v1.1",
+      33
+    ],
+    [
+      "ple",
+      32
+    ],
+    [
+      "v1.0",
+      31
+    ],
+    [
+      "mtp",
+      17
+    ],
+    [
+      "slop",
+      13
+    ],
+    [
+      "main",
+      12
+    ],
+    [
+      "ram",
+      12
+    ],
+    [
+      "vision",
+      12
+    ],
+    [
+      "bf16",
+      11
+    ],
+    [
+      "nokeepai",
+      11
+    ],
+    [
+      "rp",
+      11
+    ],
+    [
+      "apache-2.0",
+      10
+    ],
+    [
+      "gb ram",
+      10
+    ],
+    [
+      "gbv1.0",
+      10
+    ],
+    [
+      "gguf",
+      10
+    ],
+    [
+      "iq4",
+      10
+    ],
+    [
+      "q8",
+      10
+    ],
+    [
+      "rco-iq3",
+      10
+    ],
+    [
+      "vram",
+      10
+    ]
+  ],
+  "url": "https://nokeep.ai/labs/models/qwen4-unbound",
+  "url_canonical": "https://nokeep.ai/labs/models/qwen4-unbound",
+  "via_source_id": "latent-space"
+}

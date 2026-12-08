@@ -1,0 +1,98 @@
+{
+  "article_id": "huggingface-blog--139ba7c4",
+  "author": "Hugging Face Blog",
+  "content_chars": 14286,
+  "content_sha256": "c712f0c3456bd0fe154c296d1470b15a0114bc7c1ccaec2091075100011cbec7",
+  "content_tokens": 3571,
+  "fetched_at": "2026-12-08T18:16:04Z",
+  "kind": "article",
+  "published_at": "2026-12-08T00:00:00+00:00",
+  "snippet": "On Wednesday, December 9, 2026 at 09:00 UTC, we will rotate the SSH host keys of hf.co (Git over SSH), ssh.hf.space (Spaces) and ssh.hf.jobs (Jobs). Each new set includes a post-quantum host key. You can optionally use post-quantum SSH keys on your account. You are affected if…",
+  "source_id": "huggingface-blog",
+  "title": "Post-quantum SSH on the Hub",
+  "top_terms": [
+    [
+      "ssh",
+      48
+    ],
+    [
+      "hf",
+      42
+    ],
+    [
+      "co",
+      24
+    ],
+    [
+      "key",
+      21
+    ],
+    [
+      "keys",
+      17
+    ],
+    [
+      "sha256",
+      17
+    ],
+    [
+      "jobs",
+      14
+    ],
+    [
+      "space",
+      13
+    ],
+    [
+      "ed25519",
+      12
+    ],
+    [
+      "hosts",
+      10
+    ],
+    [
+      "known",
+      10
+    ],
+    [
+      "git",
+      9
+    ],
+    [
+      "host",
+      9
+    ],
+    [
+      "post-quantum",
+      9
+    ],
+    [
+      "lines",
+      8
+    ],
+    [
+      "ssh-keygen",
+      8
+    ],
+    [
+      "add",
+      7
+    ],
+    [
+      "december",
+      7
+    ],
+    [
+      "file",
+      7
+    ],
+    [
+      "mldsa44-ed25519",
+      7
+    ]
+  ],
+  "url": "https://huggingface.co/blog/ssh-post-quantum",
+  "url_canonical": "https://huggingface.co/blog/ssh-post-quantum",
+  "via_source_id": null
+}

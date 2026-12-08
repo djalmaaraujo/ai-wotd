@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--ce9388f7",
+  "author": null,
+  "content_chars": 13582,
+  "content_sha256": "a0bb24643fa718f445f1ec7dfa95430227979eaa55143a335805ecf26c503d99",
+  "content_tokens": 3395,
+  "fetched_at": "2026-12-08T18:19:12Z",
+  "kind": "article",
+  "published_at": "2026-12-08T04:26:52+00:00",
+  "snippet": "We use LightEval for GPQA-Diamond and AIME25, and the LiveCodeBench source runner for code generation on the v6 subset. All three benchmarks send requests to a local OpenAI-compatible server. The examples use inkling-2-mini as the model name. vLLM. For faster evaluation, we…",
+  "source_id": "latent-space",
+  "title": "GitHub - IST-DASLab/GSQ-RCO-eval: Evaluation guide for GSQ-RCO models on GPQA-Diamond, AIME25, and LiveCodeBench v6 using vLLM or llama.cpp. · GitHub",
+  "top_terms": [
+    [
+      "model",
+      26
+    ],
+    [
+      "docker",
+      24
+    ],
+    [
+      "vllm",
+      20
+    ],
+    [
+      "api",
+      17
+    ],
+    [
+      "inkling",
+      17
+    ],
+    [
+      "pier",
+      16
+    ],
+    [
+      "litellm",
+      15
+    ],
+    [
+      "inkling-2-mini",
+      14
+    ],
+    [
+      "openai",
+      14
+    ],
+    [
+      "bridge",
+      13
+    ],
+    [
+      "base",
+      12
+    ],
+    [
+      "livecodebench",
+      12
+    ],
+    [
+      "server",
+      12
+    ],
+    [
+      "deepswe",
+      11
+    ],
+    [
+      "evaluation",
+      11
+    ],
+    [
+      "llama",
+      11
+    ],
+    [
+      "run",
+      11
+    ],
+    [
+      "cpp",
+      9
+    ],
+    [
+      "install",
+      9
+    ],
+    [
+      "mini-swe-agent",
+      9
+    ]
+  ],
+  "url": "https://github.com/IST-DASLab/GSQ-RCO-eval",
+  "url_canonical": "https://github.com/IST-DASLab/GSQ-RCO-eval",
+  "via_source_id": "latent-space"
+}

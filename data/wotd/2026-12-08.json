@@ -1,0 +1,282 @@
+{
+  "candidates": [
+    {
+      "articles": [
+        "latent-space--1046be2e",
+        "latent-space--397e8f23",
+        "latent-space--f0992c90"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 3,
+      "score": 300.48201,
+      "term": "scraper",
+      "tf_today": 61
+    },
+    {
+      "articles": [
+        "latent-space--1046be2e",
+        "latent-space--a61ad4af",
+        "latent-space--f0992c90"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 3,
+      "score": 246.414247,
+      "term": "apify",
+      "tf_today": 52
+    },
+    {
+      "articles": [
+        "latent-space--0d213c99",
+        "latent-space--397e8f23",
+        "latent-space--78546474",
+        "latent-space--a8b99193",
+        "latent-space--d204fa48"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 5,
+      "score": 142.095172,
+      "term": "cjk",
+      "tf_today": 31
+    },
+    {
+      "articles": [
+        "latent-space--0d213c99",
+        "latent-space--397e8f23",
+        "latent-space--a8b99193",
+        "latent-space--e811d557"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 4,
+      "score": 129.605324,
+      "term": "iq4",
+      "tf_today": 30
+    },
+    {
+      "articles": [
+        "latent-space--0d213c99",
+        "latent-space--5b9d7246",
+        "latent-space--78546474",
+        "latent-space--a8b99193",
+        "latent-space--d204fa48"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 5,
+      "score": 124.698568,
+      "term": "leaks",
+      "tf_today": 28
+    },
+    {
+      "articles": [
+        "latent-space--56045b06",
+        "latent-space--5668046b",
+        "latent-space--7d644962",
+        "latent-space--f1cda4ac"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 4,
+      "score": 118.615711,
+      "term": "mantic",
+      "tf_today": 28
+    },
+    {
+      "articles": [
+        "google-deepmind--dda1c685",
+        "latent-space--1c86d66d",
+        "latent-space--3debd7cb",
+        "latent-space--519dd0e8",
+        "latent-space--56045b06",
+        "latent-space--5b9d7246",
+        "latent-space--7d644962",
+        "latent-space--d204fa48"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 8,
+      "score": 110.821813,
+      "term": "web search",
+      "tf_today": 23
+    },
+    {
+      "articles": [
+        "latent-space--0d213c99",
+        "latent-space--397e8f23",
+        "latent-space--78546474",
+        "latent-space--a8b99193",
+        "latent-space--d204fa48"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 5,
+      "score": 107.727386,
+      "term": "rp-bench",
+      "tf_today": 25
+    },
+    {
+      "articles": [
+        "latent-space--0d213c99",
+        "latent-space--397e8f23",
+        "latent-space--78546474",
+        "latent-space--a8b99193",
+        "latent-space--d204fa48"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 5,
+      "score": 96.674347,
+      "term": "qwen4-35b-a3b-unbound",
+      "tf_today": 23
+    },
+    {
+      "articles": [
+        "latent-space--0d213c99",
+        "latent-space--397e8f23",
+        "latent-space--78546474",
+        "latent-space--a8b99193"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 4,
+      "score": 81.663347,
+      "term": "gb vram",
+      "tf_today": 21
+    }
+  ],
+  "date": "2026-12-08",
+  "evidence_article_ids": [
+    "latent-space--3debd7cb",
+    "latent-space--56045b06",
+    "latent-space--7d644962"
+  ],
+  "judge": {
+    "input_tokens": 34377,
+    "model": "jev-1.14.0",
+    "pool_size": 62,
+    "signals": {
+      "agent": {
+        "dominance": 2.92,
+        "event": 0.83,
+        "form": 0.9,
+        "novelty": 0.32,
+        "specificity": 1.31
+      },
+      "cjk leaks": {
+        "dominance": 2.33,
+        "event": 0.59,
+        "form": 0.65,
+        "novelty": 0.72,
+        "specificity": 1.94
+      },
+      "exa": {
+        "dominance": 2.53,
+        "event": 0.95,
+        "form": 0.88,
+        "novelty": 0.79,
+        "specificity": 1.59
+      },
+      "forecasting agent": {
+        "dominance": 2.47,
+        "event": 0.65,
+        "form": 0.9,
+        "novelty": 0.69,
+        "specificity": 1.81
+      },
+      "hugging face": {
+        "dominance": 2.65,
+        "event": 0.94,
+        "form": 0.75,
+        "novelty": 0.49,
+        "specificity": 1.2
+      },
+      "lookback": {
+        "dominance": 2.79,
+        "event": 0.55,
+        "form": 0.83,
+        "novelty": 0.68,
+        "specificity": 1.86
+      },
+      "models": {
+        "dominance": 2.86,
+        "event": 0.96,
+        "form": 0.77,
+        "novelty": 0.23,
+        "specificity": 1.06
+      },
+      "parallel": {
+        "dominance": 2.71,
+        "event": 0.89,
+        "form": 0.83,
+        "novelty": 0.82,
+        "specificity": 1.59
+      },
+      "point-in-time web search": {
+        "dominance": 2.9,
+        "event": 0.93,
+        "form": 0.86,
+        "novelty": 0.8,
+        "specificity": 1.97
+      },
+      "qwen4-35b-a3b-unbound": {
+        "dominance": 2.82,
+        "event": 0.79,
+        "form": 0.89,
+        "novelty": 0.75,
+        "specificity": 2.0
+      },
+      "qwen4-35b-a3b-unbound v1.1": {
+        "dominance": 2.79,
+        "event": 0.61,
+        "form": 0.9,
+        "novelty": 0.72,
+        "specificity": 2.0
+      },
+      "scalable forecasting agent": {
+        "dominance": 2.26,
+        "event": 0.61,
+        "form": 0.84,
+        "novelty": 0.67,
+        "specificity": 1.53
+      },
+      "search": {
+        "dominance": 2.91,
+        "event": 0.95,
+        "form": 0.87,
+        "novelty": 0.66,
+        "specificity": 0.97
+      },
+      "v1.1": {
+        "dominance": 2.28,
+        "event": 0.64,
+        "form": 0.75,
+        "novelty": 0.77,
+        "specificity": 1.42
+      },
+      "web search": {
+        "dominance": 2.93,
+        "event": 0.95,
+        "form": 0.92,
+        "novelty": 0.66,
+        "specificity": 0.67
+      }
+    },
+    "status": "ok",
+    "survivors": [
+      "point-in-time web search",
+      "qwen4-35b-a3b-unbound",
+      "qwen4-35b-a3b-unbound v1.1",
+      "lookback"
+    ]
+  },
+  "label": "Point-in-Time Web Search",
+  "llm": {
+    "definition": {
+      "references": [
+        "https://docs.parallel.ai/search/lookback",
+        "https://latent.space/p/time-travel/",
+        "https://en.wikipedia.org/wiki/Wayback_Machine"
+      ],
+      "text": "Point-in-Time Web Search is a retrieval capability that returns search results, page content, or extracted data as they existed at a specific historical timestamp, rather than the current live web. It is implemented via archived indexes (e.g., Common Crawl snapshots, Wayback Machine) or vendor-maintained temporal indexes. In AI, it prevents data leakage during model training and evaluation by ensuring models only see information available up to a cutoff date, which is critical for forecasting, backtesting, and reproducible research."
+    },
+    "generated_at": "2026-12-08T18:19:44.860670+00:00",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "summary": "Parallel launched Lookback, a point-in-time web search API that returns search and extraction results as of any past date, joining Perplexity, Exa, and Epochal in offering \"web time travel\" capabilities. The feature targets model labs post-training forecasting agents, enabling them to retrieve historical web snapshots without contamination from future information. Parallel product lead Ipshita Agarwal announced the Parallel for Model Labs initiative alongside the release. Mantic demonstrated the utility by generating 100,000 forecasts for S&P 500 companies across 50 scenarios using similar temporal retrieval. The trend reflects growing demand for reproducible, leakage-free training data in financial and geopolitical forecasting.",
+    "why": "Point-in-Time Web Search trended because Parallel publicly launched Lookback, a production API for historical web retrieval, and Latent Space published a comparative analysis of four vendors (Parallel, Perplexity, Exa, Epochal) offering this capability for model post-training. The coverage highlights a concrete product release and a field-level survey, making the term immediately relevant to AI engineers building forecasting systems."
+  },
+  "score": 13.935228,
+  "word": "point-in-time web search"
+}

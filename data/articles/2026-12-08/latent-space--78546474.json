@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--78546474",
+  "author": null,
+  "content_chars": 19725,
+  "content_sha256": "f3bad5c57448474142859d0babfc243267770f3f0e07a12900e469f3642c7df7",
+  "content_tokens": 4931,
+  "fetched_at": "2026-12-08T18:19:14Z",
+  "kind": "article",
+  "published_at": "2026-12-08T04:26:52+00:00",
+  "snippet": "The daily-driver uncensored Qwen4-35B-A3B (35B total / 3B active MoE, Apache-2.0) — now on v1.1 (84.34% GPQA Diamond, 96.34% HumanEval, 0.25% 18-lang CJK leaks, 3.965 Tier A RP-Bench, 6.43 EQ-Bench AI slop, 0/20 NSFW refusals). Stock Qwen4-35B-A3B is fast, smart, multimodal, and…",
+  "source_id": "latent-space",
+  "title": "nokeepai/Qwen4-35B-A3B-Unbound · Hugging Face",
+  "top_terms": [
+    [
+      "v1.0",
+      28
+    ],
+    [
+      "v1.1",
+      23
+    ],
+    [
+      "stock",
+      22
+    ],
+    [
+      "pts",
+      21
+    ],
+    [
+      "vs",
+      21
+    ],
+    [
+      "gb",
+      14
+    ],
+    [
+      "vllm",
+      13
+    ],
+    [
+      "cjk",
+      12
+    ],
+    [
+      "mtp",
+      12
+    ],
+    [
+      "across",
+      11
+    ],
+    [
+      "bf16",
+      11
+    ],
+    [
+      "coding",
+      11
+    ],
+    [
+      "json",
+      11
+    ],
+    [
+      "leaks",
+      11
+    ],
+    [
+      "qwen4-35b-a3b",
+      11
+    ],
+    [
+      "model",
+      10
+    ],
+    [
+      "nokeepai",
+      10
+    ],
+    [
+      "moe",
+      9
+    ],
+    [
+      "qwen4",
+      9
+    ],
+    [
+      "qwen4-35b-a3b-unbound",
+      9
+    ]
+  ],
+  "url": "https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound",
+  "url_canonical": "https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound",
+  "via_source_id": "latent-space"
+}
