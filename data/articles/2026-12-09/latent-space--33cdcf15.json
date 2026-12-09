@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--33cdcf15",
+  "author": null,
+  "content_chars": 117356,
+  "content_sha256": "3ce71275779ec0bbddf3ba8028dca8e092b83be9153958a71c8274a4ed152aea",
+  "content_tokens": 29339,
+  "fetched_at": "2026-12-09T20:53:19Z",
+  "kind": "article",
+  "published_at": "2026-12-09T12:07:44+00:00",
+  "snippet": "NInfer runs Qwen4-35B-A3B (Qwen/Qwen4-35B-A3B, released on 2026-12-03 under Apache-2.0) as a form of Qwen3.8-Flash-Next (Qwen4ExpForCausalLM ): the same blocks of Gated DeltaNet and Qwen Sparse Attention behind a four-stream hyper-connection residual, a hashed n-gram embedding…",
+  "source_id": "latent-space",
+  "title": "ninfer-all/docs/qwen4-35b-a3b.md at master · iamwavecut/ninfer-all · GitHub",
+  "top_terms": [
+    [
+      "drafts",
+      206
+    ],
+    [
+      "tokens",
+      182
+    ],
+    [
+      "rtx",
+      176
+    ],
+    [
+      "mtp",
+      174
+    ],
+    [
+      "experts",
+      141
+    ],
+    [
+      "host",
+      106
+    ],
+    [
+      "q8",
+      105
+    ],
+    [
+      "without",
+      105
+    ],
+    [
+      "dflash2",
+      91
+    ],
+    [
+      "tok",
+      89
+    ],
+    [
+      "run",
+      86
+    ],
+    [
+      "gpu",
+      83
+    ],
+    [
+      "table",
+      81
+    ],
+    [
+      "automatic",
+      79
+    ],
+    [
+      "two",
+      75
+    ],
+    [
+      "bf16",
+      74
+    ],
+    [
+      "prompt",
+      74
+    ],
+    [
+      "rtx 3090",
+      70
+    ],
+    [
+      "without drafts",
+      68
+    ],
+    [
+      "code",
+      67
+    ]
+  ],
+  "url": "https://github.com/iamwavecut/ninfer-all/blob/master/docs/qwen4-35b-a3b.md",
+  "url_canonical": "https://github.com/iamwavecut/ninfer-all/blob/master/docs/qwen4-35b-a3b.md",
+  "via_source_id": "latent-space"
+}

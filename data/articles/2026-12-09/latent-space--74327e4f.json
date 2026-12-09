@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--74327e4f",
+  "author": null,
+  "content_chars": 16147,
+  "content_sha256": "3ae7901f0006807f735d4a63f83a21bb9d14704a6209fb82a01bf7c7c4dc26c6",
+  "content_tokens": 4036,
+  "fetched_at": "2026-12-09T20:53:18Z",
+  "kind": "article",
+  "published_at": "2026-12-09T12:07:44+00:00",
+  "snippet": "I've read the discussions here and I think we need to clarify the N-gram situation. The N-gram lives on disk, so using higher quants only comes at the cost of increased disk usage, with no additional VRAM or RAM usage. For this reason, we recommend using the BF16 N-gram, which…",
+  "source_id": "latent-space",
+  "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF · Clarification on N-gram Quantization and Recommended Usage",
+  "top_terms": [
+    [
+      "n-gram",
+      30
+    ],
+    [
+      "models",
+      28
+    ],
+    [
+      "model",
+      27
+    ],
+    [
+      "q8",
+      22
+    ],
+    [
+      "ngram",
+      19
+    ],
+    [
+      "bf16",
+      17
+    ],
+    [
+      "gguf",
+      17
+    ],
+    [
+      "quantization",
+      16
+    ],
+    [
+      "the model",
+      16
+    ],
+    [
+      "the n-gram",
+      16
+    ],
+    [
+      "unsloth",
+      15
+    ],
+    [
+      "disk",
+      14
+    ],
+    [
+      "gb",
+      14
+    ],
+    [
+      "llama",
+      13
+    ],
+    [
+      "quants",
+      12
+    ],
+    [
+      "home",
+      11
+    ],
+    [
+      "kv",
+      11
+    ],
+    [
+      "iq4",
+      10
+    ],
+    [
+      "performance",
+      10
+    ],
+    [
+      "q4",
+      10
+    ]
+  ],
+  "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF/discussions/14",
+  "url_canonical": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF/discussions/14",
+  "via_source_id": "latent-space"
+}

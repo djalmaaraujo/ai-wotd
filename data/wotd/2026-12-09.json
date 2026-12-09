@@ -1,0 +1,275 @@
+{
+  "candidates": [
+    {
+      "articles": [
+        "aibreakfast--cfa3287e",
+        "codenewsletter--c0064029",
+        "latent-space--4eadd89c",
+        "latent-space--f3e978dc"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 4,
+      "score": 228.399749,
+      "term": "banana",
+      "tf_today": 44
+    },
+    {
+      "articles": [
+        "latent-space--2144430c",
+        "latent-space--33cdcf15",
+        "latent-space--4eadd89c"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 3,
+      "score": 225.408641,
+      "term": "host experts",
+      "tf_today": 46
+    },
+    {
+      "articles": [
+        "aibreakfast--cfa3287e",
+        "codenewsletter--c0064029",
+        "latent-space--4eadd89c",
+        "latent-space--f3e978dc"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 4,
+      "score": 221.891119,
+      "term": "nano banana",
+      "tf_today": 43
+    },
+    {
+      "articles": [
+        "latent-space--33cdcf15",
+        "latent-space--74327e4f"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 215.02762,
+      "term": "ngram",
+      "tf_today": 47
+    },
+    {
+      "articles": [
+        "aibreakfast--cfa3287e",
+        "codenewsletter--c0064029",
+        "latent-space--4eadd89c",
+        "latent-space--f3e978dc"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 4,
+      "score": 183.532756,
+      "term": "banana 3",
+      "tf_today": 37
+    },
+    {
+      "articles": [
+        "aibreakfast--cfa3287e",
+        "codenewsletter--c0064029",
+        "latent-space--4eadd89c",
+        "latent-space--f3e978dc"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 4,
+      "score": 183.532756,
+      "term": "nano banana 3",
+      "tf_today": 37
+    },
+    {
+      "articles": [
+        "latent-space--33cdcf15",
+        "latent-space--4eadd89c"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 86.385281,
+      "term": "ninfer",
+      "tf_today": 23
+    },
+    {
+      "articles": [
+        "aibreakfast--cfa3287e",
+        "codenewsletter--c0064029",
+        "huggingface-blog--30976936",
+        "huggingface-blog--55f3a065",
+        "huggingface-blog--b46adda4",
+        "latent-space--2144430c",
+        "latent-space--33cdcf15",
+        "latent-space--4eadd89c",
+        "latent-space--68af031a",
+        "latent-space--8f171029",
+        "latent-space--f3e978dc",
+        "latent-space--f9c9043f",
+        "latent-space--fcfd369d"
+      ],
+      "avg_tf_baseline": 12.0385,
+      "df_today": 13,
+      "score": 79.801475,
+      "term": "prompt",
+      "tf_today": 122
+    },
+    {
+      "articles": [
+        "simonwillison--2fd0daef",
+        "simonwillison--69a757f8"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 71.961439,
+      "term": "dbshare",
+      "tf_today": 20
+    },
+    {
+      "articles": [
+        "latent-space--8f171029",
+        "latent-space--f9c9043f"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 71.961439,
+      "term": "vs v1.1",
+      "tf_today": 20
+    }
+  ],
+  "date": "2026-12-09",
+  "evidence_article_ids": [
+    "aibreakfast--cfa3287e",
+    "codenewsletter--c0064029",
+    "latent-space--4eadd89c",
+    "latent-space--f3e978dc"
+  ],
+  "judge": {
+    "input_tokens": 29348,
+    "model": "jev-1.14.0",
+    "pool_size": 56,
+    "signals": {
+      "adobe": {
+        "dominance": 2.43,
+        "event": 0.27,
+        "form": 0.92,
+        "novelty": 0.87,
+        "specificity": 0.9
+      },
+      "ai supply": {
+        "dominance": 2.17,
+        "event": 0.9,
+        "form": 0.41,
+        "novelty": 0.72,
+        "specificity": 0.97
+      },
+      "banana 3": {
+        "dominance": 2.97,
+        "event": 0.97,
+        "form": 0.84,
+        "novelty": 0.61,
+        "specificity": 1.98
+      },
+      "chain": {
+        "dominance": 2.19,
+        "event": 0.43,
+        "form": 0.66,
+        "novelty": 0.6,
+        "specificity": 1.51
+      },
+      "dbshare": {
+        "dominance": 1.9,
+        "event": 0.91,
+        "form": 0.59,
+        "novelty": 0.71,
+        "specificity": 0.5
+      },
+      "google's": {
+        "dominance": 2.93,
+        "event": 0.95,
+        "form": 0.39,
+        "novelty": 0.6,
+        "specificity": 1.02
+      },
+      "hugging face": {
+        "dominance": 2.43,
+        "event": 0.84,
+        "form": 0.73,
+        "novelty": 0.42,
+        "specificity": 1.22
+      },
+      "models": {
+        "dominance": 2.95,
+        "event": 0.97,
+        "form": 0.77,
+        "novelty": 0.21,
+        "specificity": 1.07
+      },
+      "n-gram quantization": {
+        "dominance": 1.78,
+        "event": 0.24,
+        "form": 0.88,
+        "novelty": 0.69,
+        "specificity": 1.99
+      },
+      "nano banana 3": {
+        "dominance": 2.96,
+        "event": 0.97,
+        "form": 0.92,
+        "novelty": 0.62,
+        "specificity": 1.98
+      },
+      "ngram": {
+        "dominance": 1.97,
+        "event": 0.29,
+        "form": 0.85,
+        "novelty": 0.73,
+        "specificity": 1.99
+      },
+      "prevention": {
+        "dominance": 2.15,
+        "event": 0.91,
+        "form": 0.86,
+        "novelty": 0.47,
+        "specificity": 0.33
+      },
+      "qwen4-35b-a3b": {
+        "dominance": 2.79,
+        "event": 0.66,
+        "form": 0.89,
+        "novelty": 0.69,
+        "specificity": 2.0
+      },
+      "sqlite": {
+        "dominance": 1.95,
+        "event": 0.78,
+        "form": 0.91,
+        "novelty": 0.63,
+        "specificity": 0.11
+      },
+      "supply chain": {
+        "dominance": 2.54,
+        "event": 0.92,
+        "form": 0.9,
+        "novelty": 0.79,
+        "specificity": 0.98
+      }
+    },
+    "status": "ok",
+    "survivors": [
+      "nano banana 3",
+      "banana 3",
+      "qwen4-35b-a3b"
+    ]
+  },
+  "label": "Nano Banana 3",
+  "llm": {
+    "definition": {
+      "references": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3",
+        "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/"
+      ],
+      "text": "Nano Banana 3 is Google DeepMind's latest image generation model in the Gemini family, released December 9, 2026. It specializes in precise, multi-turn image editing — allowing users to make granular changes (swap text, move objects, adjust lighting) through natural language while preserving layout, character consistency, and transparent backgrounds. The model targets professional creative workflows, positioning itself as both a competitor to and collaborator with tools like Adobe Photoshop and Figma, with both companies named as launch partners."
+    },
+    "generated_at": "2026-12-09T20:53:58.007839+00:00",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "summary": "Google DeepMind launched Nano Banana 3 on December 9, 2026, billing it as their best image model yet and achieving the second most popular model launch in company history after Argon. The release centers on editability — granular controls, transparent backgrounds, reliable character consistency, and high-quality multi-turn edits — letting users tweak images through chat-like interactions rather than complex tooling. Adobe and Figma are named launch partners, signaling both competition and collaboration with incumbent creative software. The model arrives as the industry shifts from single-shot generation to iterative, layer-aware workflows, with Meta simultaneously advancing small models targeting Claude Haiku and GPT-class performance. The term \"nano banana\" dominated today's trending vocabulary alongside \"banana 3\" and \"host experts,\" reflecting the launch's immediate cultural penetration in AI circles.",
+    "why": "Nano Banana 3 trended because Google DeepMind officially released the model today (December 9, 2026) with a coordinated launch across the Google blog, Latent Space, and industry newsletters. The release garnered immediate attention for claiming the second most popular model launch in Google's history, positioning editability as its core differentiator, and securing Adobe and Figma as launch partners — directly challenging Adobe's creative suite while also integrating with it."
+  },
+  "score": 183.532756,
+  "word": "nano banana 3"
+}

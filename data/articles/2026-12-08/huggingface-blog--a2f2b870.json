@@ -1,0 +1,98 @@
+{
+  "article_id": "huggingface-blog--a2f2b870",
+  "author": "Hugging Face Blog",
+  "content_chars": 14235,
+  "content_sha256": "71bf923570da53a317f3e74b1e8ab998316e0de9551b9559eb89c9f0c6911146",
+  "content_tokens": 3558,
+  "fetched_at": "2026-12-09T20:50:20Z",
+  "kind": "article",
+  "published_at": "2026-12-08T20:06:21+00:00",
+  "snippet": "📄 Tech Report | 🤗 Models | 🤗 Data | 💻 Code | 📊 Experimental Results Today, we’re introducing SPECTER3, a family of embedding models for scientific papers and patents, alongside SPECTER-Bench, a collection of datasets and tasks for training and evaluating scientific search and…",
+  "source_id": "huggingface-blog",
+  "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+  "top_terms": [
+    [
+      "models",
+      27
+    ],
+    [
+      "scientific",
+      20
+    ],
+    [
+      "search",
+      20
+    ],
+    [
+      "model",
+      19
+    ],
+    [
+      "specter3",
+      19
+    ],
+    [
+      "tasks",
+      19
+    ],
+    [
+      "training",
+      19
+    ],
+    [
+      "retrieval",
+      16
+    ],
+    [
+      "specter2",
+      16
+    ],
+    [
+      "embedding",
+      14
+    ],
+    [
+      "papers",
+      14
+    ],
+    [
+      "relevant",
+      14
+    ],
+    [
+      "query",
+      12
+    ],
+    [
+      "research",
+      12
+    ],
+    [
+      "sets",
+      12
+    ],
+    [
+      "specter-bench",
+      12
+    ],
+    [
+      "test",
+      12
+    ],
+    [
+      "embedding models",
+      11
+    ],
+    [
+      "paper",
+      11
+    ],
+    [
+      "patent",
+      10
+    ]
+  ],
+  "url": "https://huggingface.co/blog/allenai/specter3",
+  "url_canonical": "https://huggingface.co/blog/allenai/specter3",
+  "via_source_id": null
+}

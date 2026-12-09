@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--f9c9043f",
+  "author": null,
+  "content_chars": 17114,
+  "content_sha256": "43ea0feed1185cc11a84b6df7e4ab10cd0fdf180fd5443bef23336c35f6be294",
+  "content_tokens": 4278,
+  "fetched_at": "2026-12-09T20:53:17Z",
+  "kind": "article",
+  "published_at": "2026-12-09T12:07:44+00:00",
+  "snippet": "The daily-driver uncensored Qwen4-35B-A3B — packaged in self-contained .basalt files (36.85 GB IQ4_NL PLE or 47.09 GB Q8_0 PLE) for NVIDIA Blackwell GPUs (sm_120 ). Built by nokeep labs directly from the official BF16 weights of nokeepai/Qwen4-35B-A3B-Unbound — including the…",
+  "source_id": "latent-space",
+  "title": "nokeepai/Qwen4-35B-A3B-Unbound-Basalt · Hugging Face",
+  "top_terms": [
+    [
+      "vs",
+      25
+    ],
+    [
+      "v1.1",
+      24
+    ],
+    [
+      "gb",
+      22
+    ],
+    [
+      "low",
+      19
+    ],
+    [
+      "stock",
+      19
+    ],
+    [
+      "v1.0",
+      17
+    ],
+    [
+      "v1.2",
+      17
+    ],
+    [
+      "effort",
+      16
+    ],
+    [
+      "cjk",
+      14
+    ],
+    [
+      "official",
+      13
+    ],
+    [
+      "ple",
+      13
+    ],
+    [
+      "model",
+      11
+    ],
+    [
+      "bf16",
+      10
+    ],
+    [
+      "mtp",
+      10
+    ],
+    [
+      "rp-bench",
+      10
+    ],
+    [
+      "vs v1.1",
+      10
+    ],
+    [
+      "head",
+      9
+    ],
+    [
+      "qwen4-35b-a3b",
+      9
+    ],
+    [
+      "v3",
+      9
+    ],
+    [
+      "vsv1.1",
+      9
+    ]
+  ],
+  "url": "https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-Basalt",
+  "url_canonical": "https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-Basalt",
+  "via_source_id": "latent-space"
+}

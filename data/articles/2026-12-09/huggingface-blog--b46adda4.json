@@ -1,0 +1,98 @@
+{
+  "article_id": "huggingface-blog--b46adda4",
+  "author": "Hugging Face Blog",
+  "content_chars": 9235,
+  "content_sha256": "c5ef164fa13b6a77ad48e1709fdd3e6fbfeef4794e9dfe8419aa2956043f6903",
+  "content_tokens": 2308,
+  "fetched_at": "2026-12-09T20:50:20Z",
+  "kind": "article",
+  "published_at": "2026-12-09T00:00:00+00:00",
+  "snippet": "Coding agents are goldfish, and memory tools keep them consistent between sessions. To improve our own, funes, we needed a benchmark. LongMemEval was not a good fit: it is built from chat histories, while a coding agent's sessions are mostly tool calls and tool results. So we…",
+  "source_id": "huggingface-blog",
+  "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+  "top_terms": [
+    [
+      "funes",
+      15
+    ],
+    [
+      "tool",
+      14
+    ],
+    [
+      "sessions",
+      13
+    ],
+    [
+      "message",
+      11
+    ],
+    [
+      "answer",
+      10
+    ],
+    [
+      "sets",
+      10
+    ],
+    [
+      "questions",
+      9
+    ],
+    [
+      "dataset",
+      8
+    ],
+    [
+      "memory",
+      8
+    ],
+    [
+      "session",
+      8
+    ],
+    [
+      "chinese",
+      7
+    ],
+    [
+      "coding-agent",
+      7
+    ],
+    [
+      "hits",
+      7
+    ],
+    [
+      "huggingface",
+      7
+    ],
+    [
+      "messages",
+      7
+    ],
+    [
+      "py",
+      7
+    ],
+    [
+      "search",
+      7
+    ],
+    [
+      "the answer",
+      7
+    ],
+    [
+      "transcripts",
+      7
+    ],
+    [
+      "across",
+      6
+    ]
+  ],
+  "url": "https://huggingface.co/blog/recall-eval",
+  "url_canonical": "https://huggingface.co/blog/recall-eval",
+  "via_source_id": null
+}

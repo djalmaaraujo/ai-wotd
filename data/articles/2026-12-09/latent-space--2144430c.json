@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--2144430c",
+  "author": null,
+  "content_chars": 6854,
+  "content_sha256": "9d1615b187c9017f47121b4deab995a061994b743e62f10976a818da24fff245",
+  "content_tokens": 1713,
+  "fetched_at": "2026-12-09T20:53:20Z",
+  "kind": "article",
+  "published_at": "2026-12-09T12:07:44+00:00",
+  "snippet": "MoE cache (RAM + disk) llama.cpp can run a Mixture-of-Experts (MoE) model that does not fit in your RAM. The experts that do not fit stay on the disk and are streamed in only when the router picks them, while a small cache on the GPU keeps the most used ones close. This landed…",
+  "source_id": "latent-space",
+  "title": "MoE cache (RAM + disk) — llama.app",
+  "top_terms": [
+    [
+      "cache",
+      32
+    ],
+    [
+      "experts",
+      30
+    ],
+    [
+      "ram",
+      15
+    ],
+    [
+      "moe",
+      14
+    ],
+    [
+      "the experts",
+      14
+    ],
+    [
+      "direct",
+      13
+    ],
+    [
+      "disk",
+      13
+    ],
+    [
+      "the cache",
+      12
+    ],
+    [
+      "llama",
+      11
+    ],
+    [
+      "model",
+      11
+    ],
+    [
+      "expert",
+      10
+    ],
+    [
+      "memory",
+      10
+    ],
+    [
+      "pinned",
+      9
+    ],
+    [
+      "the disk",
+      9
+    ],
+    [
+      "moe cache",
+      8
+    ],
+    [
+      "cpp",
+      7
+    ],
+    [
+      "gpu",
+      7
+    ],
+    [
+      "host",
+      7
+    ],
+    [
+      "mmap",
+      7
+    ],
+    [
+      "experts are",
+      6
+    ]
+  ],
+  "url": "https://llama.app/docs/moe-cache",
+  "url_canonical": "https://llama.app/docs/moe-cache",
+  "via_source_id": "latent-space"
+}

@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--8f171029",
+  "author": null,
+  "content_chars": 17380,
+  "content_sha256": "a19d88505e9bf101d8fe2b2b939130ba4fdfde23c2d7ebd571f0c5b48907e748",
+  "content_tokens": 4345,
+  "fetched_at": "2026-12-09T20:53:17Z",
+  "kind": "article",
+  "published_at": "2026-12-09T12:07:44+00:00",
+  "snippet": "Complete SHA-256 verified safetensors delta chain to reconstruct nokeepai/Qwen4-35B-A3B-Unbound bit-for-bit from official Qwen/Qwen4-35B-A3B (12.2 GB across all v1.0 + v1.1 + v1.2 deltas vs. 106 GB full BF16 download). Built by nokeep labs. Apache-2.0 (with NOTICE attribution)…",
+  "source_id": "latent-space",
+  "title": "nokeepai/Qwen4-35B-A3B-Unbound-LoRA · Hugging Face",
+  "top_terms": [
+    [
+      "v1.1",
+      31
+    ],
+    [
+      "v1.0",
+      28
+    ],
+    [
+      "vs",
+      26
+    ],
+    [
+      "gb",
+      23
+    ],
+    [
+      "v1.2",
+      20
+    ],
+    [
+      "stock",
+      19
+    ],
+    [
+      "adapters",
+      18
+    ],
+    [
+      "low",
+      18
+    ],
+    [
+      "delta",
+      17
+    ],
+    [
+      "safetensors",
+      16
+    ],
+    [
+      "effort",
+      15
+    ],
+    [
+      "cjk",
+      14
+    ],
+    [
+      "bf16",
+      13
+    ],
+    [
+      "official",
+      12
+    ],
+    [
+      "qwen4-35b-a3b",
+      10
+    ],
+    [
+      "vs v1.1",
+      10
+    ],
+    [
+      "head",
+      9
+    ],
+    [
+      "rp-bench",
+      9
+    ],
+    [
+      "v3",
+      9
+    ],
+    [
+      "vsv1.1",
+      9
+    ]
+  ],
+  "url": "https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-LoRA",
+  "url_canonical": "https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-LoRA",
+  "via_source_id": "latent-space"
+}

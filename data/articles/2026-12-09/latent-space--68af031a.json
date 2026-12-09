@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--68af031a",
+  "author": null,
+  "content_chars": 2305,
+  "content_sha256": "6a47e094ab67afd4f40fe48ba25170d45386ff7d39d4af1b3489ff7c07e101ea",
+  "content_tokens": 576,
+  "fetched_at": "2026-12-09T20:53:21Z",
+  "kind": "article",
+  "published_at": "2026-12-09T12:07:44+00:00",
+  "snippet": "Researchers planted 2 million digital tripwires in requests sent through a sprawling network of AI services to find out what happened to sensitive information entrusted to them. What they discovered was an ecosystem that leaked highly sensitive data like a sieve. The exposure…",
+  "source_id": "latent-space",
+  "title": "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced. - Ars Technica",
+  "top_terms": [
+    [
+      "sent",
+      6
+    ],
+    [
+      "openrouter",
+      5
+    ],
+    [
+      "services",
+      5
+    ],
+    [
+      "prompts",
+      4
+    ],
+    [
+      "chain",
+      3
+    ],
+    [
+      "information",
+      3
+    ],
+    [
+      "provider",
+      3
+    ],
+    [
+      "sensitive",
+      3
+    ],
+    [
+      "sent to",
+      3
+    ],
+    [
+      "ai services",
+      2
+    ],
+    [
+      "canaries",
+      2
+    ],
+    [
+      "credentials",
+      2
+    ],
+    [
+      "data",
+      2
+    ],
+    [
+      "exposure",
+      2
+    ],
+    [
+      "leaked",
+      2
+    ],
+    [
+      "minimax",
+      2
+    ],
+    [
+      "model",
+      2
+    ],
+    [
+      "moore",
+      2
+    ],
+    [
+      "of the secrets",
+      2
+    ],
+    [
+      "openrouter has",
+      2
+    ]
+  ],
+  "url": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate",
+  "url_canonical": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate",
+  "via_source_id": "latent-space"
+}
