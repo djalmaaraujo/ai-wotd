@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Nano Banana 3 — 2026-12-09 · AI WOTD</title>
+  <title>tool call — 2026-12-10 · AI WOTD</title>
   <link rel="stylesheet" href="/ai-wotd/style.css">
   <link rel="alternate" type="application/rss+xml" title="AI WOTD feed" href="/ai-wotd/feed.xml">
 </head>
@@ -18,182 +18,272 @@
   </header>
   <main>
 <article class="day">
-  <p class="date">2026-12-09</p>
-  <h1>Nano Banana 3</h1>
+  <p class="date">2026-12-10</p>
+  <h1>tool call</h1>
 
-  <p class="why">Nano Banana 3 trended because Google DeepMind officially released the model today (December 9, 2026) with a coordinated launch across the Google blog, Latent Space, and industry newsletters. The release garnered immediate attention for claiming the second most popular model launch in Google&#39;s history, positioning editability as its core differentiator, and securing Adobe and Figma as launch partners — directly challenging Adobe&#39;s creative suite while also integrating with it.</p>
+  <p class="why">The term spiked because multiple vendors simultaneously published evaluations and integrations for tool-call gating. The Latent Space article and its companion GitHub repo compare Gemini, Jev, and Clef on the single task of approving or blocking each tool call, and TypeSafe shipped a ready-to-use safety gate cookbook, making the phrase appear across benchmarks, documentation, and security discussions in the same cycle.</p>
 
   <section class="definition">
     <h2>Definition</h2>
-    <p>Nano Banana 3 is Google DeepMind&#39;s latest image generation model in the Gemini family, released December 9, 2026. It specializes in precise, multi-turn image editing — allowing users to make granular changes (swap text, move objects, adjust lighting) through natural language while preserving layout, character consistency, and transparent backgrounds. The model targets professional creative workflows, positioning itself as both a competitor to and collaborator with tools like Adobe Photoshop and Figma, with both companies named as launch partners.</p>
+    <p>A tool call is the structured request an LLM-based agent emits to invoke an external function — such as querying a database, sending an email, or executing code. In modern agent frameworks the model outputs a JSON object naming the function and its arguments; the runtime then executes that function and returns the result to the model. Because tool calls can trigger real-world side effects, they are increasingly wrapped by safety gates or decision models that verify the call matches the user&#39;s intent and is not a prompt-injection artifact before execution proceeds.</p>
     <ul class="def-refs">
-      <li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3" rel="noreferrer">https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3</a></li>
-      <li><a href="https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/" rel="noreferrer">https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/</a></li>
+      <li><a href="https://platform.openai.com/docs/guides/function-calling" rel="noreferrer">https://platform.openai.com/docs/guides/function-calling</a></li>
+      <li><a href="https://github.com/Katawwr/decision-models-review" rel="noreferrer">https://github.com/Katawwr/decision-models-review</a></li>
+      <li><a href="https://docs.typesafe.ai/cookbooks/langchain_safety_gate" rel="noreferrer">https://docs.typesafe.ai/cookbooks/langchain_safety_gate</a></li>
     </ul>
   </section>
 
   <section class="summary">
     <h2>Today in AI</h2>
-    <p>Google DeepMind launched Nano Banana 3 on December 9, 2026, billing it as their best image model yet and achieving the second most popular model launch in company history after Argon. The release centers on editability — granular controls, transparent backgrounds, reliable character consistency, and high-quality multi-turn edits — letting users tweak images through chat-like interactions rather than complex tooling. Adobe and Figma are named launch partners, signaling both competition and collaboration with incumbent creative software. The model arrives as the industry shifts from single-shot generation to iterative, layer-aware workflows, with Meta simultaneously advancing small models targeting Claude Haiku and GPT-class performance. The term &#34;nano banana&#34; dominated today&#39;s trending vocabulary alongside &#34;banana 3&#34; and &#34;host experts,&#34; reflecting the launch&#39;s immediate cultural penetration in AI circles.</p>
+    <p>Security for agentic workflows is crystallizing around the tool call as a critical control point. A new Latent Space review benchmarks three decision models — Google&#39;s Gemini Decision 1, TypeSafe&#39;s Jev 1.14, and Cloudflare&#39;s Clef — that sit in front of every tool call to judge whether it should execute. The GitHub repository decision-models-review publishes raw logs and probability scores so each gate can be audited. TypeSafe has also released a LangChain cookbook showing how to drop its Jev safety gate into existing chains. Cloudflare positions Clef as a guardrail for agent tool calls, while Google wires Gemini into codelab guardrails. The pattern is consistent: treat the tool call as an untrusted input, run a fast yes/no classifier, and only then invoke the function.</p>
   </section>
 
   <section class="evidence">
-    <h2>Evidence (4)</h2>
+    <h2>Evidence (3)</h2>
     <ul>
       <li>
-        <a href="https://aibreakfast.beehiiv.com/p/nano-banana-3-is-coming-for-adobe" rel="noreferrer">Nano Banana 3 is coming for Adobe</a>
+        <a href="https://latent.space/p/decision-models-security" rel="noreferrer">Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double</a>
         <span class="meta">
-          aibreakfast · AI Breakfast          · 2026-12-09
+          latent-space · Katrina Rai          · 2026-12-10
         </span>
-<blockquote>Good morning. It&#39;s Wednesday, December 9th. The AI notetaker that gets the hard words right Your AI is only as good as what you feed it. Feed it a transcript with your product names, acronyms, and numbers spelled wrong, and you spend the afternoon hand-fixing the output. Wispr…</blockquote>      </li>
+<blockquote>Agents that can take action need a bouncer: something to verify that each tool call is genuinely requested, not a line slipped in. Usually this is an LLM judge or a prompt-injection classifier that only scans the input. LLM calls are getting pricey, and one way to minmax is to…</blockquote>      </li>
       <li>
-        <a href="https://codenewsletter.ai/p/google-s-new-image-model-lets-you-edit-like-figma" rel="noreferrer">Google&#39;s new image model lets you edit like Figma</a>
+        <a href="https://docs.typesafe.ai/cookbooks/langchain_safety_gate" rel="noreferrer">Tool-call safety gate - TypeSafe</a>
         <span class="meta">
-          codenewsletter · Code Newsletter          · 2026-12-09
+          latent-space          · 2026-12-10
         </span>
-<blockquote>Welcome back. If you&#39;ve built anything with image generation, you know creating something new is the easy part. The challenging part is tweaking one small detail without breaking everything else. Google&#39;s new image model claims it finally solved that. Meanwhile, Meta&#39;s new small…</blockquote>      </li>
+<blockquote>{&#34;docsConfig&#34;:{&#34;theme&#34;:&#34;sequoia&#34;,&#34;$schema&#34;:&#34;https://mintlify.com/docs.json&#34;,&#34;name&#34;:&#34;TypeSafe&#34;,&#34;description&#34;:&#34;How to use TypeSafe&#39;s System One API&#34;,&#34;colors&#34;:{&#34;primary&#34;:&#34;#E551BA&#34;,&#34;light&#34;:&#34;#E551BA&#34;,&#34;dark&#34;:&#34;#E551BA&#34;},&#34;logo&#34;:{&#34;light&#34;:&#34;https://mintcdn.com/ts-docs/yUH7wuFx44xePApg/logo/…</blockquote>      </li>
       <li>
-        <a href="https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need" rel="noreferrer">[AINews] Nano Banana 3: Editability is All You Need</a>
+        <a href="https://github.com/Katawwr/decision-models-review" rel="noreferrer">GitHub - Katawwr/decision-models-review: Decision models on agent tool-call gating · GitHub</a>
         <span class="meta">
-          latent-space · swyx .ai          · 2026-12-09
+          latent-space          · 2026-12-10
         </span>
-<blockquote>It’s a tough time to be Adobe right now. First, millions cheer for a slop-fork clone of Photoshop. Now, imagegen models are shipping editable layers that require no more skill or UI than simple chat: Google DeepMind’s launch of Nano Banana 3 today is, less than a day old…</blockquote>      </li>
-      <li>
-        <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3" rel="noreferrer">Introducing Nano Banana 3</a>
-        <span class="meta">
-          latent-space          · 2026-12-09
-        </span>
-<blockquote>Nano Banana 3 brings precise creative control to your images Last updated on December 9, 2026 Today we’re introducing Nano Banana 3 — our best image model yet, built to give people more precision and control over their creations. It directly addresses top user feedback from the…</blockquote>      </li>
+<blockquote>The harness, data manifests, raw run records, analysis and charts behind a review of three decision models on one job: deciding whether an agent&#39;s tool call should go ahead. The models are Gemini Decision 1 (Google), Jev 1.14 (TypeSafe) and Clef (Cloudflare). Each answers a…</blockquote>      </li>
     </ul>
   </section>
 
   <section class="candidates">
     <h2>Candidates</h2>
     <ol>
-      <li>banana <span class="meta">tf=44, df=4, score=228.40</span></li>
-      <li>host experts <span class="meta">tf=46, df=3, score=225.41</span></li>
-      <li>nano banana <span class="meta">tf=43, df=4, score=221.89</span></li>
-      <li>ngram <span class="meta">tf=47, df=2, score=215.03</span></li>
-      <li>banana 3 <span class="meta">tf=37, df=4, score=183.53</span></li>
-      <li>nano banana 3 <span class="meta">tf=37, df=4, score=183.53</span></li>
-      <li>ninfer <span class="meta">tf=23, df=2, score=86.39</span></li>
-      <li>prompt <span class="meta">tf=122, df=13, score=79.80</span></li>
-      <li>dbshare <span class="meta">tf=20, df=2, score=71.96</span></li>
-      <li>vs v1.1 <span class="meta">tf=20, df=2, score=71.96</span></li>
+      <li>components <span class="meta">tf=3601, df=6, score=8168.69</span></li>
+      <li>span <span class="meta">tf=3323, df=2, score=4436.22</span></li>
+      <li>style <span class="meta">tf=2640, df=2, score=2282.96</span></li>
+      <li>color <span class="meta">tf=2705, df=3, score=799.13</span></li>
+      <li>jevbench <span class="meta">tf=126, df=3, score=699.69</span></li>
+      <li>a4 <span class="meta">tf=103, df=2, score=525.04</span></li>
+      <li>noul <span class="meta">tf=92, df=4, score=498.36</span></li>
+      <li>line <span class="meta">tf=662, df=11, score=485.25</span></li>
+      <li>refund <span class="meta">tf=93, df=3, score=484.36</span></li>
+      <li>hosted api <span class="meta">tf=70, df=2, score=327.50</span></li>
     </ol>
   </section>
 
   <section class="queried-links">
     <details>
-      <summary>All queried links (22)</summary>
+      <summary>All queried links (41)</summary>
       <ul>
         <li>
-          <a href="https://aibreakfast.beehiiv.com/p/nano-banana-3-is-coming-for-adobe" rel="noreferrer">Nano Banana 3 is coming for Adobe</a>
-          <span class="meta">
-            aibreakfast · AI Breakfast          </span>
-        </li>
-        <li>
-          <a href="https://codenewsletter.ai/p/google-s-new-image-model-lets-you-edit-like-figma" rel="noreferrer">Google&#39;s new image model lets you edit like Figma</a>
+          <a href="https://codenewsletter.ai/p/new-earbuds-let-you-whisper-prompts-to-your-coding-agent" rel="noreferrer">New earbuds let you whisper prompts to your coding agent</a>
           <span class="meta">
             codenewsletter · Code Newsletter          </span>
         </li>
         <li>
-          <a href="https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up" rel="noreferrer">Agents That Wake Up: How CUGA Listens, Acts and Reports Back</a>
+          <a href="https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio" rel="noreferrer">Accurate, robust transcription for real-world audio</a>
+          <span class="meta">
+            google-deepmind · Google DeepMind Blog          </span>
+        </li>
+        <li>
+          <a href="https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell" rel="noreferrer">AlphaFold Kinome: Mapping the internal wiring of the cell</a>
+          <span class="meta">
+            google-deepmind · Google DeepMind Blog          </span>
+        </li>
+        <li>
+          <a href="https://huggingface.co/blog/phonon-15-languages" rel="noreferrer">Phonon TTS now speaks 15 languages</a>
           <span class="meta">
             huggingface-blog · Hugging Face Blog          </span>
         </li>
         <li>
-          <a href="https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx" rel="noreferrer">What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)</a>
+          <a href="https://huggingface.co/blog/qvac/transcribepsy2" rel="noreferrer">QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU</a>
           <span class="meta">
             huggingface-blog · Hugging Face Blog          </span>
         </li>
         <li>
-          <a href="https://huggingface.co/blog/recall-eval" rel="noreferrer">Can Your Agent&#39;s Memory Find the Answer? Introducing recall-eval</a>
+          <a href="https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models" rel="noreferrer">The Open Data Behind Nemotron Models</a>
           <span class="meta">
             huggingface-blog · Hugging Face Blog          </span>
         </li>
         <li>
-          <a href="https://llama.app/docs/moe-cache" rel="noreferrer">MoE cache (RAM + disk) — llama.app</a>
+          <a href="https://huggingface.co/blog/allenai/google-cloud-neurips" rel="noreferrer">Training the next Olmo with Google Cloud TPUs</a>
+          <span class="meta">
+            huggingface-blog · Hugging Face Blog          </span>
+        </li>
+        <li>
+          <a href="https://huggingface.co/blog/evaleval-eu-ai-office" rel="noreferrer">Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations</a>
+          <span class="meta">
+            huggingface-blog · Hugging Face Blog          </span>
+        </li>
+        <li>
+          <a href="https://huggingface.co/blog/color-speech" rel="noreferrer">Accelerating Color’s beta development with open models</a>
+          <span class="meta">
+            huggingface-blog · Hugging Face Blog          </span>
+        </li>
+        <li>
+          <a href="https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index" rel="noreferrer">Artificial Analysis Decision Index v2.1 | Artificial Analysis</a>
           <span class="meta">
             latent-space          </span>
         </li>
         <li>
-          <a href="https://github.com/iamwavecut/ninfer-all/blob/master/docs/qwen4-35b-a3b.md" rel="noreferrer">ninfer-all/docs/qwen4-35b-a3b.md at master · iamwavecut/ninfer-all · GitHub</a>
+          <a href="https://latent.space/p/decision-models-security" rel="noreferrer">Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double</a>
+          <span class="meta">
+            latent-space · Katrina Rai          </span>
+        </li>
+        <li>
+          <a href="https://www.meta.com/superintelligence" rel="noreferrer">Personal Superintelligence</a>
           <span class="meta">
             latent-space          </span>
         </li>
         <li>
-          <a href="https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need" rel="noreferrer">[AINews] Nano Banana 3: Editability is All You Need</a>
+          <a href="https://developers.cloudflare.com/changelog/post/2026-10-01-clef-workers-ai" rel="noreferrer">Introducing Clef: Cloudflare&#39;s first open-source decision models, now on Workers AI · Changelog</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata" rel="noreferrer">strata-engine/Qwen4-35B-A3B-Strata · Hugging Face</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://lovable.dev/blog/faster-previews-oj" rel="noreferrer">Faster previews, soon powered by OJ | Lovable</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://gizstack.com/inference" rel="noreferrer">GizInfer — Single-Binary Local AI Inference (CUDA · ROCm/HIP · Metal)</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://codelabs.developers.google.com/getting-started-with-gemini-decisions-api" rel="noreferrer">Getting Started with the Gemini Decisions API  |  Google Codelabs</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://a16z.com/do-you-have-lightning-in-a-bottle-how-to-benchmark-your-social-app" rel="noreferrer">Do You Have Lightning In a Bottle? How to Benchmark Your Social App  | Andreessen Horowitz</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://docs.typesafe.ai/cookbooks/langchain_safety_gate" rel="noreferrer">Tool-call safety gate - TypeSafe</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://github.com/Katawwr/Fusion-First/tree/main/datasets" rel="noreferrer">Fusion-First/datasets at main · Katawwr/Fusion-First · GitHub</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://github.com/Katawwr/decision-models-review/tree/main/data/hard_tier" rel="noreferrer">decision-models-review/data/hard_tier at main · Katawwr/decision-models-review · GitHub</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://benchmarkheaven.com/jev-models/api" rel="noreferrer">JevBench API leaderboard: decision API benchmark</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://latent.space/p/lovable" rel="noreferrer">Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special</a>
+          <span class="meta">
+            latent-space · Latent.Space          </span>
+        </li>
+        <li>
+          <a href="https://syntax.fm/about" rel="noreferrer">About Syntax</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus" rel="noreferrer">[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews</a>
           <span class="meta">
             latent-space · swyx .ai          </span>
         </li>
         <li>
-          <a href="https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate" rel="noreferrer">Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced. - Ars Technica</a>
+          <a href="https://github.com/gizai/gizlang" rel="noreferrer">GitHub - gizai/gizlang: Natively compiled TypeScript: the language, compiler, runtime and standard library, with typed data models, a live web framework and GPU and device access, in one toolchain. · GitHub</a>
           <span class="meta">
             latent-space          </span>
         </li>
         <li>
-          <a href="https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF/discussions/14" rel="noreferrer">ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF · Clarification on N-gram Quantization and Recommended Usage</a>
+          <a href="https://lovable.dev/blog/introducing-drafts" rel="noreferrer">Now you can explore any idea in parallel without touching what&#39;s live | Lovable</a>
           <span class="meta">
             latent-space          </span>
         </li>
         <li>
-          <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B/tree/main" rel="noreferrer">Qwen/Qwen4-35B-A3B at main</a>
+          <a href="https://huggingface.co/collections/nokeepai/qwen4-35b-a3b-unbound-6b148161b7a2319cda1ecd64" rel="noreferrer">Qwen4-35B-A3B-Unbound - a nokeepai Collection</a>
           <span class="meta">
             latent-space          </span>
         </li>
         <li>
-          <a href="https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-LoRA" rel="noreferrer">nokeepai/Qwen4-35B-A3B-Unbound-LoRA · Hugging Face</a>
+          <a href="https://github.com/Katawwr/decision-models-review/blob/main/results/cost.csv" rel="noreferrer">decision-models-review/results/cost.csv at main · Katawwr/decision-models-review · GitHub</a>
           <span class="meta">
             latent-space          </span>
         </li>
         <li>
-          <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3" rel="noreferrer">Introducing Nano Banana 3</a>
+          <a href="https://weightspacelabs.ai/theta" rel="noreferrer">Introducing Theta</a>
           <span class="meta">
             latent-space          </span>
         </li>
         <li>
-          <a href="https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-Basalt" rel="noreferrer">nokeepai/Qwen4-35B-A3B-Unbound-Basalt · Hugging Face</a>
+          <a href="https://github.com/ThinkOffApp/tensorfold-iphone" rel="noreferrer">GitHub - ThinkOffApp/tensorfold-iphone: TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apache 2.0. · GitHub</a>
           <span class="meta">
             latent-space          </span>
         </li>
         <li>
-          <a href="https://chinaselectcommittee.house.gov/media/reports/joint-investigation-report-china-is-trying-to-get-us-companies-addicted-to-chinese-ai-models" rel="noreferrer">Joint Investigation Report: China is Trying to Get U.S. Companies Addicted to Chinese AI Models | Select Committee on the CCP</a>
+          <a href="https://www.semafor.com/article/12/09/2026/bipartisan-duo-wants-to-trace-ai-model-use" rel="noreferrer">Bipartisan duo wants to trace AI model use | Semafor</a>
           <span class="meta">
             latent-space          </span>
         </li>
         <li>
-          <a href="https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens" rel="noreferrer">AI Supply Chain Security: What Canary Tokens Found | Dragos - Dragos</a>
+          <a href="https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt" rel="noreferrer">jesdga/Qwen4-35B-A3B-Basalt · Hugging Face</a>
           <span class="meta">
             latent-space          </span>
         </li>
         <li>
-          <a href="https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track" rel="noreferrer">A landmark report forecast AI doom by 2030. We checked if it’s on track</a>
+          <a href="https://docs.typesafe.ai/models" rel="noreferrer">Models - TypeSafe</a>
           <span class="meta">
-            mit-tech-review-ai · Amit Katwala          </span>
+            latent-space          </span>
         </li>
         <li>
-          <a href="https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth" rel="noreferrer">Fraud prevention as a catalyst for growth</a>
+          <a href="https://github.com/Katawwr/decision-models-review" rel="noreferrer">GitHub - Katawwr/decision-models-review: Decision models on agent tool-call gating · GitHub</a>
           <span class="meta">
-            mit-tech-review-ai · MIT Technology Review Insights          </span>
+            latent-space          </span>
         </li>
         <li>
-          <a href="https://openai.com/index/mazda-openai-automotive-design-astra" rel="noreferrer">How Mazda and OpenAI are rethinking automotive design with Astra</a>
+          <a href="https://openai.com/index/honoring-human-rights-defenders" rel="noreferrer">Honoring human rights defenders</a>
           <span class="meta">
             openai-blog · OpenAI Blog          </span>
         </li>
         <li>
-          <a href="https://openai.com/index/violence-interventions-in-chatgpt" rel="noreferrer">OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm</a>
+          <a href="https://openai.com/policies/au-privacy-information" rel="noreferrer">Additional privacy information for Australian users</a>
           <span class="meta">
             openai-blog · OpenAI Blog          </span>
         </li>
         <li>
-          <a href="https://simonwillison.net/2026/Dec/9/dbshare-town" rel="noreferrer">dbshare.town publishes SQLite databases via AT Protocol and Bluesky</a>
+          <a href="https://openai.com/index/reconstructing-molecular-structures-with-ai" rel="noreferrer">Reconstructing molecular structures with AI</a>
+          <span class="meta">
+            openai-blog · OpenAI Blog          </span>
+        </li>
+        <li>
+          <a href="https://openai.com/index/investing-in-san-francisco-housing" rel="noreferrer">Investing in San Francisco</a>
+          <span class="meta">
+            openai-blog · OpenAI Blog          </span>
+        </li>
+        <li>
+          <a href="https://simonwillison.net/2026/Dec/10/claude-model-4" rel="noreferrer">Quoting Claude Model 4</a>
           <span class="meta">
             simonwillison · Simon Willison          </span>
         </li>
         <li>
-          <a href="https://simonwillison.net/2026/Dec/9/datasette" rel="noreferrer">datasette 1.0a48</a>
+          <a href="https://simonwillison.net/2026/Dec/10/donate" rel="noreferrer">PSF Fundraiser campaign for 2026</a>
           <span class="meta">
             simonwillison · Simon Willison          </span>
         </li>
@@ -206,7 +296,7 @@
 </article>
   </main>
   <footer>
-    <p>Updated 2026-12-09T20:54:01+00:00. Built from public RSS, newsletters, and X.
+    <p>Updated 2026-12-10T22:37:30+00:00. Built from public RSS, newsletters, and X.
     Short attributed snippets shown under fair use; full text is never
     redistributed. <a href="https://github.com/djalmaaraujo/ai-wotd">Source</a>.</p>
   </footer>

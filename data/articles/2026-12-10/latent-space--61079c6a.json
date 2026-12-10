@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--61079c6a",
+  "author": null,
+  "content_chars": 20854,
+  "content_sha256": "8b724a45c81b26c7358174cb09b2e4e6d6c3d17810ed6c7bb4a5cb0abb7c2795",
+  "content_tokens": 5213,
+  "fetched_at": "2026-12-10T22:36:36Z",
+  "kind": "article",
+  "published_at": "2026-12-10T14:00:00+00:00",
+  "snippet": "1. Introduction Most backend software does not actually need an AI model to write paragraphs, it just needs a fast, trustworthy answer to a bounded question: Yes or no? Which support team owns this ticket? How urgent is it? Early dedicated classifiers such as TypeSafe AI's Jev…",
+  "source_id": "latent-space",
+  "title": "Getting Started with the Gemini Decisions API  |  Google Codelabs",
+  "top_terms": [
+    [
+      "tokens",
+      32
+    ],
+    [
+      "api",
+      24
+    ],
+    [
+      "refund",
+      24
+    ],
+    [
+      "decisions",
+      23
+    ],
+    [
+      "noul",
+      23
+    ],
+    [
+      "input",
+      22
+    ],
+    [
+      "questions",
+      22
+    ],
+    [
+      "total",
+      21
+    ],
+    [
+      "output",
+      19
+    ],
+    [
+      "text",
+      18
+    ],
+    [
+      "type",
+      18
+    ],
+    [
+      "confidence",
+      17
+    ],
+    [
+      "score",
+      17
+    ],
+    [
+      "resolution",
+      16
+    ],
+    [
+      "choice",
+      15
+    ],
+    [
+      "invoice",
+      15
+    ],
+    [
+      "run",
+      15
+    ],
+    [
+      "billing",
+      14
+    ],
+    [
+      "low",
+      14
+    ],
+    [
+      "question",
+      14
+    ]
+  ],
+  "url": "https://codelabs.developers.google.com/getting-started-with-gemini-decisions-api",
+  "url_canonical": "https://codelabs.developers.google.com/getting-started-with-gemini-decisions-api",
+  "via_source_id": "latent-space"
+}

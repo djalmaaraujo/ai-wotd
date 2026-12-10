@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--c682c2d2",
+  "author": null,
+  "content_chars": 20944,
+  "content_sha256": "b808f5c1e2376b951b1df5709a02a2da91519dda52de5b4ef0cc0715a30e7895",
+  "content_tokens": 5236,
+  "fetched_at": "2026-12-10T22:36:47Z",
+  "kind": "article",
+  "published_at": "2026-12-10T04:44:23+00:00",
+  "snippet": "Where does a new model belong? 94% of the time, a model's closest neighbor in Theta's latent space is from the same domain (text, vision, audio, …), over all 50,000 training models See results →Compress a ResNet-50 2×, decode it, refine it. 67.4% ImageNet top-1 after only 10…",
+  "source_id": "latent-space",
+  "title": "Introducing Theta",
+  "top_terms": [
+    [
+      "models",
+      53
+    ],
+    [
+      "model",
+      31
+    ],
+    [
+      "theta",
+      31
+    ],
+    [
+      "weights",
+      25
+    ],
+    [
+      "steps",
+      23
+    ],
+    [
+      "every",
+      20
+    ],
+    [
+      "latent",
+      19
+    ],
+    [
+      "training",
+      19
+    ],
+    [
+      "networks",
+      18
+    ],
+    [
+      "network",
+      17
+    ],
+    [
+      "space",
+      17
+    ],
+    [
+      "tokens",
+      17
+    ],
+    [
+      "parameters",
+      15
+    ],
+    [
+      "trained",
+      15
+    ],
+    [
+      "collection",
+      14
+    ],
+    [
+      "latents",
+      13
+    ],
+    [
+      "weight",
+      13
+    ],
+    [
+      "original",
+      11
+    ],
+    [
+      "token",
+      11
+    ],
+    [
+      "without",
+      11
+    ]
+  ],
+  "url": "https://weightspacelabs.ai/theta",
+  "url_canonical": "https://weightspacelabs.ai/theta",
+  "via_source_id": "latent-space"
+}

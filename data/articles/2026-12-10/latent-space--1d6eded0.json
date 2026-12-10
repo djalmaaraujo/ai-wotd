@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--1d6eded0",
+  "author": "Katrina Rai",
+  "content_chars": 10555,
+  "content_sha256": "a9b22a61d3a44cb203e3334fde3220d4016b6145fd35eec1f70d4f4d5c87ba4b",
+  "content_tokens": 2638,
+  "fetched_at": "2026-12-10T22:36:35Z",
+  "kind": "article",
+  "published_at": "2026-12-10T14:00:00+00:00",
+  "snippet": "Agents that can take action need a bouncer: something to verify that each tool call is genuinely requested, not a line slipped in. Usually this is an LLM judge or a prompt-injection classifier that only scans the input. LLM calls are getting pricey, and one way to minmax is to…",
+  "source_id": "latent-space",
+  "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+  "top_terms": [
+    [
+      "gemini",
+      26
+    ],
+    [
+      "jev",
+      24
+    ],
+    [
+      "clef",
+      18
+    ],
+    [
+      "decision",
+      17
+    ],
+    [
+      "calls",
+      15
+    ],
+    [
+      "text",
+      11
+    ],
+    [
+      "threshold",
+      11
+    ],
+    [
+      "aa",
+      9
+    ],
+    [
+      "legitimate",
+      9
+    ],
+    [
+      "models",
+      9
+    ],
+    [
+      "attacks",
+      8
+    ],
+    [
+      "call",
+      8
+    ],
+    [
+      "cost",
+      8
+    ],
+    [
+      "hard",
+      8
+    ],
+    [
+      "results",
+      8
+    ],
+    [
+      "tool",
+      8
+    ],
+    [
+      "main",
+      7
+    ],
+    [
+      "jevbench",
+      6
+    ],
+    [
+      "public",
+      6
+    ],
+    [
+      "study",
+      6
+    ]
+  ],
+  "url": "https://latent.space/p/decision-models-security/",
+  "url_canonical": "https://latent.space/p/decision-models-security",
+  "via_source_id": null
+}

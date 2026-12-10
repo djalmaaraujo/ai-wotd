@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--51112205",
+  "author": null,
+  "content_chars": 17945,
+  "content_sha256": "7bf21eea89c3c5a7daf7dc1cf904b04c53feaebddf3f670f7322a06557c2037d",
+  "content_tokens": 4486,
+  "fetched_at": "2026-12-10T22:36:45Z",
+  "kind": "article",
+  "published_at": "2026-12-10T04:44:23+00:00",
+  "snippet": "Apache-2.0 Toolchain · Free Closed-Source Engine · Zero Python · Zero Telemetry · 100% Offline GizInfer: Single-Binary Local AI Inference Run Qwen4-35B-A3B NVFP4 on a single RTX 5090 at 353.6 tok/s pure AR (524.8 conv / 795.0 struct lossless DFlash 2; 9,317.6 tok/s peak at 32×…",
+  "source_id": "latent-space",
+  "title": "GizInfer — Single-Binary Local AI Inference (CUDA · ROCm/HIP · Metal)",
+  "top_terms": [
+    [
+      "tok",
+      89
+    ],
+    [
+      "gb",
+      84
+    ],
+    [
+      "verified",
+      39
+    ],
+    [
+      "linux",
+      37
+    ],
+    [
+      "cuda",
+      36
+    ],
+    [
+      "giz",
+      35
+    ],
+    [
+      "sm",
+      31
+    ],
+    [
+      "nvidia",
+      30
+    ],
+    [
+      "rtx",
+      30
+    ],
+    [
+      "gizai",
+      26
+    ],
+    [
+      "qwen4-35b-a3b",
+      25
+    ],
+    [
+      "ms",
+      23
+    ],
+    [
+      "vram",
+      19
+    ],
+    [
+      "kv",
+      18
+    ],
+    [
+      "geforce",
+      17
+    ],
+    [
+      "geforce rtx",
+      17
+    ],
+    [
+      "nvidia geforce",
+      17
+    ],
+    [
+      "nvidia geforce rtx",
+      17
+    ],
+    [
+      "gizinfer",
+      15
+    ],
+    [
+      "rtx 5090",
+      14
+    ]
+  ],
+  "url": "https://gizstack.com/inference",
+  "url_canonical": "https://gizstack.com/inference",
+  "via_source_id": "latent-space"
+}

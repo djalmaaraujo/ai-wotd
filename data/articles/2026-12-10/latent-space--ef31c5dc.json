@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--ef31c5dc",
+  "author": null,
+  "content_chars": 9344,
+  "content_sha256": "2f23ea8b4dd69f4b103b8fa53dda06412839d5c5fb1e5d3348ad7e186176f8ca",
+  "content_tokens": 2336,
+  "fetched_at": "2026-12-10T22:36:43Z",
+  "kind": "article",
+  "published_at": "2026-12-10T04:44:23+00:00",
+  "snippet": "Website: basalt.jgulfo.com Model file for Basalt, a local inference engine for NVIDIA Blackwell GPUs (sm_120) with an OpenAI- and Anthropic-compatible API. Basalt runs Qwen4-35B-A3B on one Blackwell card: every expert on a 32 GB card, and on a 16 GB card the experts that do not…",
+  "source_id": "latent-space",
+  "title": "jesdga/Qwen4-35B-A3B-Basalt · Hugging Face",
+  "top_terms": [
+    [
+      "file",
+      16
+    ],
+    [
+      "experts",
+      15
+    ],
+    [
+      "ram",
+      15
+    ],
+    [
+      "basalt",
+      14
+    ],
+    [
+      "drafter",
+      14
+    ],
+    [
+      "int8",
+      14
+    ],
+    [
+      "bf16",
+      13
+    ],
+    [
+      "tokens",
+      12
+    ],
+    [
+      "mtp",
+      11
+    ],
+    [
+      "model",
+      10
+    ],
+    [
+      "output",
+      10
+    ],
+    [
+      "q8",
+      10
+    ],
+    [
+      "rows",
+      10
+    ],
+    [
+      "table",
+      10
+    ],
+    [
+      "kld",
+      9
+    ],
+    [
+      "n-gram",
+      9
+    ],
+    [
+      "scale",
+      9
+    ],
+    [
+      "card",
+      8
+    ],
+    [
+      "dflash",
+      8
+    ],
+    [
+      "dflash 2",
+      8
+    ]
+  ],
+  "url": "https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt",
+  "url_canonical": "https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt",
+  "via_source_id": "latent-space"
+}

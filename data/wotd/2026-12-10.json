@@ -1,0 +1,299 @@
+{
+  "candidates": [
+    {
+      "articles": [
+        "latent-space--1d6eded0",
+        "latent-space--358ce1be",
+        "latent-space--6c79caee",
+        "latent-space--8196b1e8",
+        "latent-space--88547fc8",
+        "latent-space--9c966088"
+      ],
+      "avg_tf_baseline": 2.3333,
+      "df_today": 6,
+      "score": 8168.685813,
+      "term": "components",
+      "tf_today": 3601
+    },
+    {
+      "articles": [
+        "latent-space--6c79caee",
+        "latent-space--88547fc8"
+      ],
+      "avg_tf_baseline": 3.3333,
+      "df_today": 2,
+      "score": 4436.224294,
+      "term": "span",
+      "tf_today": 3323
+    },
+    {
+      "articles": [
+        "latent-space--6bbd23c6",
+        "latent-space--6c79caee"
+      ],
+      "avg_tf_baseline": 5.0,
+      "df_today": 2,
+      "score": 2282.963058,
+      "term": "style",
+      "tf_today": 2640
+    },
+    {
+      "articles": [
+        "huggingface-blog--eefbca77",
+        "latent-space--6c79caee",
+        "latent-space--c682c2d2"
+      ],
+      "avg_tf_baseline": 15.3333,
+      "df_today": 3,
+      "score": 799.133144,
+      "term": "color",
+      "tf_today": 2705
+    },
+    {
+      "articles": [
+        "latent-space--1d6eded0",
+        "latent-space--8196b1e8",
+        "latent-space--f61c743a"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 3,
+      "score": 699.689657,
+      "term": "jevbench",
+      "tf_today": 126
+    },
+    {
+      "articles": [
+        "latent-space--8196b1e8",
+        "latent-space--f61c743a"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 525.042727,
+      "term": "a4",
+      "tf_today": 103
+    },
+    {
+      "articles": [
+        "latent-space--201ef400",
+        "latent-space--61079c6a",
+        "latent-space--6c79caee",
+        "latent-space--8196b1e8"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 4,
+      "score": 498.364842,
+      "term": "noul",
+      "tf_today": 92
+    },
+    {
+      "articles": [
+        "codenewsletter--6c90fa85",
+        "huggingface-blog--ccf2ac4d",
+        "latent-space--1d6eded0",
+        "latent-space--61079c6a",
+        "latent-space--6bbd23c6",
+        "latent-space--6c79caee",
+        "latent-space--8196b1e8",
+        "latent-space--88547fc8",
+        "latent-space--9c966088",
+        "latent-space--c682c2d2",
+        "latent-space--f61c743a"
+      ],
+      "avg_tf_baseline": 6.8095,
+      "df_today": 11,
+      "score": 485.250252,
+      "term": "line",
+      "tf_today": 662
+    },
+    {
+      "articles": [
+        "latent-space--61079c6a",
+        "latent-space--6c79caee",
+        "openai-blog--87478d48"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 3,
+      "score": 484.359549,
+      "term": "refund",
+      "tf_today": 93
+    },
+    {
+      "articles": [
+        "latent-space--8196b1e8",
+        "latent-space--88547fc8"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 327.498576,
+      "term": "hosted api",
+      "tf_today": 70
+    }
+  ],
+  "date": "2026-12-10",
+  "evidence_article_ids": [
+    "latent-space--1d6eded0",
+    "latent-space--6c79caee",
+    "latent-space--f61c743a"
+  ],
+  "judge": {
+    "input_tokens": 39094,
+    "model": "jev-1.14.0",
+    "pool_size": 70,
+    "signals": {
+      "agent": {
+        "dominance": 2.81,
+        "event": 0.83,
+        "form": 0.9,
+        "novelty": 0.39,
+        "specificity": 1.5
+      },
+      "analysis decision index v2.1": {
+        "dominance": 1.82,
+        "event": 0.7,
+        "form": 0.85,
+        "novelty": 0.62,
+        "specificity": 1.98
+      },
+      "classifier": {
+        "dominance": 2.13,
+        "event": 0.58,
+        "form": 0.89,
+        "novelty": 0.43,
+        "specificity": 1.87
+      },
+      "clef": {
+        "dominance": 2.29,
+        "event": 0.95,
+        "form": 0.88,
+        "novelty": 0.82,
+        "specificity": 1.95
+      },
+      "decision models": {
+        "dominance": 2.92,
+        "event": 0.95,
+        "form": 0.92,
+        "novelty": 0.8,
+        "specificity": 1.87
+      },
+      "decision-models-review": {
+        "dominance": 2.31,
+        "event": 0.33,
+        "form": 0.73,
+        "novelty": 0.75,
+        "specificity": 1.61
+      },
+      "gate": {
+        "dominance": 2.39,
+        "event": 0.54,
+        "form": 0.79,
+        "novelty": 0.56,
+        "specificity": 1.87
+      },
+      "gemini": {
+        "dominance": 2.76,
+        "event": 0.96,
+        "form": 0.92,
+        "novelty": 0.7,
+        "specificity": 1.96
+      },
+      "gizinfer": {
+        "dominance": 1.52,
+        "event": 0.69,
+        "form": 0.88,
+        "novelty": 0.78,
+        "specificity": 1.98
+      },
+      "hugging face": {
+        "dominance": 2.6,
+        "event": 0.7,
+        "form": 0.72,
+        "novelty": 0.5,
+        "specificity": 1.22
+      },
+      "inference": {
+        "dominance": 2.59,
+        "event": 0.9,
+        "form": 0.86,
+        "novelty": 0.47,
+        "specificity": 1.84
+      },
+      "jev": {
+        "dominance": 2.55,
+        "event": 0.52,
+        "form": 0.78,
+        "novelty": 0.8,
+        "specificity": 1.96
+      },
+      "local": {
+        "dominance": 2.71,
+        "event": 0.87,
+        "form": 0.71,
+        "novelty": 0.52,
+        "specificity": 1.17
+      },
+      "models": {
+        "dominance": 2.85,
+        "event": 0.96,
+        "form": 0.73,
+        "novelty": 0.25,
+        "specificity": 1.03
+      },
+      "open": {
+        "dominance": 2.7,
+        "event": 0.9,
+        "form": 0.67,
+        "novelty": 0.35,
+        "specificity": 1.03
+      },
+      "qwen4-35b-a3b": {
+        "dominance": 2.77,
+        "event": 0.52,
+        "form": 0.9,
+        "novelty": 0.68,
+        "specificity": 2.0
+      },
+      "tool call": {
+        "dominance": 2.88,
+        "event": 0.87,
+        "form": 0.84,
+        "novelty": 0.73,
+        "specificity": 1.99
+      },
+      "tool-call": {
+        "dominance": 2.88,
+        "event": 0.89,
+        "form": 0.74,
+        "novelty": 0.72,
+        "specificity": 1.99
+      }
+    },
+    "status": "ok",
+    "survivors": [
+      "tool call",
+      "decision models",
+      "gemini",
+      "qwen4-35b-a3b",
+      "clef",
+      "classifier",
+      "analysis decision index v2.1",
+      "gizinfer"
+    ]
+  },
+  "label": "tool call",
+  "llm": {
+    "definition": {
+      "references": [
+        "https://platform.openai.com/docs/guides/function-calling",
+        "https://github.com/Katawwr/decision-models-review",
+        "https://docs.typesafe.ai/cookbooks/langchain_safety_gate"
+      ],
+      "text": "A tool call is the structured request an LLM-based agent emits to invoke an external function — such as querying a database, sending an email, or executing code. In modern agent frameworks the model outputs a JSON object naming the function and its arguments; the runtime then executes that function and returns the result to the model. Because tool calls can trigger real-world side effects, they are increasingly wrapped by safety gates or decision models that verify the call matches the user's intent and is not a prompt-injection artifact before execution proceeds."
+    },
+    "generated_at": "2026-12-10T22:37:27.730326+00:00",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "summary": "Security for agentic workflows is crystallizing around the tool call as a critical control point. A new Latent Space review benchmarks three decision models — Google's Gemini Decision 1, TypeSafe's Jev 1.14, and Cloudflare's Clef — that sit in front of every tool call to judge whether it should execute. The GitHub repository decision-models-review publishes raw logs and probability scores so each gate can be audited. TypeSafe has also released a LangChain cookbook showing how to drop its Jev safety gate into existing chains. Cloudflare positions Clef as a guardrail for agent tool calls, while Google wires Gemini into codelab guardrails. The pattern is consistent: treat the tool call as an untrusted input, run a fast yes/no classifier, and only then invoke the function.",
+    "why": "The term spiked because multiple vendors simultaneously published evaluations and integrations for tool-call gating. The Latent Space article and its companion GitHub repo compare Gemini, Jev, and Clef on the single task of approving or blocking each tool call, and TypeSafe shipped a ready-to-use safety gate cookbook, making the phrase appear across benchmarks, documentation, and security discussions in the same cycle."
+  },
+  "score": 306.257486,
+  "word": "tool call"
+}

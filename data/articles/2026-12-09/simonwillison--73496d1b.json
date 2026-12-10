@@ -1,0 +1,98 @@
+{
+  "article_id": "simonwillison--73496d1b",
+  "author": "Simon Willison",
+  "content_chars": 1039,
+  "content_sha256": "fe5d6ce02b2cf0fac82ae2b48bd481a16e0f7251b3b2f297e8b63dc77e373d93",
+  "content_tokens": 259,
+  "fetched_at": "2026-12-10T22:36:31Z",
+  "kind": "article",
+  "published_at": "2026-12-09T22:49:53+00:00",
+  "snippet": "9th December 2026 The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variations) and a neat JavaScript UI as well. The server also provides HTTP API…",
+  "source_id": "simonwillison",
+  "title": "datasette-llama-server 0.1a0",
+  "top_terms": [
+    [
+      "th",
+      5
+    ],
+    [
+      "datasette",
+      3
+    ],
+    [
+      "december",
+      3
+    ],
+    [
+      "december 2026",
+      3
+    ],
+    [
+      "models",
+      3
+    ],
+    [
+      "th december",
+      3
+    ],
+    [
+      "th december 2026",
+      3
+    ],
+    [
+      "api",
+      2
+    ],
+    [
+      "datasette-llama-server",
+      2
+    ],
+    [
+      "face",
+      2
+    ],
+    [
+      "from hugging",
+      2
+    ],
+    [
+      "from hugging face",
+      2
+    ],
+    [
+      "hugging",
+      2
+    ],
+    [
+      "hugging face",
+      2
+    ],
+    [
+      "llama-server",
+      2
+    ],
+    [
+      "loading",
+      2
+    ],
+    [
+      "november",
+      2
+    ],
+    [
+      "november 2026",
+      2
+    ],
+    [
+      "plugin",
+      2
+    ],
+    [
+      "server",
+      2
+    ]
+  ],
+  "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+  "url_canonical": "https://simonwillison.net/2026/Dec/9/datasette-llama-server",
+  "via_source_id": null
+}
