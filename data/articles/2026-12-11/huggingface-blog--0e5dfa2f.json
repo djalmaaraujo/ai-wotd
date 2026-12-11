@@ -1,0 +1,98 @@
+{
+  "article_id": "huggingface-blog--0e5dfa2f",
+  "author": "Hugging Face Blog",
+  "content_chars": 16746,
+  "content_sha256": "1388cc9c3d60d1a7bd0e7dd917f62028ec85dd0db362b10f830d8487f97cffd5",
+  "content_tokens": 4186,
+  "fetched_at": "2026-12-11T23:22:56Z",
+  "kind": "article",
+  "published_at": "2026-12-11T00:00:00+00:00",
+  "snippet": "Part 2 of a blog series on how to build Agent Swarms from scratch. Read part 1. In this series, we want to train agents to collaborate in multi-agent systems. We want to do it locally, and we want to do it cheaply, so that it can be fun! In Part 1, each of four small agents…",
+  "source_id": "huggingface-blog",
+  "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+  "top_terms": [
+    [
+      "agents",
+      32
+    ],
+    [
+      "independent",
+      31
+    ],
+    [
+      "agent",
+      29
+    ],
+    [
+      "answer",
+      25
+    ],
+    [
+      "team",
+      24
+    ],
+    [
+      "vote",
+      20
+    ],
+    [
+      "pass",
+      19
+    ],
+    [
+      "solo",
+      19
+    ],
+    [
+      "clues",
+      18
+    ],
+    [
+      "run",
+      18
+    ],
+    [
+      "four",
+      17
+    ],
+    [
+      "board",
+      16
+    ],
+    [
+      "questions",
+      16
+    ],
+    [
+      "tokens",
+      15
+    ],
+    [
+      "answers",
+      14
+    ],
+    [
+      "model",
+      12
+    ],
+    [
+      "budget",
+      11
+    ],
+    [
+      "facts",
+      11
+    ],
+    [
+      "serial",
+      11
+    ],
+    [
+      "serial solo",
+      11
+    ]
+  ],
+  "url": "https://huggingface.co/blog/training-swarms-part-2",
+  "url_canonical": "https://huggingface.co/blog/training-swarms-part-2",
+  "via_source_id": null
+}

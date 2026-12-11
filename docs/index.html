@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>tool call — 2026-12-10 · AI WOTD</title>
+  <title>NeurIPS 2026 — 2026-12-11 · AI WOTD</title>
   <link rel="stylesheet" href="/ai-wotd/style.css">
   <link rel="alternate" type="application/rss+xml" title="AI WOTD feed" href="/ai-wotd/feed.xml">
 </head>
@@ -18,272 +18,142 @@
   </header>
   <main>
 <article class="day">
-  <p class="date">2026-12-10</p>
-  <h1>tool call</h1>
+  <p class="date">2026-12-11</p>
+  <h1>NeurIPS 2026</h1>
 
-  <p class="why">The term spiked because multiple vendors simultaneously published evaluations and integrations for tool-call gating. The Latent Space article and its companion GitHub repo compare Gemini, Jev, and Clef on the single task of approving or blocking each tool call, and TypeSafe shipped a ready-to-use safety gate cookbook, making the phrase appear across benchmarks, documentation, and security discussions in the same cycle.</p>
+  <p class="why">NeurIPS 2026 trended today because Microsoft Research published a blog post outlining its conference contributions, the NewInML workshop launched its official site with Paris logistics and submission details, and an Interconnects article announced a featured talk and playbook for newcomers — all appearing within the same news cycle.</p>
 
   <section class="definition">
     <h2>Definition</h2>
-    <p>A tool call is the structured request an LLM-based agent emits to invoke an external function — such as querying a database, sending an email, or executing code. In modern agent frameworks the model outputs a JSON object naming the function and its arguments; the runtime then executes that function and returns the result to the model. Because tool calls can trigger real-world side effects, they are increasingly wrapped by safety gates or decision models that verify the call matches the user&#39;s intent and is not a prompt-injection artifact before execution proceeds.</p>
+    <p>NeurIPS 2026 refers to the 40th annual Conference on Neural Information Processing Systems, scheduled for December 2026 in Paris, France. As the premier international conference for machine learning and computational neuroscience, NeurIPS hosts peer-reviewed paper presentations, workshops, tutorials, and industry exhibitions. The 2026 edition will feature tracks on foundation models, AI safety, neuroscience, and emerging ML applications, with associated workshops like NewInML supporting first-time attendees. Corporate labs such as Microsoft Research use NeurIPS to showcase advances in reasoning, evaluation, and efficient AI systems.</p>
     <ul class="def-refs">
-      <li><a href="https://platform.openai.com/docs/guides/function-calling" rel="noreferrer">https://platform.openai.com/docs/guides/function-calling</a></li>
-      <li><a href="https://github.com/Katawwr/decision-models-review" rel="noreferrer">https://github.com/Katawwr/decision-models-review</a></li>
-      <li><a href="https://docs.typesafe.ai/cookbooks/langchain_safety_gate" rel="noreferrer">https://docs.typesafe.ai/cookbooks/langchain_safety_gate</a></li>
+      <li><a href="https://neurips.cc/" rel="noreferrer">https://neurips.cc/</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Conference_on_Neural_Information_Processing_Systems" rel="noreferrer">https://en.wikipedia.org/wiki/Conference_on_Neural_Information_Processing_Systems</a></li>
+      <li><a href="https://newinml.github.io/NewInML2026NeurIPS" rel="noreferrer">https://newinml.github.io/NewInML2026NeurIPS</a></li>
     </ul>
   </section>
 
   <section class="summary">
     <h2>Today in AI</h2>
-    <p>Security for agentic workflows is crystallizing around the tool call as a critical control point. A new Latent Space review benchmarks three decision models — Google&#39;s Gemini Decision 1, TypeSafe&#39;s Jev 1.14, and Cloudflare&#39;s Clef — that sit in front of every tool call to judge whether it should execute. The GitHub repository decision-models-review publishes raw logs and probability scores so each gate can be audited. TypeSafe has also released a LangChain cookbook showing how to drop its Jev safety gate into existing chains. Cloudflare positions Clef as a guardrail for agent tool calls, while Google wires Gemini into codelab guardrails. The pattern is consistent: treat the tool call as an untrusted input, run a fast yes/no classifier, and only then invoke the function.</p>
+    <p>NeurIPS 2026 is taking shape as the conference announces its Paris venue and December 11, 2026 dates at the Palais des congrès. Microsoft Research detailed its participation, highlighting work on AI perception, reasoning, and reliable evaluation across foundational and applied tracks. The New in Machine Learning (NewInML) workshop confirmed its first-time attendee program for Room 153, with non-archival submissions and a Discord community for organizers. Interconnects author Nathaniel Whittemore revealed he will deliver a talk at NewInML, sharing a playbook for building in public and establishing a research presence. These coordinated announcements from a major corporate lab, a community workshop, and an independent ML writer signal the conference&#39;s expanding ecosystem ahead of its 2026 edition.</p>
   </section>
 
   <section class="evidence">
     <h2>Evidence (3)</h2>
     <ul>
       <li>
-        <a href="https://latent.space/p/decision-models-security" rel="noreferrer">Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double</a>
+        <a href="https://www.interconnects.ai/p/advice-for-new-people-in-ml" rel="noreferrer">Advice for new people in ML</a>
         <span class="meta">
-          latent-space · Katrina Rai          · 2026-12-10
+          interconnects · Nathan Lambert          · 2026-12-11
         </span>
-<blockquote>Agents that can take action need a bouncer: something to verify that each tool call is genuinely requested, not a line slipped in. Usually this is an LLM judge or a prompt-injection classifier that only scans the input. LLM calls are getting pricey, and one way to minmax is to…</blockquote>      </li>
+<blockquote>I was invited to give a talk at the New in ML workshop at NeurIPS 2026. This workshop is designed for people attending their first ML conference in how to establish themselves in the research community, and to grow into successful contributors. I wanted to use this chance to…</blockquote>      </li>
       <li>
-        <a href="https://docs.typesafe.ai/cookbooks/langchain_safety_gate" rel="noreferrer">Tool-call safety gate - TypeSafe</a>
+        <a href="https://newinml.github.io/NewInML2026NeurIPS" rel="noreferrer">New In ML at NeurIPS 2026</a>
         <span class="meta">
-          latent-space          · 2026-12-10
+          interconnects          · 2026-12-11
         </span>
-<blockquote>{&#34;docsConfig&#34;:{&#34;theme&#34;:&#34;sequoia&#34;,&#34;$schema&#34;:&#34;https://mintlify.com/docs.json&#34;,&#34;name&#34;:&#34;TypeSafe&#34;,&#34;description&#34;:&#34;How to use TypeSafe&#39;s System One API&#34;,&#34;colors&#34;:{&#34;primary&#34;:&#34;#E551BA&#34;,&#34;light&#34;:&#34;#E551BA&#34;,&#34;dark&#34;:&#34;#E551BA&#34;},&#34;logo&#34;:{&#34;light&#34;:&#34;https://mintcdn.com/ts-docs/yUH7wuFx44xePApg/logo/…</blockquote>      </li>
+<blockquote>New in Machine Learning (NewInML) at NeurIPS 2026 📍 Paris, France | 🗓️ December 11, 2026, 13:00–18:00 | 📌 Room 153, Palais des congrès We are here to help! The submissions are non archival. Feel free to submit elsewhere in the future! We are updating the website frequently. Stay…</blockquote>      </li>
       <li>
-        <a href="https://github.com/Katawwr/decision-models-review" rel="noreferrer">GitHub - Katawwr/decision-models-review: Decision models on agent tool-call gating · GitHub</a>
+        <a href="https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026" rel="noreferrer">Research Shaping the Future of AI: Microsoft at NeurIPS 2026</a>
         <span class="meta">
-          latent-space          · 2026-12-10
+          microsoft-research · Microsoft Research Team          · 2026-12-11
         </span>
-<blockquote>The harness, data manifests, raw run records, analysis and charts behind a review of three decision models on one job: deciding whether an agent&#39;s tool call should go ahead. The models are Gemini Decision 1 (Google), Jev 1.14 (TypeSafe) and Clef (Cloudflare). Each answers a…</blockquote>      </li>
+<blockquote>At NeurIPS 2026, research from across Microsoft explores some of AI’s most consequential questions, from how intelligent systems perceive and reason to how their performance can be evaluated reliably. Spanning foundational discoveries and practical advances, the work points…</blockquote>      </li>
     </ul>
   </section>
 
   <section class="candidates">
     <h2>Candidates</h2>
     <ol>
-      <li>components <span class="meta">tf=3601, df=6, score=8168.69</span></li>
-      <li>span <span class="meta">tf=3323, df=2, score=4436.22</span></li>
-      <li>style <span class="meta">tf=2640, df=2, score=2282.96</span></li>
-      <li>color <span class="meta">tf=2705, df=3, score=799.13</span></li>
-      <li>jevbench <span class="meta">tf=126, df=3, score=699.69</span></li>
-      <li>a4 <span class="meta">tf=103, df=2, score=525.04</span></li>
-      <li>noul <span class="meta">tf=92, df=4, score=498.36</span></li>
-      <li>line <span class="meta">tf=662, df=11, score=485.25</span></li>
-      <li>refund <span class="meta">tf=93, df=3, score=484.36</span></li>
-      <li>hosted api <span class="meta">tf=70, df=2, score=327.50</span></li>
+      <li>the copy <span class="meta">tf=28, df=2, score=119.43</span></li>
+      <li>the space <span class="meta">tf=15, df=2, score=52.68</span></li>
+      <li>ph <span class="meta">tf=11, df=2, score=34.62</span></li>
+      <li>playbook <span class="meta">tf=9, df=2, score=26.25</span></li>
+      <li>the bucket <span class="meta">tf=9, df=2, score=26.25</span></li>
+      <li>screening <span class="meta">tf=8, df=3, score=24.61</span></li>
+      <li>copy <span class="meta">tf=51, df=3, score=20.81</span></li>
+      <li>at neurips 2026 <span class="meta">tf=7, df=3, score=20.38</span></li>
+      <li>communicating <span class="meta">tf=7, df=3, score=20.38</span></li>
+      <li>learning <span class="meta">tf=46, df=8, score=18.30</span></li>
     </ol>
   </section>
 
   <section class="queried-links">
     <details>
-      <summary>All queried links (41)</summary>
+      <summary>All queried links (15)</summary>
       <ul>
         <li>
-          <a href="https://codenewsletter.ai/p/new-earbuds-let-you-whisper-prompts-to-your-coding-agent" rel="noreferrer">New earbuds let you whisper prompts to your coding agent</a>
+          <a href="https://aibreakfast.beehiiv.com/p/a-guide-to-setting-up-open-source-models" rel="noreferrer">A guide to setting up open-source models</a>
+          <span class="meta">
+            aibreakfast · AI Breakfast          </span>
+        </li>
+        <li>
+          <a href="https://codenewsletter.ai/p/your-glasses-can-prompt-for-you" rel="noreferrer">Your glasses can prompt for you</a>
           <span class="meta">
             codenewsletter · Code Newsletter          </span>
         </li>
         <li>
-          <a href="https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio" rel="noreferrer">Accurate, robust transcription for real-world audio</a>
+          <a href="https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion" rel="noreferrer">Easing power grid congestion</a>
           <span class="meta">
             google-deepmind · Google DeepMind Blog          </span>
         </li>
         <li>
-          <a href="https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell" rel="noreferrer">AlphaFold Kinome: Mapping the internal wiring of the cell</a>
+          <a href="https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings" rel="noreferrer">10 years: From a landmark paper to one million AI eye screenings</a>
           <span class="meta">
-            google-deepmind · Google DeepMind Blog          </span>
+            google-research · Google Research Blog          </span>
         </li>
         <li>
-          <a href="https://huggingface.co/blog/phonon-15-languages" rel="noreferrer">Phonon TTS now speaks 15 languages</a>
-          <span class="meta">
-            huggingface-blog · Hugging Face Blog          </span>
-        </li>
-        <li>
-          <a href="https://huggingface.co/blog/qvac/transcribepsy2" rel="noreferrer">QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU</a>
+          <a href="https://huggingface.co/blog/training-swarms-part-2" rel="noreferrer">Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?</a>
           <span class="meta">
             huggingface-blog · Hugging Face Blog          </span>
         </li>
         <li>
-          <a href="https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models" rel="noreferrer">The Open Data Behind Nemotron Models</a>
+          <a href="https://huggingface.co/blog/hf-s3ream" rel="noreferrer">Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets</a>
           <span class="meta">
             huggingface-blog · Hugging Face Blog          </span>
         </li>
         <li>
-          <a href="https://huggingface.co/blog/allenai/google-cloud-neurips" rel="noreferrer">Training the next Olmo with Google Cloud TPUs</a>
+          <a href="https://www.interconnects.ai/p/advice-for-new-people-in-ml" rel="noreferrer">Advice for new people in ML</a>
           <span class="meta">
-            huggingface-blog · Hugging Face Blog          </span>
+            interconnects · Nathan Lambert          </span>
         </li>
         <li>
-          <a href="https://huggingface.co/blog/evaleval-eu-ai-office" rel="noreferrer">Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations</a>
+          <a href="https://newinml.github.io/NewInML2026NeurIPS" rel="noreferrer">New In ML at NeurIPS 2026</a>
           <span class="meta">
-            huggingface-blog · Hugging Face Blog          </span>
+            interconnects          </span>
         </li>
         <li>
-          <a href="https://huggingface.co/blog/color-speech" rel="noreferrer">Accelerating Color’s beta development with open models</a>
+          <a href="https://natolambert.com/writing/ai-phd-job-hunt.html" rel="noreferrer">Job Hunt as a PhD in AI / ML / RL: How it Actually Happens</a>
           <span class="meta">
-            huggingface-blog · Hugging Face Blog          </span>
+            interconnects          </span>
         </li>
         <li>
-          <a href="https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index" rel="noreferrer">Artificial Analysis Decision Index v2.1 | Artificial Analysis</a>
+          <a href="https://natolambert.com/guides/new-in-ml" rel="noreferrer">Advice for New in ML - Nathan Lambert</a>
           <span class="meta">
-            latent-space          </span>
+            interconnects          </span>
         </li>
         <li>
-          <a href="https://latent.space/p/decision-models-security" rel="noreferrer">Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double</a>
+          <a href="https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026" rel="noreferrer">Research Shaping the Future of AI: Microsoft at NeurIPS 2026</a>
           <span class="meta">
-            latent-space · Katrina Rai          </span>
+            microsoft-research · Microsoft Research Team          </span>
         </li>
         <li>
-          <a href="https://www.meta.com/superintelligence" rel="noreferrer">Personal Superintelligence</a>
+          <a href="https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward" rel="noreferrer">Why dim software factories are the way forward</a>
           <span class="meta">
-            latent-space          </span>
+            mit-tech-review-ai · Tariq Shaukat          </span>
         </li>
         <li>
-          <a href="https://developers.cloudflare.com/changelog/post/2026-10-01-clef-workers-ai" rel="noreferrer">Introducing Clef: Cloudflare&#39;s first open-source decision models, now on Workers AI · Changelog</a>
-          <span class="meta">
-            latent-space          </span>
-        </li>
-        <li>
-          <a href="https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata" rel="noreferrer">strata-engine/Qwen4-35B-A3B-Strata · Hugging Face</a>
-          <span class="meta">
-            latent-space          </span>
-        </li>
-        <li>
-          <a href="https://lovable.dev/blog/faster-previews-oj" rel="noreferrer">Faster previews, soon powered by OJ | Lovable</a>
-          <span class="meta">
-            latent-space          </span>
-        </li>
-        <li>
-          <a href="https://gizstack.com/inference" rel="noreferrer">GizInfer — Single-Binary Local AI Inference (CUDA · ROCm/HIP · Metal)</a>
-          <span class="meta">
-            latent-space          </span>
-        </li>
-        <li>
-          <a href="https://codelabs.developers.google.com/getting-started-with-gemini-decisions-api" rel="noreferrer">Getting Started with the Gemini Decisions API  |  Google Codelabs</a>
-          <span class="meta">
-            latent-space          </span>
-        </li>
-        <li>
-          <a href="https://a16z.com/do-you-have-lightning-in-a-bottle-how-to-benchmark-your-social-app" rel="noreferrer">Do You Have Lightning In a Bottle? How to Benchmark Your Social App  | Andreessen Horowitz</a>
-          <span class="meta">
-            latent-space          </span>
-        </li>
-        <li>
-          <a href="https://docs.typesafe.ai/cookbooks/langchain_safety_gate" rel="noreferrer">Tool-call safety gate - TypeSafe</a>
-          <span class="meta">
-            latent-space          </span>
-        </li>
-        <li>
-          <a href="https://github.com/Katawwr/Fusion-First/tree/main/datasets" rel="noreferrer">Fusion-First/datasets at main · Katawwr/Fusion-First · GitHub</a>
-          <span class="meta">
-            latent-space          </span>
-        </li>
-        <li>
-          <a href="https://github.com/Katawwr/decision-models-review/tree/main/data/hard_tier" rel="noreferrer">decision-models-review/data/hard_tier at main · Katawwr/decision-models-review · GitHub</a>
-          <span class="meta">
-            latent-space          </span>
-        </li>
-        <li>
-          <a href="https://benchmarkheaven.com/jev-models/api" rel="noreferrer">JevBench API leaderboard: decision API benchmark</a>
-          <span class="meta">
-            latent-space          </span>
-        </li>
-        <li>
-          <a href="https://latent.space/p/lovable" rel="noreferrer">Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special</a>
-          <span class="meta">
-            latent-space · Latent.Space          </span>
-        </li>
-        <li>
-          <a href="https://syntax.fm/about" rel="noreferrer">About Syntax</a>
-          <span class="meta">
-            latent-space          </span>
-        </li>
-        <li>
-          <a href="https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus" rel="noreferrer">[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews</a>
-          <span class="meta">
-            latent-space · swyx .ai          </span>
-        </li>
-        <li>
-          <a href="https://github.com/gizai/gizlang" rel="noreferrer">GitHub - gizai/gizlang: Natively compiled TypeScript: the language, compiler, runtime and standard library, with typed data models, a live web framework and GPU and device access, in one toolchain. · GitHub</a>
-          <span class="meta">
-            latent-space          </span>
-        </li>
-        <li>
-          <a href="https://lovable.dev/blog/introducing-drafts" rel="noreferrer">Now you can explore any idea in parallel without touching what&#39;s live | Lovable</a>
-          <span class="meta">
-            latent-space          </span>
-        </li>
-        <li>
-          <a href="https://huggingface.co/collections/nokeepai/qwen4-35b-a3b-unbound-6b148161b7a2319cda1ecd64" rel="noreferrer">Qwen4-35B-A3B-Unbound - a nokeepai Collection</a>
-          <span class="meta">
-            latent-space          </span>
-        </li>
-        <li>
-          <a href="https://github.com/Katawwr/decision-models-review/blob/main/results/cost.csv" rel="noreferrer">decision-models-review/results/cost.csv at main · Katawwr/decision-models-review · GitHub</a>
-          <span class="meta">
-            latent-space          </span>
-        </li>
-        <li>
-          <a href="https://weightspacelabs.ai/theta" rel="noreferrer">Introducing Theta</a>
-          <span class="meta">
-            latent-space          </span>
-        </li>
-        <li>
-          <a href="https://github.com/ThinkOffApp/tensorfold-iphone" rel="noreferrer">GitHub - ThinkOffApp/tensorfold-iphone: TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apache 2.0. · GitHub</a>
-          <span class="meta">
-            latent-space          </span>
-        </li>
-        <li>
-          <a href="https://www.semafor.com/article/12/09/2026/bipartisan-duo-wants-to-trace-ai-model-use" rel="noreferrer">Bipartisan duo wants to trace AI model use | Semafor</a>
-          <span class="meta">
-            latent-space          </span>
-        </li>
-        <li>
-          <a href="https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt" rel="noreferrer">jesdga/Qwen4-35B-A3B-Basalt · Hugging Face</a>
-          <span class="meta">
-            latent-space          </span>
-        </li>
-        <li>
-          <a href="https://docs.typesafe.ai/models" rel="noreferrer">Models - TypeSafe</a>
-          <span class="meta">
-            latent-space          </span>
-        </li>
-        <li>
-          <a href="https://github.com/Katawwr/decision-models-review" rel="noreferrer">GitHub - Katawwr/decision-models-review: Decision models on agent tool-call gating · GitHub</a>
-          <span class="meta">
-            latent-space          </span>
-        </li>
-        <li>
-          <a href="https://openai.com/index/honoring-human-rights-defenders" rel="noreferrer">Honoring human rights defenders</a>
+          <a href="https://openai.com/business/customer-stories/mozilla-firefox-security" rel="noreferrer">How Mozilla used GPT-6 Cyber to find 146 Firefox bugs</a>
           <span class="meta">
             openai-blog · OpenAI Blog          </span>
         </li>
         <li>
-          <a href="https://openai.com/policies/au-privacy-information" rel="noreferrer">Additional privacy information for Australian users</a>
+          <a href="https://openai.com/index/introducing-gpt-6-3-astra" rel="noreferrer">Introducing GPT‑6.3 Astra</a>
           <span class="meta">
             openai-blog · OpenAI Blog          </span>
         </li>
         <li>
-          <a href="https://openai.com/index/reconstructing-molecular-structures-with-ai" rel="noreferrer">Reconstructing molecular structures with AI</a>
-          <span class="meta">
-            openai-blog · OpenAI Blog          </span>
-        </li>
-        <li>
-          <a href="https://openai.com/index/investing-in-san-francisco-housing" rel="noreferrer">Investing in San Francisco</a>
-          <span class="meta">
-            openai-blog · OpenAI Blog          </span>
-        </li>
-        <li>
-          <a href="https://simonwillison.net/2026/Dec/10/claude-model-4" rel="noreferrer">Quoting Claude Model 4</a>
-          <span class="meta">
-            simonwillison · Simon Willison          </span>
-        </li>
-        <li>
-          <a href="https://simonwillison.net/2026/Dec/10/donate" rel="noreferrer">PSF Fundraiser campaign for 2026</a>
+          <a href="https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson" rel="noreferrer">Unpatched critical vulnerabilities in orjson</a>
           <span class="meta">
             simonwillison · Simon Willison          </span>
         </li>
@@ -296,7 +166,7 @@
 </article>
   </main>
   <footer>
-    <p>Updated 2026-12-10T22:37:30+00:00. Built from public RSS, newsletters, and X.
+    <p>Updated 2026-12-11T23:26:12+00:00. Built from public RSS, newsletters, and X.
     Short attributed snippets shown under fair use; full text is never
     redistributed. <a href="https://github.com/djalmaaraujo/ai-wotd">Source</a>.</p>
   </footer>

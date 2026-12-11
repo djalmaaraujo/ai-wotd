@@ -1,0 +1,98 @@
+{
+  "article_id": "huggingface-blog--1bab4b7d",
+  "author": "Hugging Face Blog",
+  "content_chars": 15029,
+  "content_sha256": "4dc0debb3d1d2fd8852685b3e58a35108022dbb654eca816602fda54c464df15",
+  "content_tokens": 3757,
+  "fetched_at": "2026-12-11T23:22:56Z",
+  "kind": "article",
+  "published_at": "2026-12-11T00:00:00+00:00",
+  "snippet": "hf-s3ream Stream an S3 prefix into a HuggingFace Bucket, on HF Jobs. Today we introduce hf-s3ream, a tool that copies data from an AWS S3 bucket into a Hugging Face Storage Bucket. You can start it from a terminal or from a web page. The copy itself runs on HF Jobs, billed by…",
+  "source_id": "huggingface-blog",
+  "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+  "top_terms": [
+    [
+      "copy",
+      48
+    ],
+    [
+      "hf",
+      30
+    ],
+    [
+      "the copy",
+      27
+    ],
+    [
+      "bucket",
+      26
+    ],
+    [
+      "files",
+      23
+    ],
+    [
+      "jobs",
+      21
+    ],
+    [
+      "s3",
+      21
+    ],
+    [
+      "copiers",
+      16
+    ],
+    [
+      "data",
+      16
+    ],
+    [
+      "hf-s3ream",
+      16
+    ],
+    [
+      "space",
+      16
+    ],
+    [
+      "start",
+      16
+    ],
+    [
+      "copier",
+      15
+    ],
+    [
+      "planner",
+      14
+    ],
+    [
+      "run",
+      14
+    ],
+    [
+      "the space",
+      14
+    ],
+    [
+      "aws",
+      13
+    ],
+    [
+      "source",
+      13
+    ],
+    [
+      "job",
+      12
+    ],
+    [
+      "public",
+      12
+    ]
+  ],
+  "url": "https://huggingface.co/blog/hf-s3ream",
+  "url_canonical": "https://huggingface.co/blog/hf-s3ream",
+  "via_source_id": null
+}

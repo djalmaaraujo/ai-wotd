@@ -1,0 +1,264 @@
+{
+  "candidates": [
+    {
+      "articles": [
+        "huggingface-blog--0e5dfa2f",
+        "huggingface-blog--1bab4b7d"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 119.426759,
+      "term": "the copy",
+      "tf_today": 28
+    },
+    {
+      "articles": [
+        "huggingface-blog--1bab4b7d",
+        "interconnects--ac2b8177"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 52.679186,
+      "term": "the space",
+      "tf_today": 15
+    },
+    {
+      "articles": [
+        "interconnects--05461817",
+        "interconnects--ac2b8177"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 34.623033,
+      "term": "ph",
+      "tf_today": 11
+    },
+    {
+      "articles": [
+        "interconnects--05461817",
+        "interconnects--ac2b8177"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 26.24947,
+      "term": "playbook",
+      "tf_today": 9
+    },
+    {
+      "articles": [
+        "huggingface-blog--0e5dfa2f",
+        "huggingface-blog--1bab4b7d"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 26.24947,
+      "term": "the bucket",
+      "tf_today": 9
+    },
+    {
+      "articles": [
+        "google-deepmind--0162725b",
+        "google-research--3566cc63",
+        "microsoft-research--17279546"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 3,
+      "score": 24.608915,
+      "term": "screening",
+      "tf_today": 8
+    },
+    {
+      "articles": [
+        "huggingface-blog--0e5dfa2f",
+        "huggingface-blog--1bab4b7d",
+        "interconnects--05461817"
+      ],
+      "avg_tf_baseline": 6.7778,
+      "df_today": 3,
+      "score": 20.812043,
+      "term": "copy",
+      "tf_today": 51
+    },
+    {
+      "articles": [
+        "interconnects--05461817",
+        "interconnects--1f652072",
+        "microsoft-research--17279546"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 3,
+      "score": 20.378527,
+      "term": "at neurips 2026",
+      "tf_today": 7
+    },
+    {
+      "articles": [
+        "huggingface-blog--0e5dfa2f",
+        "interconnects--ac2b8177",
+        "openai-blog--5ed2d8c0"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 3,
+      "score": 20.378527,
+      "term": "communicating",
+      "tf_today": 7
+    },
+    {
+      "articles": [
+        "google-deepmind--0162725b",
+        "google-research--3566cc63",
+        "interconnects--05461817",
+        "interconnects--1f652072",
+        "interconnects--ac2b8177",
+        "microsoft-research--17279546",
+        "mit-tech-review-ai--f3579fd2",
+        "openai-blog--5ed2d8c0"
+      ],
+      "avg_tf_baseline": 10.0,
+      "df_today": 8,
+      "score": 18.301035,
+      "term": "learning",
+      "tf_today": 46
+    }
+  ],
+  "date": "2026-12-11",
+  "evidence_article_ids": [
+    "interconnects--05461817",
+    "interconnects--1f652072",
+    "microsoft-research--17279546"
+  ],
+  "judge": {
+    "input_tokens": 27024,
+    "model": "jev-1.14.0",
+    "pool_size": 54,
+    "signals": {
+      "advice": {
+        "dominance": 2.49,
+        "event": 0.59,
+        "form": 0.83,
+        "novelty": 0.61,
+        "specificity": 0.07
+      },
+      "advice for": {
+        "dominance": 2.29,
+        "event": 0.53,
+        "form": 0.15,
+        "novelty": 0.56,
+        "specificity": 0.25
+      },
+      "amazon s3": {
+        "dominance": 1.88,
+        "event": 0.88,
+        "form": 0.87,
+        "novelty": 0.65,
+        "specificity": 0.74
+      },
+      "career": {
+        "dominance": 2.55,
+        "event": 0.48,
+        "form": 0.87,
+        "novelty": 0.72,
+        "specificity": 0.03
+      },
+      "firefox": {
+        "dominance": 1.52,
+        "event": 0.67,
+        "form": 0.92,
+        "novelty": 0.81,
+        "specificity": 0.52
+      },
+      "gpt-6 cyber": {
+        "dominance": 1.79,
+        "event": 0.28,
+        "form": 0.76,
+        "novelty": 0.7,
+        "specificity": 1.99
+      },
+      "gpt-6.3 astra": {
+        "dominance": 1.95,
+        "event": 0.98,
+        "form": 0.94,
+        "novelty": 0.83,
+        "specificity": 2.0
+      },
+      "in ml": {
+        "dominance": 2.37,
+        "event": 0.74,
+        "form": 0.25,
+        "novelty": 0.59,
+        "specificity": 0.86
+      },
+      "job search": {
+        "dominance": 1.91,
+        "event": 0.28,
+        "form": 0.88,
+        "novelty": 0.64,
+        "specificity": 0.02
+      },
+      "microsoft": {
+        "dominance": 1.91,
+        "event": 0.61,
+        "form": 0.94,
+        "novelty": 0.64,
+        "specificity": 0.98
+      },
+      "mozilla": {
+        "dominance": 1.85,
+        "event": 0.72,
+        "form": 0.93,
+        "novelty": 0.79,
+        "specificity": 0.97
+      },
+      "neurips 2026": {
+        "dominance": 2.67,
+        "event": 0.83,
+        "form": 0.91,
+        "novelty": 0.76,
+        "specificity": 1.94
+      },
+      "petabyte-scale": {
+        "dominance": 1.89,
+        "event": 0.94,
+        "form": 0.84,
+        "novelty": 0.73,
+        "specificity": 0.67
+      },
+      "research": {
+        "dominance": 2.48,
+        "event": 0.95,
+        "form": 0.89,
+        "novelty": 0.44,
+        "specificity": 0.99
+      },
+      "screening": {
+        "dominance": 1.75,
+        "event": 0.43,
+        "form": 0.83,
+        "novelty": 0.77,
+        "specificity": 0.31
+      }
+    },
+    "status": "ok",
+    "survivors": [
+      "neurips 2026",
+      "gpt-6.3 astra"
+    ]
+  },
+  "label": "NeurIPS 2026",
+  "llm": {
+    "definition": {
+      "references": [
+        "https://neurips.cc/",
+        "https://en.wikipedia.org/wiki/Conference_on_Neural_Information_Processing_Systems",
+        "https://newinml.github.io/NewInML2026NeurIPS"
+      ],
+      "text": "NeurIPS 2026 refers to the 40th annual Conference on Neural Information Processing Systems, scheduled for December 2026 in Paris, France. As the premier international conference for machine learning and computational neuroscience, NeurIPS hosts peer-reviewed paper presentations, workshops, tutorials, and industry exhibitions. The 2026 edition will feature tracks on foundation models, AI safety, neuroscience, and emerging ML applications, with associated workshops like NewInML supporting first-time attendees. Corporate labs such as Microsoft Research use NeurIPS to showcase advances in reasoning, evaluation, and efficient AI systems."
+    },
+    "generated_at": "2026-12-11T23:26:09.190978+00:00",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "summary": "NeurIPS 2026 is taking shape as the conference announces its Paris venue and December 11, 2026 dates at the Palais des congrès. Microsoft Research detailed its participation, highlighting work on AI perception, reasoning, and reliable evaluation across foundational and applied tracks. The New in Machine Learning (NewInML) workshop confirmed its first-time attendee program for Room 153, with non-archival submissions and a Discord community for organizers. Interconnects author Nathaniel Whittemore revealed he will deliver a talk at NewInML, sharing a playbook for building in public and establishing a research presence. These coordinated announcements from a major corporate lab, a community workshop, and an independent ML writer signal the conference's expanding ecosystem ahead of its 2026 edition.",
+    "why": "NeurIPS 2026 trended today because Microsoft Research published a blog post outlining its conference contributions, the NewInML workshop launched its official site with Paris logistics and submission details, and an Interconnects article announced a featured talk and playbook for newcomers — all appearing within the same news cycle."
+  },
+  "score": 3.076114,
+  "word": "neurips 2026"
+}

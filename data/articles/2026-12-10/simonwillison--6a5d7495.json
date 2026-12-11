@@ -1,0 +1,98 @@
+{
+  "article_id": "simonwillison--6a5d7495",
+  "author": "Simon Willison",
+  "content_chars": 1070,
+  "content_sha256": "78138cce6cfb7f46776cf3bf0a85e633567cdce7e9fc4c8bc011e5e09d51e295",
+  "content_tokens": 267,
+  "fetched_at": "2026-12-11T23:25:46Z",
+  "kind": "article",
+  "published_at": "2026-12-10T23:17:18+00:00",
+  "snippet": "10th December 2026 As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI. Here's an example: sqlite-utils create-table creatures.db…",
+  "source_id": "simonwillison",
+  "title": "sqlite-utils 4.3",
+  "top_terms": [
+    [
+      "creatures",
+      5
+    ],
+    [
+      "sqlite-utils",
+      5
+    ],
+    [
+      "th",
+      5
+    ],
+    [
+      "db",
+      3
+    ],
+    [
+      "december",
+      3
+    ],
+    [
+      "december 2026",
+      3
+    ],
+    [
+      "migrations",
+      3
+    ],
+    [
+      "th december",
+      3
+    ],
+    [
+      "th december 2026",
+      3
+    ],
+    [
+      "change",
+      2
+    ],
+    [
+      "database",
+      2
+    ],
+    [
+      "file",
+      2
+    ],
+    [
+      "id",
+      2
+    ],
+    [
+      "instead",
+      2
+    ],
+    [
+      "november",
+      2
+    ],
+    [
+      "november 2026",
+      2
+    ],
+    [
+      "record",
+      2
+    ],
+    [
+      "th november",
+      2
+    ],
+    [
+      "th november 2026",
+      2
+    ],
+    [
+      "about migrations",
+      1
+    ]
+  ],
+  "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+  "url_canonical": "https://simonwillison.net/2026/Dec/10/sqlite-utils",
+  "via_source_id": null
+}

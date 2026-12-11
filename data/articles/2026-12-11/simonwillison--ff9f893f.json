@@ -1,0 +1,98 @@
+{
+  "article_id": "simonwillison--ff9f893f",
+  "author": "Simon Willison",
+  "content_chars": 1068,
+  "content_sha256": "64e395ba418856a3c3948b9637da5e7598b4cb84121e7736286010e6e971466d",
+  "content_tokens": 267,
+  "fetched_at": "2026-12-11T23:25:46Z",
+  "kind": "article",
+  "published_at": "2026-12-11T08:30:19+00:00",
+  "snippet": "11th December 2026 - Link Blog Unpatched critical vulnerabilities in orjson. Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted…",
+  "source_id": "simonwillison",
+  "title": "Unpatched critical vulnerabilities in orjson",
+  "top_terms": [
+    [
+      "th",
+      6
+    ],
+    [
+      "orjson",
+      4
+    ],
+    [
+      "critical",
+      3
+    ],
+    [
+      "critical vulnerabilities",
+      3
+    ],
+    [
+      "critical vulnerabilities in",
+      3
+    ],
+    [
+      "december",
+      3
+    ],
+    [
+      "december 2026",
+      3
+    ],
+    [
+      "th december",
+      3
+    ],
+    [
+      "th december 2026",
+      3
+    ],
+    [
+      "vulnerabilities",
+      3
+    ],
+    [
+      "vulnerabilities in",
+      3
+    ],
+    [
+      "in orjson",
+      2
+    ],
+    [
+      "json",
+      2
+    ],
+    [
+      "library",
+      2
+    ],
+    [
+      "november",
+      2
+    ],
+    [
+      "november 2026",
+      2
+    ],
+    [
+      "th november",
+      2
+    ],
+    [
+      "th november 2026",
+      2
+    ],
+    [
+      "unpatched",
+      2
+    ],
+    [
+      "unpatched critical",
+      2
+    ]
+  ],
+  "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+  "url_canonical": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson",
+  "via_source_id": null
+}
