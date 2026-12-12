@@ -1,0 +1,98 @@
+{
+  "article_id": "simonwillison--29bf1222",
+  "author": "Simon Willison",
+  "content_chars": 969,
+  "content_sha256": "e5de1ab78043517ebbcc03e787ff4d5be79c654f86090b543d7eb1bde9306275",
+  "content_tokens": 242,
+  "fetched_at": "2026-12-12T22:06:36Z",
+  "kind": "article",
+  "published_at": "2026-12-11T23:52:35+00:00",
+  "snippet": "11th December 2026 - Link Blog Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11). The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of…",
+  "source_id": "simonwillison",
+  "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+  "top_terms": [
+    [
+      "datasette",
+      7
+    ],
+    [
+      "graphql",
+      5
+    ],
+    [
+      "th",
+      5
+    ],
+    [
+      "agent",
+      4
+    ],
+    [
+      "datasette agent",
+      4
+    ],
+    [
+      "queries",
+      4
+    ],
+    [
+      "december",
+      3
+    ],
+    [
+      "december 2026",
+      3
+    ],
+    [
+      "support",
+      3
+    ],
+    [
+      "th december",
+      3
+    ],
+    [
+      "th december 2026",
+      3
+    ],
+    [
+      "to datasette",
+      3
+    ],
+    [
+      "adding",
+      2
+    ],
+    [
+      "adding graphql",
+      2
+    ],
+    [
+      "adding graphql support",
+      2
+    ],
+    [
+      "adds",
+      2
+    ],
+    [
+      "advent",
+      2
+    ],
+    [
+      "advent day",
+      2
+    ],
+    [
+      "and assembling",
+      2
+    ],
+    [
+      "and assembling queries",
+      2
+    ]
+  ],
+  "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+  "url_canonical": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette",
+  "via_source_id": null
+}

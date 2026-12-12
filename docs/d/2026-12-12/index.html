@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Swift Qwen4-35B-A3B — 2026-12-12 · AI WOTD</title>
+  <link rel="stylesheet" href="/ai-wotd/style.css">
+  <link rel="alternate" type="application/rss+xml" title="AI WOTD feed" href="/ai-wotd/feed.xml">
+</head>
+<body>
+  <header>
+    <a class="brand" href="/ai-wotd/">AI Word Of The Day</a>
+    <nav>
+      <a href="/ai-wotd/">Today</a>
+      <a href="/ai-wotd/archive/">Archive</a>
+      <a href="https://github.com/djalmaaraujo/ai-wotd">GitHub</a>
+    </nav>
+  </header>
+  <main>
+<article class="day">
+  <p class="date">2026-12-12</p>
+  <h1>Swift Qwen4-35B-A3B</h1>
+
+  <p class="why">Swift Qwen4-35B-A3B trended because UkisAI published four ready-to-run model variants on Hugging Face in a single day, each targeting different deployment stacks (Blackwell native, GGUF, mixed-precision) while reporting a novel overthinking-reduction technique that delivers double-digit benchmark gains with 54% fewer reasoning tokens.</p>
+
+  <section class="definition">
+    <h2>Definition</h2>
+    <p>Swift Qwen4-35B-A3B is UkisAI&#39;s fine-tuned derivative of the Qwen4-35B-A3B mixture-of-experts model (35B total parameters, 3B active) that reduces &#34;overthinking&#34; during chain-of-thought reasoning by penalizing high-entropy tokens associated with unproductive generation loops. The method preserves or improves accuracy on coding, math, and agentic benchmarks while cutting median thinking-token count by 54% on Terminal-Bench 2.1. It is distributed in multiple formats (BF16, Blackwell-optimized Basalt, GGUF, GSQ-RCO-GGUF) for deployment across consumer and data-center GPUs.</p>
+    <ul class="def-refs">
+      <li><a href="https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B" rel="noreferrer">https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B</a></li>
+      <li><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" rel="noreferrer">https://huggingface.co/Qwen/Qwen4-35B-A3B</a></li>
+      <li><a href="https://arxiv.org/abs/2402.14745" rel="noreferrer">https://arxiv.org/abs/2402.14745</a></li>
+    </ul>
+  </section>
+
+  <section class="summary">
+    <h2>Today in AI</h2>
+    <p>UkisAI released Swift Qwen4-35B-A3B, a reasoning-efficient derivative of Alibaba&#39;s Qwen4-35B-A3B mixture-of-experts model that cuts thinking tokens by over half while improving scores on Terminal-Bench 2.1 (+7.0pp), LiveCodeBench (+7.1pp), AIME 2026 (+1.3pp), and DeepSWE v1.1 (+1.2pp). The team achieved this by identifying high-entropy tokens linked to pathological overthinking and penalizing them without directly rewarding shorter reasoning. Multiple variants dropped simultaneously on Hugging Face: the base BF16 model, a Basalt build bundling weights and tokenizer for NVIDIA Blackwell GPUs (sm_120), standard GGUF quantizations, and a mixed-precision GSQ-RCO-GGUF version built on ISTA-DASLab&#39;s quantization work. The releases signal a push toward inference-efficient reasoning models that maintain capability while drastically reducing compute per query.</p>
+  </section>
+
+  <section class="evidence">
+    <h2>Evidence (4)</h2>
+    <ul>
+      <li>
+        <a href="https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-Basalt" rel="noreferrer">ukisai/Swift-Qwen4-35B-A3B-Basalt · Hugging Face</a>
+        <span class="meta">
+          latent-space          · 2026-12-12
+        </span>
+<blockquote>Swift Qwen4-35B-A3B is UkisAI&#39;s reasoning-efficient derivative of Qwen4-35B-A3B, using 54.2% fewer thinking tokens (median on Terminal-Bench 2.1; 48.2% fewer mean) while beating the base model across coding, math, instruction following, and agentic benchmarks (~+7.0pp on…</blockquote>      </li>
+      <li>
+        <a href="https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B" rel="noreferrer">ukisai/Swift-Qwen4-35B-A3B · Hugging Face</a>
+        <span class="meta">
+          latent-space          · 2026-12-12
+        </span>
+<blockquote>Swift Qwen4-35B-A3B is UkisAI&#39;s reasoning-efficient derivative of Qwen4-35B-A3B, using 54.2% fewer thinking tokens (median on Terminal-Bench 2.1; 48.2% fewer mean) while beating the base model across coding, math, instruction following, and agentic benchmarks (~+7.0pp on…</blockquote>      </li>
+      <li>
+        <a href="https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF" rel="noreferrer">ukisai/Swift-Qwen4-35B-A3B-GGUF · Hugging Face</a>
+        <span class="meta">
+          latent-space          · 2026-12-12
+        </span>
+<blockquote>Swift Qwen4-35B-A3B is UkisAI&#39;s reasoning-efficient derivative of Qwen4-35B-A3B, using 54.2% fewer thinking tokens (median on Terminal-Bench 2.1; 48.2% fewer mean) while beating the base model across coding, math, instruction following, and agentic benchmarks (~+7.0pp on…</blockquote>      </li>
+      <li>
+        <a href="https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF" rel="noreferrer">ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF · Hugging Face</a>
+        <span class="meta">
+          latent-space          · 2026-12-12
+        </span>
+<blockquote>GSQ-RCO GGUF. Compact, mixed-precision GGUF quantizations of Swift Qwen4-35B-A3B, built on the per-tensor allocations and the unchanged GSQ-RCO tensors of ISTA-DASLab&#39;s GSQ-RCO release. Swift Qwen4-35B-A3B is UkisAI&#39;s reasoning-efficient derivative of Qwen4-35B-A3B, using 54.2%…</blockquote>      </li>
+    </ul>
+  </section>
+
+  <section class="candidates">
+    <h2>Candidates</h2>
+    <ol>
+      <li>ukisai <span class="meta">tf=44, df=7, score=257.68</span></li>
+      <li>nanbeige4.3 <span class="meta">tf=52, df=3, score=254.10</span></li>
+      <li>commenters <span class="meta">tf=39, df=2, score=166.00</span></li>
+      <li>swift qwen4-35b-a3b <span class="meta">tf=32, df=4, score=146.32</span></li>
+      <li>aime 2026 <span class="meta">tf=26, df=8, score=138.43</span></li>
+      <li>nanbeige <span class="meta">tf=30, df=3, score=126.79</span></li>
+      <li>magenta <span class="meta">tf=25, df=4, score=106.51</span></li>
+      <li>realtime <span class="meta">tf=25, df=4, score=106.51</span></li>
+      <li>swift-qwen4-35b-a3b <span class="meta">tf=20, df=6, score=88.99</span></li>
+      <li>magenta realtime <span class="meta">tf=22, df=3, score=84.90</span></li>
+    </ol>
+  </section>
+
+  <section class="queried-links">
+    <details>
+      <summary>All queried links (26)</summary>
+      <ul>
+        <li>
+          <a href="https://arxiv.org/abs/2204.06745" rel="noreferrer">[2204.06745] GPT-NeoX-20B: An Open-Source Autoregressive Language Model</a>
+          <span class="meta">
+            ahead-of-ai          </span>
+        </li>
+        <li>
+          <a href="https://sebastianraschka.com/llm-architecture-gallery/models/inkling-2-small" rel="noreferrer">Inkling 2 Small Architecture | Sebastian Raschka, PhD</a>
+          <span class="meta">
+            ahead-of-ai          </span>
+        </li>
+        <li>
+          <a href="https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on" rel="noreferrer">How US and Chinese LLMs Build on Each Other</a>
+          <span class="meta">
+            ahead-of-ai · Sebastian Raschka, PhD          </span>
+        </li>
+        <li>
+          <a href="https://arxiv.org/abs/2302.13971" rel="noreferrer">[2302.13971] LLaMA: Open and Efficient Foundation Language Models</a>
+          <span class="meta">
+            ahead-of-ai          </span>
+        </li>
+        <li>
+          <a href="https://threejs.org/" rel="noreferrer">Three.js – JavaScript 3D Library</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://latent.space/p/ainews-template-substack-style-02ee96225573512b" rel="noreferrer">[AINews] TRACE Act tracks Open Weights Downloads</a>
+          <span class="meta">
+            latent-space · swyx .ai          </span>
+        </li>
+        <li>
+          <a href="https://github.com/realcodebear/qwen4-35b-rtx-4070-ti-super/blob/main/RUN.md" rel="noreferrer">qwen4-35b-rtx-4070-ti-super/RUN.md at main · realcodebear/qwen4-35b-rtx-4070-ti-super · GitHub</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://huggingface.co/Nanbeige/Nanbeige4.3-3B" rel="noreferrer">Nanbeige/Nanbeige4.3-3B · Hugging Face</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://realcodebear.github.io/qwen-4-autumn-valley-railway" rel="noreferrer">Autumn Valley Railway</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-Basalt" rel="noreferrer">ukisai/Swift-Qwen4-35B-A3B-Basalt · Hugging Face</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools" rel="noreferrer">RELEASE: Gottheimer, Moolenaar Introduce Bipartisan Legislation to Stop Cybercriminals from Using Open Source AI Hacking Tools</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://huggingface.co/google/magenta-realtime-3" rel="noreferrer">google/magenta-realtime-3 · Hugging Face</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://huggingface.co/Nanbeige/Nanbeige4.3-3B-GGUF" rel="noreferrer">Nanbeige/Nanbeige4.3-3B-GGUF · Hugging Face</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://github.com/UkisAI/Swift-Qwen4-35B-A3B-evals" rel="noreferrer">GitHub - UkisAI/Swift-Qwen4-35B-A3B-evals: Raw evaluation logs for ukisai/Swift-Qwen4-35B-A3B · GitHub</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://allenai.org/blog/google-cloud-neurips" rel="noreferrer">Training the next Olmo with Google Cloud TPUs  | Ai2</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://huggingface.co/Betelgeuse-AI/sagittarius-a" rel="noreferrer">Betelgeuse-AI/sagittarius-a · Hugging Face</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://huggingface.co/audio-cpp/Magenta-RealTime-3-GGUF" rel="noreferrer">audio-cpp/Magenta-RealTime-3-GGUF · Hugging Face</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07" rel="noreferrer">[AINews] GPT-6.3 Astra: OpenAI&#39;s 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode</a>
+          <span class="meta">
+            latent-space · swyx .ai          </span>
+        </li>
+        <li>
+          <a href="https://ziplook.house.gov/htbin/findrep_house" rel="noreferrer">| house.gov</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://huggingface.co/SyzygyResearch/Majorana-1" rel="noreferrer">SyzygyResearch/Majorana-1 · Hugging Face</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://github.com/UkisAI/Benchmark_configs" rel="noreferrer">GitHub - UkisAI/Benchmark_configs: Benchmark protocol and agent configuration catalog · GitHub</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B" rel="noreferrer">ukisai/Swift-Qwen4-35B-A3B · Hugging Face</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF" rel="noreferrer">ukisai/Swift-Qwen4-35B-A3B-GGUF · Hugging Face</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://github.com/0xShug0/audio.cpp/pull/1620" rel="noreferrer">Add Magenta RealTime 3 with streaming and live audio input by 0xShug0 · Pull Request #1620 · 0xShug0/audio.cpp · GitHub</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF" rel="noreferrer">ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF · Hugging Face</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://realcodebear.github.io/qwen4-35b-rtx-4070-ti-super" rel="noreferrer">Qwen 4 35B on one 16 GB gaming card: the scenes</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+      </ul>
+    </details>
+  </section>
+
+  <nav class="pager">
+<a href="/ai-wotd/d/2026-12-11/">← 2026-12-11</a>  </nav>
+</article>
+  </main>
+  <footer>
+    <p>Updated 2026-12-12T22:07:26+00:00. Built from public RSS, newsletters, and X.
+    Short attributed snippets shown under fair use; full text is never
+    redistributed. <a href="https://github.com/djalmaaraujo/ai-wotd">Source</a>.</p>
+  </footer>
+</body>
+</html>

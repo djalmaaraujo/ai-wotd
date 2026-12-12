@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--86d728aa",
+  "author": null,
+  "content_chars": 3960,
+  "content_sha256": "051839152c515fecc13bb47cb31c8967993bb34fd562afaee96d0cabd1f12aa1",
+  "content_tokens": 990,
+  "fetched_at": "2026-12-12T22:06:49Z",
+  "kind": "article",
+  "published_at": "2026-12-12T01:57:00+00:00",
+  "snippet": "GGUF repository: audio-cpp/Magenta-RealTime-3-GGUF. Native audio.cpp packages for Google's Magenta RealTime 3 Base. Each GGUF contains the accompaniment transformer, SpectroStream encoder/decoder, MusicCoCa, tokenizer, configuration and model contract. Native inference requires…",
+  "source_id": "latent-space",
+  "title": "audio-cpp/Magenta-RealTime-3-GGUF · Hugging Face",
+  "top_terms": [
+    [
+      "audio",
+      11
+    ],
+    [
+      "q8",
+      10
+    ],
+    [
+      "cuda",
+      9
+    ],
+    [
+      "f16",
+      8
+    ],
+    [
+      "f32",
+      7
+    ],
+    [
+      "ms",
+      7
+    ],
+    [
+      "gguf",
+      6
+    ],
+    [
+      "mib",
+      6
+    ],
+    [
+      "python",
+      6
+    ],
+    [
+      "warm",
+      6
+    ],
+    [
+      "cpp",
+      5
+    ],
+    [
+      "input",
+      5
+    ],
+    [
+      "native",
+      5
+    ],
+    [
+      "seed",
+      5
+    ],
+    [
+      "acoustic",
+      4
+    ],
+    [
+      "bass",
+      4
+    ],
+    [
+      "cpp cuda",
+      4
+    ],
+    [
+      "jax",
+      4
+    ],
+    [
+      "magenta",
+      4
+    ],
+    [
+      "realtime",
+      4
+    ]
+  ],
+  "url": "https://huggingface.co/audio-cpp/Magenta-RealTime-3-GGUF",
+  "url_canonical": "https://huggingface.co/audio-cpp/Magenta-RealTime-3-GGUF",
+  "via_source_id": "latent-space"
+}

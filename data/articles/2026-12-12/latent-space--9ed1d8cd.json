@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--9ed1d8cd",
+  "author": null,
+  "content_chars": 4165,
+  "content_sha256": "1b80d2edf059c1faa650aa1a156d5e123d01a56a46790430f945f594425bf38c",
+  "content_tokens": 1041,
+  "fetched_at": "2026-12-12T22:06:50Z",
+  "kind": "article",
+  "published_at": "2026-12-12T01:57:00+00:00",
+  "snippet": "Majorana 1 compresses the 26.07B text parameters of Inkling-2-Mini from 18.89 GB to 4.89 GB or 5.59 GB. | Bits per weight | Packed weights | GGUF download | Revision | |---|---|---|---| | 1.5 | 4.89 GB · Files | ↓ 5.01 GB | 1.5bpw | | 1.716 (default) | 5.59 GB · Files | ↓ 5.71…",
+  "source_id": "latent-space",
+  "title": "SyzygyResearch/Majorana-1 · Hugging Face",
+  "top_terms": [
+    [
+      "gguf",
+      10
+    ],
+    [
+      "build",
+      8
+    ],
+    [
+      "gb",
+      8
+    ],
+    [
+      "syzygyresearch",
+      8
+    ],
+    [
+      "llama",
+      6
+    ],
+    [
+      "model",
+      6
+    ],
+    [
+      "run",
+      6
+    ],
+    [
+      "bit",
+      5
+    ],
+    [
+      "hf",
+      5
+    ],
+    [
+      "inkling-2-mini",
+      5
+    ],
+    [
+      "tasks",
+      5
+    ],
+    [
+      "weights",
+      5
+    ],
+    [
+      "cpp-mach",
+      4
+    ],
+    [
+      "majorana-1-gguf",
+      4
+    ],
+    [
+      "per task",
+      4
+    ],
+    [
+      "task",
+      4
+    ],
+    [
+      "aime",
+      3
+    ],
+    [
+      "bin",
+      3
+    ],
+    [
+      "bpw",
+      3
+    ],
+    [
+      "cuda",
+      3
+    ]
+  ],
+  "url": "https://huggingface.co/SyzygyResearch/Majorana-1",
+  "url_canonical": "https://huggingface.co/SyzygyResearch/Majorana-1",
+  "via_source_id": "latent-space"
+}

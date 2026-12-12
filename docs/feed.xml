@@ -4,7 +4,14 @@
     <title>AI Word Of The Day</title>
     <link>https://djalmaaraujo.github.io/ai-wotd/</link>
     <description>Daily AI term picked from RSS, newsletters, and X.</description>
-    <lastBuildDate>2026-12-11T23:26:12+00:00</lastBuildDate>
+    <lastBuildDate>2026-12-12T22:07:26+00:00</lastBuildDate>
+    <item>
+      <title>Swift Qwen4-35B-A3B (2026-12-12)</title>
+      <link>https://djalmaaraujo.github.io/ai-wotd/d/2026-12-12/</link>
+      <guid isPermaLink="false">wotd-2026-12-12</guid>
+      <pubDate>2026-12-12</pubDate>
+      <description>Swift Qwen4-35B-A3B trended because UkisAI published four ready-to-run model variants on Hugging Face in a single day, each targeting different deployment stacks (Blackwell native, GGUF, mixed-precision) while reporting a novel overthinking-reduction technique that delivers double-digit benchmark gains with 54% fewer reasoning tokens.</description>
+    </item>
     <item>
       <title>NeurIPS 2026 (2026-12-11)</title>
       <link>https://djalmaaraujo.github.io/ai-wotd/d/2026-12-11/</link>
@@ -347,13 +354,6 @@
       <guid isPermaLink="false">wotd-2026-10-20</guid>
       <pubDate>2026-10-20</pubDate>
       <description>PyTorch 2.15 trended today because Hugging Face released a technical blog post highlighting their extensive upstream contributions to the release&#39;s MPS backend, detailing concrete fixes for operator support, performance, and memory issues on Apple Silicon that affect developers running models locally on Macs.</description>
-    </item>
-    <item>
-      <title>Claude (2026-10-19)</title>
-      <link>https://djalmaaraujo.github.io/ai-wotd/d/2026-10-19/</link>
-      <guid isPermaLink="false">wotd-2026-10-19</guid>
-      <pubDate>2026-10-19</pubDate>
-      <description>Claude trended because MIT Technology Review published a detailed account of an experiment where Claude Opus 4.7 agents were left alone on a virtual desert island, revealing surprising self-directed exploration and play-like behavior that sparked discussion about emergent agency in large language models.</description>
     </item>
   </channel>
 </rss>

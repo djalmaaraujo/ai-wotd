@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--41de0355",
+  "author": null,
+  "content_chars": 5435,
+  "content_sha256": "c5091cc99537a6c49bef708bd131eaa863ea78bcf1d44559318583e2db756662",
+  "content_tokens": 1358,
+  "fetched_at": "2026-12-12T22:06:50Z",
+  "kind": "article",
+  "published_at": "2026-12-12T01:57:00+00:00",
+  "snippet": "This repository contains the official GGUF weights of Nanbeige4.3-3B for local deployment with Ollama, llama.cpp, and LM Studio. The Q6_K and Q4_K_M checkpoints are quantized with sensitivity-aware mixed precision and QAD + Online RL-QAT under quantized KV cache (q8_0 / q5_1 for…",
+  "source_id": "latent-space",
+  "title": "Nanbeige/Nanbeige4.3-3B-GGUF · Hugging Face",
+  "top_terms": [
+    [
+      "q8",
+      28
+    ],
+    [
+      "nanbeige4.3",
+      24
+    ],
+    [
+      "nanbeige",
+      15
+    ],
+    [
+      "q5",
+      15
+    ],
+    [
+      "kv",
+      12
+    ],
+    [
+      "ollama",
+      12
+    ],
+    [
+      "q6",
+      12
+    ],
+    [
+      "ctk",
+      11
+    ],
+    [
+      "ctv",
+      11
+    ],
+    [
+      "b-gguf",
+      8
+    ],
+    [
+      "cache",
+      8
+    ],
+    [
+      "gguf",
+      8
+    ],
+    [
+      "ctk q8",
+      7
+    ],
+    [
+      "kv cache",
+      7
+    ],
+    [
+      "chat",
+      6
+    ],
+    [
+      "hf",
+      6
+    ],
+    [
+      "q4",
+      6
+    ],
+    [
+      "recommended",
+      6
+    ],
+    [
+      "run",
+      6
+    ],
+    [
+      "thinking",
+      6
+    ]
+  ],
+  "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B-GGUF",
+  "url_canonical": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B-GGUF",
+  "via_source_id": "latent-space"
+}

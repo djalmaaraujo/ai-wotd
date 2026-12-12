@@ -1,0 +1,98 @@
+{
+  "article_id": "ahead-of-ai--74af4193",
+  "author": null,
+  "content_chars": 1328,
+  "content_sha256": "76d23947efdfd47e83ce0fbb3c4fa14ccb1588a26d65f1b70468d6dbb190be00",
+  "content_tokens": 332,
+  "fetched_at": "2026-12-12T22:06:40Z",
+  "kind": "article",
+  "published_at": "2026-12-12T12:21:28+00:00",
+  "snippet": "Multimodal sparse MoE with a 48-layer decoder, 8-of-384 expert routing, and block attention residuals. Thinking Machines Lab · Fact sheet updated Architecture and specifications - Scale - 594B total, 17B active (2.9% active) - Context (tokens) - 1,048,576 - Vocabulary - 200,058…",
+  "source_id": "ahead-of-ai",
+  "title": "Inkling 2 Small Architecture | Sebastian Raschka, PhD",
+  "top_terms": [
+    [
+      "tokens",
+      5
+    ],
+    [
+      "layer",
+      4
+    ],
+    [
+      "decoder",
+      3
+    ],
+    [
+      "training",
+      3
+    ],
+    [
+      "uses",
+      3
+    ],
+    [
+      "active",
+      2
+    ],
+    [
+      "architecture",
+      2
+    ],
+    [
+      "attention",
+      2
+    ],
+    [
+      "context",
+      2
+    ],
+    [
+      "data",
+      2
+    ],
+    [
+      "global",
+      2
+    ],
+    [
+      "gqa",
+      2
+    ],
+    [
+      "h1",
+      2
+    ],
+    [
+      "h2",
+      2
+    ],
+    [
+      "license",
+      2
+    ],
+    [
+      "moe",
+      2
+    ],
+    [
+      "overview",
+      2
+    ],
+    [
+      "pretraining",
+      2
+    ],
+    [
+      "rl",
+      2
+    ],
+    [
+      "sliding-window",
+      2
+    ]
+  ],
+  "url": "https://sebastianraschka.com/llm-architecture-gallery/models/inkling-2-small",
+  "url_canonical": "https://sebastianraschka.com/llm-architecture-gallery/models/inkling-2-small",
+  "via_source_id": "ahead-of-ai"
+}

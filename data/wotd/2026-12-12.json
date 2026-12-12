@@ -1,0 +1,291 @@
+{
+  "candidates": [
+    {
+      "articles": [
+        "latent-space--28c02f52",
+        "latent-space--585e6f1a",
+        "latent-space--87a36d7b",
+        "latent-space--b56d0c42",
+        "latent-space--b63eb7e8",
+        "latent-space--b73adde5",
+        "latent-space--f6e6ebe7"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 7,
+      "score": 257.681769,
+      "term": "ukisai",
+      "tf_today": 44
+    },
+    {
+      "articles": [
+        "latent-space--122e6d94",
+        "latent-space--263e9694",
+        "latent-space--41de0355"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 3,
+      "score": 254.098682,
+      "term": "nanbeige4.3",
+      "tf_today": 52
+    },
+    {
+      "articles": [
+        "latent-space--122e6d94",
+        "latent-space--87a36d7b"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 165.999575,
+      "term": "commenters",
+      "tf_today": 39
+    },
+    {
+      "articles": [
+        "latent-space--28c02f52",
+        "latent-space--b63eb7e8",
+        "latent-space--b73adde5",
+        "latent-space--f6e6ebe7"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 4,
+      "score": 146.315393,
+      "term": "swift qwen4-35b-a3b",
+      "tf_today": 32
+    },
+    {
+      "articles": [
+        "latent-space--263e9694",
+        "latent-space--28c02f52",
+        "latent-space--585e6f1a",
+        "latent-space--87a36d7b",
+        "latent-space--9ed1d8cd",
+        "latent-space--b63eb7e8",
+        "latent-space--b73adde5",
+        "latent-space--f6e6ebe7"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 8,
+      "score": 138.425148,
+      "term": "aime 2026",
+      "tf_today": 26
+    },
+    {
+      "articles": [
+        "latent-space--122e6d94",
+        "latent-space--263e9694",
+        "latent-space--41de0355"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 3,
+      "score": 126.793374,
+      "term": "nanbeige",
+      "tf_today": 30
+    },
+    {
+      "articles": [
+        "latent-space--122e6d94",
+        "latent-space--3a1fef61",
+        "latent-space--86d728aa",
+        "latent-space--e6ed7195"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 4,
+      "score": 106.514695,
+      "term": "magenta",
+      "tf_today": 25
+    },
+    {
+      "articles": [
+        "latent-space--122e6d94",
+        "latent-space--3a1fef61",
+        "latent-space--86d728aa",
+        "latent-space--e6ed7195"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 4,
+      "score": 106.514695,
+      "term": "realtime",
+      "tf_today": 25
+    },
+    {
+      "articles": [
+        "latent-space--28c02f52",
+        "latent-space--585e6f1a",
+        "latent-space--87a36d7b",
+        "latent-space--b63eb7e8",
+        "latent-space--b73adde5",
+        "latent-space--f6e6ebe7"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 6,
+      "score": 88.993733,
+      "term": "swift-qwen4-35b-a3b",
+      "tf_today": 20
+    },
+    {
+      "articles": [
+        "latent-space--3a1fef61",
+        "latent-space--86d728aa",
+        "latent-space--e6ed7195"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 3,
+      "score": 84.899536,
+      "term": "magenta realtime",
+      "tf_today": 22
+    }
+  ],
+  "date": "2026-12-12",
+  "evidence_article_ids": [
+    "latent-space--28c02f52",
+    "latent-space--b63eb7e8",
+    "latent-space--b73adde5",
+    "latent-space--f6e6ebe7"
+  ],
+  "judge": {
+    "input_tokens": 30699,
+    "model": "jev-1.14.0",
+    "pool_size": 56,
+    "signals": {
+      "autoregressive language model": {
+        "dominance": 1.89,
+        "event": 0.6,
+        "form": 0.85,
+        "novelty": 0.24,
+        "specificity": 1.99
+      },
+      "benchmark": {
+        "dominance": 1.93,
+        "event": 0.39,
+        "form": 0.86,
+        "novelty": 0.71,
+        "specificity": 1.88
+      },
+      "foundation language models": {
+        "dominance": 2.65,
+        "event": 0.85,
+        "form": 0.84,
+        "novelty": 0.23,
+        "specificity": 1.84
+      },
+      "gpt-6.3 astra": {
+        "dominance": 1.98,
+        "event": 0.95,
+        "form": 0.89,
+        "novelty": 0.82,
+        "specificity": 1.99
+      },
+      "hugging face": {
+        "dominance": 2.52,
+        "event": 0.75,
+        "form": 0.75,
+        "novelty": 0.62,
+        "specificity": 1.33
+      },
+      "magenta realtime 3": {
+        "dominance": 2.2,
+        "event": 0.53,
+        "form": 0.89,
+        "novelty": 0.81,
+        "specificity": 2.0
+      },
+      "nanbeige": {
+        "dominance": 1.96,
+        "event": 0.67,
+        "form": 0.78,
+        "novelty": 0.75,
+        "specificity": 1.94
+      },
+      "nanbeige4.3": {
+        "dominance": 1.92,
+        "event": 0.54,
+        "form": 0.76,
+        "novelty": 0.75,
+        "specificity": 2.0
+      },
+      "open": {
+        "dominance": 2.93,
+        "event": 0.94,
+        "form": 0.69,
+        "novelty": 0.45,
+        "specificity": 1.25
+      },
+      "qwen 4": {
+        "dominance": 2.89,
+        "event": 0.63,
+        "form": 0.82,
+        "novelty": 0.56,
+        "specificity": 2.0
+      },
+      "realtime 3": {
+        "dominance": 2.12,
+        "event": 0.41,
+        "form": 0.72,
+        "novelty": 0.77,
+        "specificity": 1.97
+      },
+      "swift qwen4-35b-a3b": {
+        "dominance": 2.77,
+        "event": 0.59,
+        "form": 0.91,
+        "novelty": 0.8,
+        "specificity": 2.0
+      },
+      "swift-qwen4-35b-a3b": {
+        "dominance": 2.73,
+        "event": 0.61,
+        "form": 0.85,
+        "novelty": 0.77,
+        "specificity": 2.0
+      },
+      "terminal-bench 2.1": {
+        "dominance": 1.96,
+        "event": 0.64,
+        "form": 0.83,
+        "novelty": 0.78,
+        "specificity": 2.0
+      },
+      "trace act": {
+        "dominance": 2.18,
+        "event": 0.83,
+        "form": 0.81,
+        "novelty": 0.85,
+        "specificity": 0.71
+      },
+      "ukisai": {
+        "dominance": 2.47,
+        "event": 0.67,
+        "form": 0.55,
+        "novelty": 0.81,
+        "specificity": 1.35
+      }
+    },
+    "status": "ok",
+    "survivors": [
+      "swift qwen4-35b-a3b",
+      "swift-qwen4-35b-a3b",
+      "qwen 4",
+      "magenta realtime 3",
+      "gpt-6.3 astra",
+      "terminal-bench 2.1",
+      "autoregressive language model"
+    ]
+  },
+  "label": "Swift Qwen4-35B-A3B",
+  "llm": {
+    "definition": {
+      "references": [
+        "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+        "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "https://arxiv.org/abs/2402.14745"
+      ],
+      "text": "Swift Qwen4-35B-A3B is UkisAI's fine-tuned derivative of the Qwen4-35B-A3B mixture-of-experts model (35B total parameters, 3B active) that reduces \"overthinking\" during chain-of-thought reasoning by penalizing high-entropy tokens associated with unproductive generation loops. The method preserves or improves accuracy on coding, math, and agentic benchmarks while cutting median thinking-token count by 54% on Terminal-Bench 2.1. It is distributed in multiple formats (BF16, Blackwell-optimized Basalt, GGUF, GSQ-RCO-GGUF) for deployment across consumer and data-center GPUs."
+    },
+    "generated_at": "2026-12-12T22:07:23.048855+00:00",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "summary": "UkisAI released Swift Qwen4-35B-A3B, a reasoning-efficient derivative of Alibaba's Qwen4-35B-A3B mixture-of-experts model that cuts thinking tokens by over half while improving scores on Terminal-Bench 2.1 (+7.0pp), LiveCodeBench (+7.1pp), AIME 2026 (+1.3pp), and DeepSWE v1.1 (+1.2pp). The team achieved this by identifying high-entropy tokens linked to pathological overthinking and penalizing them without directly rewarding shorter reasoning. Multiple variants dropped simultaneously on Hugging Face: the base BF16 model, a Basalt build bundling weights and tokenizer for NVIDIA Blackwell GPUs (sm_120), standard GGUF quantizations, and a mixed-precision GSQ-RCO-GGUF version built on ISTA-DASLab's quantization work. The releases signal a push toward inference-efficient reasoning models that maintain capability while drastically reducing compute per query.",
+    "why": "Swift Qwen4-35B-A3B trended because UkisAI published four ready-to-run model variants on Hugging Face in a single day, each targeting different deployment stacks (Blackwell native, GGUF, mixed-precision) while reporting a novel overthinking-reduction technique that delivers double-digit benchmark gains with 54% fewer reasoning tokens."
+  },
+  "score": 146.315393,
+  "word": "swift qwen4-35b-a3b"
+}

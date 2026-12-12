@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--b73adde5",
+  "author": null,
+  "content_chars": 8065,
+  "content_sha256": "9d969ef5294c176ceafcc17546e2d7cef688ad34fbf2de6f428a35dbda41b689",
+  "content_tokens": 2016,
+  "fetched_at": "2026-12-12T22:06:42Z",
+  "kind": "article",
+  "published_at": "2026-12-12T04:30:34+00:00",
+  "snippet": "Swift Qwen4-35B-A3B is UkisAI's reasoning-efficient derivative of Qwen4-35B-A3B, using 54.2% fewer thinking tokens (median on Terminal-Bench 2.1; 48.2% fewer mean) while beating the base model across coding, math, instruction following, and agentic benchmarks (~+7.0pp on…",
+  "source_id": "latent-space",
+  "title": "ukisai/Swift-Qwen4-35B-A3B-GGUF · Hugging Face",
+  "top_terms": [
+    [
+      "gib",
+      39
+    ],
+    [
+      "bit",
+      17
+    ],
+    [
+      "iq4",
+      14
+    ],
+    [
+      "nl",
+      13
+    ],
+    [
+      "tokens",
+      13
+    ],
+    [
+      "swift",
+      12
+    ],
+    [
+      "base",
+      11
+    ],
+    [
+      "qwen4-35b-a3b",
+      11
+    ],
+    [
+      "reasoning",
+      9
+    ],
+    [
+      "q8",
+      8
+    ],
+    [
+      "bf16",
+      7
+    ],
+    [
+      "q5",
+      7
+    ],
+    [
+      "swift qwen4-35b-a3b",
+      7
+    ],
+    [
+      "xl",
+      7
+    ],
+    [
+      "dynamic",
+      6
+    ],
+    [
+      "effort",
+      6
+    ],
+    [
+      "gguf",
+      6
+    ],
+    [
+      "model",
+      6
+    ],
+    [
+      "ukisai",
+      6
+    ],
+    [
+      "vllm",
+      6
+    ]
+  ],
+  "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF",
+  "url_canonical": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF",
+  "via_source_id": "latent-space"
+}

@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--f6e6ebe7",
+  "author": null,
+  "content_chars": 12396,
+  "content_sha256": "41155fc65bb4ce0e6778d036ef0b213f16cda5b202c70e0112a4bf4ce38ee339",
+  "content_tokens": 3099,
+  "fetched_at": "2026-12-12T22:06:42Z",
+  "kind": "article",
+  "published_at": "2026-12-12T04:30:34+00:00",
+  "snippet": "GSQ-RCO GGUF. Compact, mixed-precision GGUF quantizations of Swift Qwen4-35B-A3B, built on the per-tensor allocations and the unchanged GSQ-RCO tensors of ISTA-DASLab's GSQ-RCO release. Swift Qwen4-35B-A3B is UkisAI's reasoning-efficient derivative of Qwen4-35B-A3B, using 54.2%…",
+  "source_id": "latent-space",
+  "title": "ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF · Hugging Face",
+  "top_terms": [
+    [
+      "gb",
+      38
+    ],
+    [
+      "gguf",
+      24
+    ],
+    [
+      "swift",
+      21
+    ],
+    [
+      "qwen4-35b-a3b",
+      18
+    ],
+    [
+      "bf16",
+      15
+    ],
+    [
+      "base",
+      12
+    ],
+    [
+      "file",
+      11
+    ],
+    [
+      "iq3",
+      11
+    ],
+    [
+      "swift qwen4-35b-a3b",
+      11
+    ],
+    [
+      "tokens",
+      10
+    ],
+    [
+      "xhigh",
+      10
+    ],
+    [
+      "gsq-rco",
+      9
+    ],
+    [
+      "n-gram",
+      9
+    ],
+    [
+      "ukisai",
+      9
+    ],
+    [
+      "model",
+      8
+    ],
+    [
+      "reasoning",
+      8
+    ],
+    [
+      "shard",
+      8
+    ],
+    [
+      "across",
+      7
+    ],
+    [
+      "cpp",
+      7
+    ],
+    [
+      "kld",
+      7
+    ]
+  ],
+  "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF",
+  "url_canonical": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF",
+  "via_source_id": "latent-space"
+}

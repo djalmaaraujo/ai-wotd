@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--1fc2b702",
+  "author": null,
+  "content_chars": 12645,
+  "content_sha256": "e5f17d9ddf87e14cef279f50f0482e75a9272ea506a92030ab3a8abb18a9d894",
+  "content_tokens": 3161,
+  "fetched_at": "2026-12-12T22:06:45Z",
+  "kind": "article",
+  "published_at": "2026-12-12T04:30:34+00:00",
+  "snippet": "This is what we did on our PC, with the settings that worked and the numbers we measured. Two ways are covered: plain llama.cpp and Strata. Strata was about twice as fast on this card. Every number was measured on this PC on 9 and 10 December 2026. Each test is one run, or an…",
+  "source_id": "latent-space",
+  "title": "qwen4-35b-rtx-4070-ti-super/RUN.md at main · realcodebear/qwen4-35b-rtx-4070-ti-super · GitHub",
+  "top_terms": [
+    [
+      "tokens",
+      33
+    ],
+    [
+      "strata",
+      26
+    ],
+    [
+      "gb",
+      25
+    ],
+    [
+      "cpp",
+      20
+    ],
+    [
+      "llama",
+      20
+    ],
+    [
+      "tok",
+      18
+    ],
+    [
+      "draft",
+      15
+    ],
+    [
+      "model",
+      15
+    ],
+    [
+      "pc",
+      12
+    ],
+    [
+      "picture",
+      12
+    ],
+    [
+      "ram",
+      12
+    ],
+    [
+      "speed",
+      12
+    ],
+    [
+      "file",
+      11
+    ],
+    [
+      "prompt",
+      11
+    ],
+    [
+      "correct",
+      10
+    ],
+    [
+      "second",
+      10
+    ],
+    [
+      "gb of",
+      9
+    ],
+    [
+      "test",
+      9
+    ],
+    [
+      "script",
+      8
+    ],
+    [
+      "vram",
+      8
+    ]
+  ],
+  "url": "https://github.com/realcodebear/qwen4-35b-rtx-4070-ti-super/blob/main/RUN.md",
+  "url_canonical": "https://github.com/realcodebear/qwen4-35b-rtx-4070-ti-super/blob/main/RUN.md",
+  "via_source_id": "latent-space"
+}

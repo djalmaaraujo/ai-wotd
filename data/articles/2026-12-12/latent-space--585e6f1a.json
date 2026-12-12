@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--585e6f1a",
+  "author": null,
+  "content_chars": 1111,
+  "content_sha256": "ce96a17dab984ac676361cbf958a977cac6b8315fe9017db770ca82fa56473cc",
+  "content_tokens": 277,
+  "fetched_at": "2026-12-12T22:06:43Z",
+  "kind": "article",
+  "published_at": "2026-12-12T04:30:34+00:00",
+  "snippet": "Raw artifacts for the benchmarks on the Swift Qwen4 35B A3B model card: Qwen4-35B-A3B BF16 base vs Swift-Qwen4-35B-A3B (attn50_mlp_scB_a75 ). Every per-sample response, score, config, and run log is included as produced. | Folder | Benchmark | |---|---| | 01-gpqa-diamond |…",
+  "source_id": "latent-space",
+  "title": "GitHub - UkisAI/Swift-Qwen4-35B-A3B-evals: Raw evaluation logs for ukisai/Swift-Qwen4-35B-A3B · GitHub",
+  "top_terms": [
+    [
+      "seeds",
+      7
+    ],
+    [
+      "gpqa-diamond",
+      5
+    ],
+    [
+      "swift-qwen4-35b-a3b",
+      3
+    ],
+    [
+      "aime",
+      2
+    ],
+    [
+      "aime 2026",
+      2
+    ],
+    [
+      "aime-2026",
+      2
+    ],
+    [
+      "base",
+      2
+    ],
+    [
+      "benchmark",
+      2
+    ],
+    [
+      "bf16",
+      2
+    ],
+    [
+      "c-eval",
+      2
+    ],
+    [
+      "evaluation",
+      2
+    ],
+    [
+      "github",
+      2
+    ],
+    [
+      "harbor",
+      2
+    ],
+    [
+      "ifbench",
+      2
+    ],
+    [
+      "livecodebench",
+      2
+    ],
+    [
+      "mmlu-pro",
+      2
+    ],
+    [
+      "qwen4-35b-a3b",
+      2
+    ],
+    [
+      "qwen4-35b-a3b bf16",
+      2
+    ],
+    [
+      "raw",
+      2
+    ],
+    [
+      "swift",
+      2
+    ]
+  ],
+  "url": "https://github.com/UkisAI/Swift-Qwen4-35B-A3B-evals",
+  "url_canonical": "https://github.com/UkisAI/Swift-Qwen4-35B-A3B-evals",
+  "via_source_id": "latent-space"
+}
