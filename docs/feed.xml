@@ -4,7 +4,14 @@
     <title>AI Word Of The Day</title>
     <link>https://djalmaaraujo.github.io/ai-wotd/</link>
     <description>Daily AI term picked from RSS, newsletters, and X.</description>
-    <lastBuildDate>2026-12-12T22:07:26+00:00</lastBuildDate>
+    <lastBuildDate>2026-12-13T21:29:47+00:00</lastBuildDate>
+    <item>
+      <title>None (2026-12-13)</title>
+      <link>https://djalmaaraujo.github.io/ai-wotd/d/2026-12-13/</link>
+      <guid isPermaLink="false">wotd-2026-12-13</guid>
+      <pubDate>2026-12-13</pubDate>
+      <description>Word of the day: None</description>
+    </item>
     <item>
       <title>Swift Qwen4-35B-A3B (2026-12-12)</title>
       <link>https://djalmaaraujo.github.io/ai-wotd/d/2026-12-12/</link>
@@ -347,13 +354,6 @@
       <guid isPermaLink="false">wotd-2026-10-21</guid>
       <pubDate>2026-10-21</pubDate>
       <description>Inference trended because DeepSeek released DeepInfer, an open-source production inference stack with published performance and economics (155T tokens/day/cluster, $22M/day revenue, 81-day payback), directly challenging proprietary inference platforms. The launch was timed to PyTorch Conference 2026 and accompanied by supporting libraries (deepseek-recipe) and storage infrastructure (3FS) purpose-built for inference workloads.</description>
-    </item>
-    <item>
-      <title>PyTorch 2.15 (2026-10-20)</title>
-      <link>https://djalmaaraujo.github.io/ai-wotd/d/2026-10-20/</link>
-      <guid isPermaLink="false">wotd-2026-10-20</guid>
-      <pubDate>2026-10-20</pubDate>
-      <description>PyTorch 2.15 trended today because Hugging Face released a technical blog post highlighting their extensive upstream contributions to the release&#39;s MPS backend, detailing concrete fixes for operator support, performance, and memory issues on Apple Silicon that affect developers running models locally on Macs.</description>
     </item>
   </channel>
 </rss>

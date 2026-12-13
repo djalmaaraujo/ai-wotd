@@ -1,0 +1,223 @@
+{
+  "candidates": [
+    {
+      "articles": [
+        "codenewsletter--4b3b56b2"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 1,
+      "score": 26.876392,
+      "term": "yaml",
+      "tf_today": 5
+    },
+    {
+      "articles": [
+        "codenewsletter--4b3b56b2"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 1,
+      "score": 26.876392,
+      "term": "your business",
+      "tf_today": 5
+    },
+    {
+      "articles": [
+        "codenewsletter--4b3b56b2"
+      ],
+      "avg_tf_baseline": 2.0,
+      "df_today": 1,
+      "score": 20.50048,
+      "term": "cube",
+      "tf_today": 11
+    },
+    {
+      "articles": [
+        "codenewsletter--4b3b56b2"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 1,
+      "score": 19.313255,
+      "term": "yaml file",
+      "tf_today": 4
+    },
+    {
+      "articles": [
+        "codenewsletter--4b3b56b2"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 1,
+      "score": 12.476649,
+      "term": "definition in",
+      "tf_today": 3
+    },
+    {
+      "articles": [
+        "codenewsletter--4b3b56b2"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 1,
+      "score": 12.476649,
+      "term": "each number",
+      "tf_today": 3
+    },
+    {
+      "articles": [
+        "codenewsletter--4b3b56b2"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 1,
+      "score": 12.476649,
+      "term": "each number means",
+      "tf_today": 3
+    },
+    {
+      "articles": [
+        "codenewsletter--4b3b56b2"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 1,
+      "score": 12.476649,
+      "term": "every agent",
+      "tf_today": 3
+    },
+    {
+      "articles": [
+        "codenewsletter--4b3b56b2"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 1,
+      "score": 12.476649,
+      "term": "number means",
+      "tf_today": 3
+    },
+    {
+      "articles": [
+        "codenewsletter--4b3b56b2"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 1,
+      "score": 12.476649,
+      "term": "pre-aggregations",
+      "tf_today": 3
+    }
+  ],
+  "date": "2026-12-13",
+  "evidence_article_ids": [],
+  "judge": {
+    "input_tokens": 11185,
+    "model": "jev-1.14.0",
+    "pool_size": 23,
+    "signals": {
+      "added automations": {
+        "dominance": 1.11,
+        "event": 0.05,
+        "form": 0.48,
+        "novelty": 0.26,
+        "specificity": 0.36
+      },
+      "agent picks": {
+        "dominance": 0.58,
+        "event": 0.05,
+        "form": 0.58,
+        "novelty": 0.2,
+        "specificity": 0.68
+      },
+      "agents guess": {
+        "dominance": 2.15,
+        "event": 0.04,
+        "form": 0.3,
+        "novelty": 0.3,
+        "specificity": 0.54
+      },
+      "ask": {
+        "dominance": 0.93,
+        "event": 0.04,
+        "form": 0.49,
+        "novelty": 0.22,
+        "specificity": 0.19
+      },
+      "business runs": {
+        "dominance": 1.09,
+        "event": 0.03,
+        "form": 0.2,
+        "novelty": 0.41,
+        "specificity": 0.02
+      },
+      "cube": {
+        "dominance": 1.13,
+        "event": 0.06,
+        "form": 0.86,
+        "novelty": 0.73,
+        "specificity": 1.05
+      },
+      "cube just added": {
+        "dominance": 0.52,
+        "event": 0.04,
+        "form": 0.18,
+        "novelty": 0.53,
+        "specificity": 1.05
+      },
+      "define every metric": {
+        "dominance": 1.58,
+        "event": 0.04,
+        "form": 0.42,
+        "novelty": 0.68,
+        "specificity": 0.08
+      },
+      "definition": {
+        "dominance": 1.81,
+        "event": 0.04,
+        "form": 0.88,
+        "novelty": 0.41,
+        "specificity": 0.23
+      },
+      "every agent": {
+        "dominance": 1.98,
+        "event": 0.06,
+        "form": 0.62,
+        "novelty": 0.29,
+        "specificity": 1.0
+      },
+      "every metric": {
+        "dominance": 1.48,
+        "event": 0.03,
+        "form": 0.71,
+        "novelty": 0.48,
+        "specificity": 0.12
+      },
+      "give": {
+        "dominance": 2.09,
+        "event": 0.04,
+        "form": 0.35,
+        "novelty": 0.28,
+        "specificity": 0.14
+      },
+      "metric": {
+        "dominance": 1.78,
+        "event": 0.04,
+        "form": 0.92,
+        "novelty": 0.67,
+        "specificity": 0.88
+      },
+      "metric your business": {
+        "dominance": 2.06,
+        "event": 0.05,
+        "form": 0.36,
+        "novelty": 0.64,
+        "specificity": 0.11
+      },
+      "number means": {
+        "dominance": 1.89,
+        "event": 0.04,
+        "form": 0.21,
+        "novelty": 0.53,
+        "specificity": 0.08
+      }
+    },
+    "status": "ok",
+    "survivors": []
+  },
+  "score": 0.0,
+  "status": "quiet_day",
+  "word": null
+}
