@@ -1,0 +1,98 @@
+{
+  "article_id": "huggingface-blog--d86dc058",
+  "author": "Hugging Face Blog",
+  "content_chars": 18280,
+  "content_sha256": "e8d79e43410c80923edb7673cd4e75ed51dcc897e02917beffaa6bedd5c5e4d8",
+  "content_tokens": 4570,
+  "fetched_at": "2026-12-15T01:30:52Z",
+  "kind": "article",
+  "published_at": "2026-12-14T21:49:44+00:00",
+  "snippet": "Granite technology demonstration · IBM Research A language model can get the substance of a request right and still miss a checkable requirement. For example, a sentence may exceed a word limit, items may appear in the wrong order, or a total may not match the values in a table…",
+  "source_id": "huggingface-blog",
+  "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+  "top_terms": [
+    [
+      "program",
+      37
+    ],
+    [
+      "table",
+      34
+    ],
+    [
+      "model",
+      31
+    ],
+    [
+      "checks",
+      23
+    ],
+    [
+      "proginf",
+      23
+    ],
+    [
+      "programs",
+      20
+    ],
+    [
+      "explanation",
+      18
+    ],
+    [
+      "repair",
+      18
+    ],
+    [
+      "generated",
+      15
+    ],
+    [
+      "the program",
+      14
+    ],
+    [
+      "calls",
+      13
+    ],
+    [
+      "python",
+      13
+    ],
+    [
+      "requirement",
+      13
+    ],
+    [
+      "rows",
+      13
+    ],
+    [
+      "three",
+      13
+    ],
+    [
+      "answer",
+      12
+    ],
+    [
+      "granite",
+      12
+    ],
+    [
+      "requirements",
+      12
+    ],
+    [
+      "call",
+      11
+    ],
+    [
+      "check",
+      11
+    ]
+  ],
+  "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+  "url_canonical": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+  "via_source_id": null
+}

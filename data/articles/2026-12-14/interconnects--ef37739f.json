@@ -1,0 +1,98 @@
+{
+  "article_id": "interconnects--ef37739f",
+  "author": null,
+  "content_chars": 2964,
+  "content_sha256": "f303b503d9a8616b89c5d39215afa04d102469e698486272d62b15ac8758879a",
+  "content_tokens": 741,
+  "fetched_at": "2026-12-15T01:33:49Z",
+  "kind": "article",
+  "published_at": "2026-12-14T13:46:03+00:00",
+  "snippet": "Hugging Face | GitHub | Launch Blog | Documentation License: Apache 2.0 | Authors: Reflection Iris Cyber Probe (ICP) is an open-weight safety probe for Beam 1.0. It reads Beam’s internal activations during inference and emits one cyber_offense logit per scored token…",
+  "source_id": "interconnects",
+  "title": "reflection/Iris-Cyber-Probe · Hugging Face",
+  "top_terms": [
+    [
+      "beam",
+      7
+    ],
+    [
+      "cyber",
+      6
+    ],
+    [
+      "logit",
+      6
+    ],
+    [
+      "activations",
+      5
+    ],
+    [
+      "probe",
+      5
+    ],
+    [
+      "scores",
+      5
+    ],
+    [
+      "assistance",
+      4
+    ],
+    [
+      "icp",
+      4
+    ],
+    [
+      "request",
+      4
+    ],
+    [
+      "threshold",
+      4
+    ],
+    [
+      "user",
+      4
+    ],
+    [
+      "across",
+      3
+    ],
+    [
+      "message",
+      3
+    ],
+    [
+      "score",
+      3
+    ],
+    [
+      "sglang",
+      3
+    ],
+    [
+      "sigmoid",
+      3
+    ],
+    [
+      "the probe",
+      3
+    ],
+    [
+      "the user",
+      3
+    ],
+    [
+      "tokens",
+      3
+    ],
+    [
+      "activations during",
+      2
+    ]
+  ],
+  "url": "https://huggingface.co/reflection/Iris-Cyber-Probe",
+  "url_canonical": "https://huggingface.co/reflection/Iris-Cyber-Probe",
+  "via_source_id": "interconnects"
+}

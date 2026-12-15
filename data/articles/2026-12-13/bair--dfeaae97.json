@@ -1,0 +1,98 @@
+{
+  "article_id": "bair--dfeaae97",
+  "author": "Berkeley AI Research Blog",
+  "content_chars": 21552,
+  "content_sha256": "263c17fa171ab42d29a493acfb6308a90f588e66fa89a46da049cd92ff481495",
+  "content_tokens": 5388,
+  "fetched_at": "2026-12-15T01:33:44Z",
+  "kind": "article",
+  "published_at": "2026-12-13T09:00:00+00:00",
+  "snippet": "This post originally appeared on David McAllister's blog. Results from before and after our human preference RL post-training. No CFG is used in either image. We set out to find a simple, grounded RL post-training method for diffusion image generators. We made a few observations…",
+  "source_id": "bair",
+  "title": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators",
+  "top_terms": [
+    [
+      "reward",
+      45
+    ],
+    [
+      "model",
+      36
+    ],
+    [
+      "flow",
+      32
+    ],
+    [
+      "image",
+      31
+    ],
+    [
+      "gradient",
+      30
+    ],
+    [
+      "rl",
+      30
+    ],
+    [
+      "images",
+      26
+    ],
+    [
+      "al",
+      21
+    ],
+    [
+      "et",
+      21
+    ],
+    [
+      "et al",
+      21
+    ],
+    [
+      "post-training",
+      20
+    ],
+    [
+      "models",
+      17
+    ],
+    [
+      "cfg",
+      16
+    ],
+    [
+      "diffusion",
+      16
+    ],
+    [
+      "step",
+      14
+    ],
+    [
+      "direction",
+      13
+    ],
+    [
+      "distribution",
+      13
+    ],
+    [
+      "fdfo",
+      13
+    ],
+    [
+      "the flow",
+      13
+    ],
+    [
+      "training",
+      13
+    ]
+  ],
+  "url": "https://bair.berkeley.edu/blog/2026/12/13/fdfo/",
+  "url_canonical": "https://bair.berkeley.edu/blog/2026/12/13/fdfo",
+  "via_source_id": null
+}

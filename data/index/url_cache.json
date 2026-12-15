@@ -2144,6 +2144,10 @@
     "article_id": "aibreakfast--48da98d3",
     "first_seen_date": "2026-04-14"
   },
+  "https://aibreakfast.beehiiv.com/p/openai-s-skydive-can-control-your-computer-at-the-speed-of-thought": {
+    "article_id": "aibreakfast--7e92ebb9",
+    "first_seen_date": "2026-12-15"
+  },
   "https://aibreakfast.beehiiv.com/p/openai-s-sneak-peak-of-gpt-o1": {
     "article_id": "aibreakfast--17493ee9",
     "first_seen_date": "2026-04-15"
@@ -2823,6 +2827,10 @@
   "https://artifactshub.ai/": {
     "article_id": "interconnects--e639a710",
     "first_seen_date": "2026-09-23"
+  },
+  "https://artifactshub.ai/Qwen/qwen3-8-flash-next": {
+    "article_id": "interconnects--a1ec288a",
+    "first_seen_date": "2026-12-15"
   },
   "https://artificialanalysis.ai/": {
     "article_id": "interconnects--f6d06716",
@@ -3883,6 +3891,18 @@
     "article_id": "bair--b9e1ecbf",
     "first_seen_date": "2026-12-05"
   },
+  "https://bair.berkeley.edu/blog/2026/12/13/fdfo": {
+    "article_id": "bair--dfeaae97",
+    "first_seen_date": "2026-12-15"
+  },
+  "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026": {
+    "article_id": "bair--6072d0eb",
+    "first_seen_date": "2026-12-15"
+  },
+  "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling": {
+    "article_id": "bair--1d710b10",
+    "first_seen_date": "2026-12-15"
+  },
   "https://benchmarkheaven.com/jev-models/api": {
     "article_id": "latent-space--8196b1e8",
     "first_seen_date": "2026-12-10"
@@ -4030,6 +4050,10 @@
   "https://blog.samaltman.com/the-gentle-singularity": {
     "article_id": "ai-snake-oil--ddb40b68",
     "first_seen_date": "2026-09-23"
+  },
+  "https://blog.trilliumlabs.org/p/introducing-trillium-labs": {
+    "article_id": "interconnects--c9727adf",
+    "first_seen_date": "2026-12-15"
   },
   "https://blog.vinoo.io/subscribe": {
     "article_id": null,
@@ -5084,6 +5108,10 @@
   "https://codenewsletter.ai/p/openai-previews-gpt-5-6-chinese-ai-models-are-catching-up-to-us-labs": {
     "article_id": "codenewsletter--12c694ca",
     "first_seen_date": "2026-06-30"
+  },
+  "https://codenewsletter.ai/p/openai-s-astra-6-3-undercuts-fable-by-4x": {
+    "article_id": "codenewsletter--45510683",
+    "first_seen_date": "2026-12-15"
   },
   "https://codenewsletter.ai/p/openai-s-bug-hunting-ai-earns-a-critical-risk-rating": {
     "article_id": "codenewsletter--e19c3098",
@@ -7825,6 +7853,10 @@
     "article_id": "latent-space--41de0355",
     "first_seen_date": "2026-12-12"
   },
+  "https://huggingface.co/Qwen": {
+    "article_id": "interconnects--e1158325",
+    "first_seen_date": "2026-12-15"
+  },
   "https://huggingface.co/Qwen/Qwen2.5-72B-Instruct/blob/main/LICENSE": {
     "article_id": "interconnects--f930904e",
     "first_seen_date": "2026-09-23"
@@ -9801,6 +9833,10 @@
   "https://huggingface.co/blog/ibm-research/palette-deck-building": {
     "article_id": "huggingface-blog--95e07210",
     "first_seen_date": "2026-11-04"
+  },
+  "https://huggingface.co/blog/ibm-research/programmatic-inference": {
+    "article_id": "huggingface-blog--d86dc058",
+    "first_seen_date": "2026-12-15"
   },
   "https://huggingface.co/blog/ibm-research/real-time-intelligence": {
     "article_id": "huggingface-blog--d8f48719",
@@ -12127,6 +12163,10 @@
     "article_id": "interconnects--ca6cb22f",
     "first_seen_date": "2026-10-21"
   },
+  "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214": {
+    "article_id": "interconnects--256621df",
+    "first_seen_date": "2026-12-15"
+  },
   "https://huggingface.co/dignome/kitten_tts2": {
     "article_id": "latent-space--f91afe7f",
     "first_seen_date": "2026-10-23"
@@ -12351,6 +12391,22 @@
     "article_id": "latent-space--4db5ac6b",
     "first_seen_date": "2026-10-09"
   },
+  "https://huggingface.co/reflection": {
+    "article_id": "interconnects--80ef8e30",
+    "first_seen_date": "2026-12-15"
+  },
+  "https://huggingface.co/reflection/Iris-Cyber-Probe": {
+    "article_id": "interconnects--ef37739f",
+    "first_seen_date": "2026-12-15"
+  },
+  "https://huggingface.co/ricursiveAI": {
+    "article_id": "interconnects--9e4975ae",
+    "first_seen_date": "2026-12-15"
+  },
+  "https://huggingface.co/ricursiveAI/Ripple-65B-Preview": {
+    "article_id": "interconnects--91461233",
+    "first_seen_date": "2026-12-15"
+  },
   "https://huggingface.co/sensenova/SenseNova-Loop-9B": {
     "article_id": "latent-space--32058322",
     "first_seen_date": "2026-11-18"
@@ -12424,6 +12480,14 @@
   "https://huggingface.co/thinkingmachines/Inkling": {
     "article_id": "interconnects--fbce16aa",
     "first_seen_date": "2026-09-23"
+  },
+  "https://huggingface.co/thinkingmachines/Inkling-2-Mini": {
+    "article_id": "interconnects--bc6aead2",
+    "first_seen_date": "2026-12-15"
+  },
+  "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base": {
+    "article_id": "interconnects--f71b11fd",
+    "first_seen_date": "2026-12-15"
   },
   "https://huggingface.co/thinkingmachines/Inkling-2-Small": {
     "article_id": "interconnects--d22189d5",
@@ -14521,6 +14585,10 @@
     "article_id": "openai-blog--2e46f031",
     "first_seen_date": "2026-11-25"
   },
+  "https://openai.com/business/customer-stories/coderabbit-design-production-codex": {
+    "article_id": "openai-blog--76436290",
+    "first_seen_date": "2026-12-15"
+  },
   "https://openai.com/business/customer-stories/godaddy": {
     "article_id": "openai-blog--2aa894bd",
     "first_seen_date": "2026-12-03"
@@ -14553,6 +14621,10 @@
     "article_id": "openai-blog--ae16ed01",
     "first_seen_date": "2026-12-03"
   },
+  "https://openai.com/business/customer-stories/mixi-codex": {
+    "article_id": "openai-blog--93b880ea",
+    "first_seen_date": "2026-12-15"
+  },
   "https://openai.com/business/customer-stories/momentic": {
     "article_id": "openai-blog--7348eeb8",
     "first_seen_date": "2026-12-03"
@@ -14564,6 +14636,10 @@
   "https://openai.com/business/customer-stories/netomi-2026": {
     "article_id": "openai-blog--24629aa8",
     "first_seen_date": "2026-11-30"
+  },
+  "https://openai.com/business/customer-stories/ollive-ai-decisions-api": {
+    "article_id": "openai-blog--a7725683",
+    "first_seen_date": "2026-12-15"
   },
   "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex": {
     "article_id": "openai-blog--6489d018",
@@ -15661,6 +15737,10 @@
     "article_id": "openai-blog--33d137b5",
     "first_seen_date": "2026-09-23"
   },
+  "https://openai.com/index/is-insurance-the-answer": {
+    "article_id": "openai-blog--8bfc917a",
+    "first_seen_date": "2026-12-15"
+  },
   "https://openai.com/index/itau-generative-ai": {
     "article_id": "openai-blog--7dd0c3a0",
     "first_seen_date": "2026-10-17"
@@ -15782,6 +15862,10 @@
     "article_id": "openai-blog--e60076df",
     "first_seen_date": "2026-11-07"
   },
+  "https://openai.com/index/meet-skydive": {
+    "article_id": "openai-blog--bbe4661f",
+    "first_seen_date": "2026-12-15"
+  },
   "https://openai.com/index/merge-builds-with-openai": {
     "article_id": "openai-blog--21817690",
     "first_seen_date": "2026-11-06"
@@ -15846,6 +15930,10 @@
   "https://openai.com/index/nextdoor": {
     "article_id": "openai-blog--8befb583",
     "first_seen_date": "2026-06-10"
+  },
+  "https://openai.com/index/norad-tracks-santa-2026": {
+    "article_id": "openai-blog--82f37838",
+    "first_seen_date": "2026-12-15"
   },
   "https://openai.com/index/notion": {
     "article_id": "openai-blog--57674f2a",
@@ -16083,6 +16171,10 @@
   "https://openai.com/index/preply": {
     "article_id": "openai-blog--f8c1acc5",
     "first_seen_date": "2026-06-13"
+  },
+  "https://openai.com/index/preserving-human-understanding": {
+    "article_id": "openai-blog--06373c60",
+    "first_seen_date": "2026-12-15"
   },
   "https://openai.com/index/previewing-gpt-5-6-sol": {
     "article_id": "openai-blog--963ce002",
@@ -17536,6 +17628,26 @@
   "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky": {
     "article_id": "simonwillison--5c9bd548",
     "first_seen_date": "2026-12-13"
+  },
+  "https://simonwillison.net/2026/Dec/13/astra-is-a-beast": {
+    "article_id": "simonwillison--30a7fd43",
+    "first_seen_date": "2026-12-15"
+  },
+  "https://simonwillison.net/2026/Dec/13/shot-scraper-video": {
+    "article_id": "simonwillison--8d6cae32",
+    "first_seen_date": "2026-12-15"
+  },
+  "https://simonwillison.net/2026/Dec/14/refactoring-tables": {
+    "article_id": "simonwillison--15c3f816",
+    "first_seen_date": "2026-12-15"
+  },
+  "https://simonwillison.net/2026/Dec/14/sarah-drasner": {
+    "article_id": "simonwillison--bc0512c9",
+    "first_seen_date": "2026-12-15"
+  },
+  "https://simonwillison.net/2026/Dec/14/sqlite-utils": {
+    "article_id": "simonwillison--29a84e55",
+    "first_seen_date": "2026-12-15"
   },
   "https://simonwillison.net/2026/Dec/2/datasette": {
     "article_id": "simonwillison--9ea83c6a",
@@ -19873,6 +19985,11 @@
     "article_id": "latent-space--38c475a0",
     "first_seen_date": "2026-11-05"
   },
+  "https://www.congress.gov/bill/119th-congress/house-bill/11301": {
+    "article_id": null,
+    "first_seen_date": "2026-12-15",
+    "status": "fetch_failed"
+  },
   "https://www.congress.gov/crs-product/R44413": {
     "article_id": null,
     "first_seen_date": "2026-09-23",
@@ -20398,6 +20515,10 @@
   "https://www.interconnects.ai/p/latest-open-artifacts-25-deepseek": {
     "article_id": "interconnects--aca94198",
     "first_seen_date": "2026-10-21"
+  },
+  "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek": {
+    "article_id": "interconnects--fc614ba8",
+    "first_seen_date": "2026-12-15"
   },
   "https://www.interconnects.ai/p/lessons-from-the-hacks": {
     "article_id": "interconnects--4e2f2041",
@@ -21010,6 +21131,10 @@
   "https://www.microsoft.com/en-us/research/blog/simulating-student-learning-for-better-ai-tutoring": {
     "article_id": "microsoft-research--a1395fb3",
     "first_seen_date": "2026-10-13"
+  },
+  "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists": {
+    "article_id": "microsoft-research--981f63f8",
+    "first_seen_date": "2026-12-15"
   },
   "https://www.microsoft.com/en-us/research/blog/solving-a-31-year-old-grand-challenge-in-mathematics-the-kls-conjecture": {
     "article_id": "microsoft-research--96d6c2f0",
@@ -22703,6 +22828,14 @@
   "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward": {
     "article_id": "mit-tech-review-ai--f3579fd2",
     "first_seen_date": "2026-12-11"
+  },
+  "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves": {
+    "article_id": "mit-tech-review-ai--b320f408",
+    "first_seen_date": "2026-12-15"
+  },
+  "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy": {
+    "article_id": "mit-tech-review-ai--a8f2e9af",
+    "first_seen_date": "2026-12-15"
   },
   "https://www.techpolicy.press/america-needs-better-ai-ambitions": {
     "article_id": "ai-snake-oil--cca6c101",

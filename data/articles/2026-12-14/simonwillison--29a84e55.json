@@ -1,0 +1,98 @@
+{
+  "article_id": "simonwillison--29a84e55",
+  "author": "Simon Willison",
+  "content_chars": 723,
+  "content_sha256": "b0ff04ea1b6fab6fa3edfa97ad4f9dbb8a6491ad56b73d2e4b961be7ad50cbc9",
+  "content_tokens": 180,
+  "fetched_at": "2026-12-15T01:33:44Z",
+  "kind": "article",
+  "published_at": "2026-12-14T22:41:58+00:00",
+  "snippet": "14th December 2026 table.transform() andtable.extract() now accept abefore_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. (#1064) That feature was suggested by GPT-6.3…",
+  "source_id": "simonwillison",
+  "title": "sqlite-utils 4.4",
+  "top_terms": [
+    [
+      "th",
+      5
+    ],
+    [
+      "december",
+      4
+    ],
+    [
+      "december 2026",
+      4
+    ],
+    [
+      "th december",
+      4
+    ],
+    [
+      "th december 2026",
+      4
+    ],
+    [
+      "astra",
+      2
+    ],
+    [
+      "gpt-6.3",
+      2
+    ],
+    [
+      "gpt-6.3 astra",
+      2
+    ],
+    [
+      "table",
+      2
+    ],
+    [
+      "abefore",
+      1
+    ],
+    [
+      "accept",
+      1
+    ],
+    [
+      "accept abefore",
+      1
+    ],
+    [
+      "after the rows",
+      1
+    ],
+    [
+      "an edge",
+      1
+    ],
+    [
+      "an edge case",
+      1
+    ],
+    [
+      "and bluesky",
+      1
+    ],
+    [
+      "andtable",
+      1
+    ],
+    [
+      "app",
+      1
+    ],
+    [
+      "app for",
+      1
+    ],
+    [
+      "app for running",
+      1
+    ]
+  ],
+  "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+  "url_canonical": "https://simonwillison.net/2026/Dec/14/sqlite-utils",
+  "via_source_id": null
+}
