@@ -1,0 +1,98 @@
+{
+  "article_id": "huggingface-blog--2aad5cc5",
+  "author": "Hugging Face Blog",
+  "content_chars": 17596,
+  "content_sha256": "118de151d49781de415f7366da7b932ebda409e99498b01d21f24ee225eb5c15",
+  "content_tokens": 4399,
+  "fetched_at": "2026-12-16T02:16:05Z",
+  "kind": "article",
+  "published_at": "2026-12-15T15:13:08+00:00",
+  "snippet": "Identifying and addressing systematic model weaknesses through adaptive synthetic data generation Tabular foundation models are transforming predictive machine learning, offering the potential to replace hundreds of individually trained models with a single, general-purpose…",
+  "source_id": "huggingface-blog",
+  "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+  "top_terms": [
+    [
+      "model",
+      33
+    ],
+    [
+      "training",
+      30
+    ],
+    [
+      "synthetic",
+      27
+    ],
+    [
+      "datasets",
+      22
+    ],
+    [
+      "foundation",
+      22
+    ],
+    [
+      "models",
+      22
+    ],
+    [
+      "data",
+      18
+    ],
+    [
+      "learning",
+      16
+    ],
+    [
+      "foundation models",
+      14
+    ],
+    [
+      "distribution",
+      13
+    ],
+    [
+      "tasks",
+      13
+    ],
+    [
+      "across",
+      12
+    ],
+    [
+      "prediction",
+      11
+    ],
+    [
+      "kumo",
+      10
+    ],
+    [
+      "missing",
+      10
+    ],
+    [
+      "rad-tfm",
+      10
+    ],
+    [
+      "auc",
+      9
+    ],
+    [
+      "configurations",
+      9
+    ],
+    [
+      "dataset",
+      9
+    ],
+    [
+      "performance",
+      9
+    ]
+  ],
+  "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+  "url_canonical": "https://huggingface.co/blog/ibm-research/rad-tfm",
+  "via_source_id": null
+}

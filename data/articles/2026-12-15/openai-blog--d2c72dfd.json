@@ -1,0 +1,98 @@
+{
+  "article_id": "openai-blog--d2c72dfd",
+  "author": "OpenAI Blog",
+  "content_chars": 13145,
+  "content_sha256": "27e3171095f90ded8848e7364a627b012d323196acf92e31843a1440ea32a6b0",
+  "content_tokens": 3286,
+  "fetched_at": "2026-12-16T02:16:02Z",
+  "kind": "article",
+  "published_at": "2026-12-15T18:00:00+00:00",
+  "snippet": "Driving a live heap corruption exploit with a reasoning model. By: Dave Aitel, Member of Technical Staff at OpenAI Summary Some vulnerabilities that security teams considered too difficult to exploit may now be reliably exploitable with AI. Defenders should revisit how they…",
+  "source_id": "openai-blog",
+  "title": "Dynamic Weird Machine Programming",
+  "top_terms": [
+    [
+      "exploit",
+      43
+    ],
+    [
+      "code",
+      14
+    ],
+    [
+      "the exploit",
+      14
+    ],
+    [
+      "vulnerability",
+      13
+    ],
+    [
+      "work",
+      13
+    ],
+    [
+      "target",
+      12
+    ],
+    [
+      "heap",
+      11
+    ],
+    [
+      "model",
+      11
+    ],
+    [
+      "defenders",
+      10
+    ],
+    [
+      "live",
+      10
+    ],
+    [
+      "nginx",
+      10
+    ],
+    [
+      "another",
+      7
+    ],
+    [
+      "bug",
+      7
+    ],
+    [
+      "memory",
+      7
+    ],
+    [
+      "models",
+      7
+    ],
+    [
+      "reliably",
+      7
+    ],
+    [
+      "bugs",
+      6
+    ],
+    [
+      "code execution",
+      6
+    ],
+    [
+      "every",
+      6
+    ],
+    [
+      "execution",
+      6
+    ]
+  ],
+  "url": "https://openai.com/index/dynamic-weird-machine-programming",
+  "url_canonical": "https://openai.com/index/dynamic-weird-machine-programming",
+  "via_source_id": null
+}

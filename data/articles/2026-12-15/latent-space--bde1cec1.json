@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--bde1cec1",
+  "author": null,
+  "content_chars": 3117,
+  "content_sha256": "89df29f23e9b539f995989baad396cc75d8662c86107eb6a93e87f58951f7256",
+  "content_tokens": 779,
+  "fetched_at": "2026-12-16T02:19:16Z",
+  "kind": "article",
+  "published_at": "2026-12-15T07:03:53+00:00",
+  "snippet": "Turn an Android phone you already own into your own private AI, with no subscription and no cloud. This is the full 35B-parameter model (3B active per token), packed into 23 GB. On a 2020 OnePlus Nord it writes about 12 tokens a second on code, and it picks the same answer as…",
+  "source_id": "latent-space",
+  "title": "off-grid-ai/qwen4-35b-a3b-phone · Hugging Face",
+  "top_terms": [
+    [
+      "phone",
+      13
+    ],
+    [
+      "experts",
+      12
+    ],
+    [
+      "gguf",
+      9
+    ],
+    [
+      "model",
+      7
+    ],
+    [
+      "ram",
+      6
+    ],
+    [
+      "the phone",
+      6
+    ],
+    [
+      "engine",
+      5
+    ],
+    [
+      "full",
+      5
+    ],
+    [
+      "the full",
+      5
+    ],
+    [
+      "token",
+      5
+    ],
+    [
+      "full model",
+      4
+    ],
+    [
+      "gb",
+      4
+    ],
+    [
+      "on the phone",
+      4
+    ],
+    [
+      "the engine",
+      4
+    ],
+    [
+      "the full model",
+      4
+    ],
+    [
+      "tokens",
+      4
+    ],
+    [
+      "agent",
+      3
+    ],
+    [
+      "android",
+      3
+    ],
+    [
+      "code",
+      3
+    ],
+    [
+      "file",
+      3
+    ]
+  ],
+  "url": "https://huggingface.co/off-grid-ai/qwen4-35b-a3b-phone",
+  "url_canonical": "https://huggingface.co/off-grid-ai/qwen4-35b-a3b-phone",
+  "via_source_id": "latent-space"
+}

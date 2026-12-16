@@ -1,0 +1,98 @@
+{
+  "article_id": "interconnects--166fbf2a",
+  "author": null,
+  "content_chars": 3124,
+  "content_sha256": "4ed2319d1d7c2b630d6eb2e320cd54bb928f3922fa9d265816c7d270a83e0c4a",
+  "content_tokens": 781,
+  "fetched_at": "2026-12-16T02:18:59Z",
+  "kind": "article",
+  "published_at": "2026-12-15T12:02:51+00:00",
+  "snippet": "Hub documentation Models Download Stats Counting the number of downloads for models is not a trivial task, as a single model repository might contain multiple files, including multiple model weight files (e.g., with sharded models) and different formats depending on the library…",
+  "source_id": "interconnects",
+  "title": "Models Download Stats · Hugging Face",
+  "top_terms": [
+    [
+      "downloads",
+      10
+    ],
+    [
+      "download",
+      9
+    ],
+    [
+      "files",
+      9
+    ],
+    [
+      "json",
+      7
+    ],
+    [
+      "library",
+      7
+    ],
+    [
+      "model",
+      7
+    ],
+    [
+      "hub",
+      6
+    ],
+    [
+      "config",
+      5
+    ],
+    [
+      "count",
+      5
+    ],
+    [
+      "counting",
+      5
+    ],
+    [
+      "diffusers",
+      5
+    ],
+    [
+      "filter",
+      5
+    ],
+    [
+      "models",
+      5
+    ],
+    [
+      "path",
+      5
+    ],
+    [
+      "the hub",
+      5
+    ],
+    [
+      "single",
+      4
+    ],
+    [
+      "default",
+      3
+    ],
+    [
+      "diffusers lib",
+      3
+    ],
+    [
+      "double",
+      3
+    ],
+    [
+      "file",
+      3
+    ]
+  ],
+  "url": "https://huggingface.co/docs/hub/models-download-stats",
+  "url_canonical": "https://huggingface.co/docs/hub/models-download-stats",
+  "via_source_id": "interconnects"
+}

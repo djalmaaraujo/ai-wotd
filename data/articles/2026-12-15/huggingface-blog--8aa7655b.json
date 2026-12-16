@@ -1,0 +1,98 @@
+{
+  "article_id": "huggingface-blog--8aa7655b",
+  "author": "Hugging Face Blog",
+  "content_chars": 28387,
+  "content_sha256": "6ff2164c05fed994f5395703c0e89d2548693aa7b567a4abeba3473c8d81a51f",
+  "content_tokens": 7096,
+  "fetched_at": "2026-12-16T02:16:05Z",
+  "kind": "article",
+  "published_at": "2026-12-15T00:00:00+00:00",
+  "snippet": "Today we're releasing Diffusers.js, a JavaScript library that runs state-of-the-art diffusion models locally, in your browser. You can generate, edit, and upscale images, make short videos and even compose songs, all on your own GPU powered by custom WebGPU kernels. There's no…",
+  "source_id": "huggingface-blog",
+  "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+  "top_terms": [
+    [
+      "pipe",
+      42
+    ],
+    [
+      "diffusers",
+      39
+    ],
+    [
+      "await",
+      37
+    ],
+    [
+      "generator",
+      33
+    ],
+    [
+      "model",
+      30
+    ],
+    [
+      "const",
+      28
+    ],
+    [
+      "image",
+      23
+    ],
+    [
+      "iron",
+      20
+    ],
+    [
+      "prompt",
+      19
+    ],
+    [
+      "blue",
+      18
+    ],
+    [
+      "copper",
+      18
+    ],
+    [
+      "js",
+      18
+    ],
+    [
+      "lora",
+      18
+    ],
+    [
+      "await pipe",
+      17
+    ],
+    [
+      "green",
+      17
+    ],
+    [
+      "huggingface",
+      15
+    ],
+    [
+      "models",
+      14
+    ],
+    [
+      "pretrained",
+      14
+    ],
+    [
+      "steps",
+      14
+    ],
+    [
+      "video",
+      14
+    ]
+  ],
+  "url": "https://huggingface.co/blog/diffusersjs",
+  "url_canonical": "https://huggingface.co/blog/diffusersjs",
+  "via_source_id": null
+}

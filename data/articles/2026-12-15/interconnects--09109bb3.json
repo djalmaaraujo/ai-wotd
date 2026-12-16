@@ -1,0 +1,98 @@
+{
+  "article_id": "interconnects--09109bb3",
+  "author": null,
+  "content_chars": 446,
+  "content_sha256": "3007d04d446ee927ce5f620025cbdd9d5e03cdf3fcaf296089424e7b0ec4f77f",
+  "content_tokens": 111,
+  "fetched_at": "2026-12-16T02:19:04Z",
+  "kind": "article",
+  "published_at": "2026-12-15T12:02:51+00:00",
+  "snippet": "Conversation | CI status: everything green except Hub tests for models, schedulers, and pipelines, which fails on Green: | Use `huggingface_hub.resolve_revision` (new in huggingface_hub 1.26.0) at the top of the loading entrypoints so that every file fetched afterwards is pinned…",
+  "source_id": "interconnects",
+  "title": "[Download] Resolve the revision once at the beginning of from_pretrained by Wauplin · Pull Request #14340 · huggingface/diffusers · GitHub",
+  "top_terms": [
+    [
+      "hub",
+      3
+    ],
+    [
+      "huggingface",
+      3
+    ],
+    [
+      "revision",
+      3
+    ],
+    [
+      "green",
+      2
+    ],
+    [
+      "resolve",
+      2
+    ],
+    [
+      "the revision",
+      2
+    ],
+    [
+      "afterwards",
+      1
+    ],
+    [
+      "afterwards is",
+      1
+    ],
+    [
+      "afterwards is pinned",
+      1
+    ],
+    [
+      "and pipelines",
+      1
+    ],
+    [
+      "anthropic",
+      1
+    ],
+    [
+      "at the beginning",
+      1
+    ],
+    [
+      "at the top",
+      1
+    ],
+    [
+      "be served",
+      1
+    ],
+    [
+      "be served from",
+      1
+    ],
+    [
+      "beginning",
+      1
+    ],
+    [
+      "beginning of",
+      1
+    ],
+    [
+      "beginning of from",
+      1
+    ],
+    [
+      "by wauplin",
+      1
+    ],
+    [
+      "cache",
+      1
+    ]
+  ],
+  "url": "https://github.com/huggingface/diffusers/pull/14340",
+  "url_canonical": "https://github.com/huggingface/diffusers/pull/14340",
+  "via_source_id": "interconnects"
+}

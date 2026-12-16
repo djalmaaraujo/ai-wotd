@@ -1,0 +1,98 @@
+{
+  "article_id": "huggingface-blog--59e7ca37",
+  "author": "Hugging Face Blog",
+  "content_chars": 8438,
+  "content_sha256": "87c21b764a0209f69f23d495449856d3306b0d8a1751d20d5f0a02a1548ebede",
+  "content_tokens": 2109,
+  "fetched_at": "2026-12-16T02:16:05Z",
+  "kind": "article",
+  "published_at": "2026-12-15T00:00:00+00:00",
+  "snippet": "On October 20, we released Gradium Phonon, open-source text-to-speech that runs with no server and no network. Many of you told us 31M parameters is still too much for microcontrollers, wearables, toys, cars, browsers and older phones. Today we open-source three much smaller…",
+  "source_id": "huggingface-blog",
+  "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+  "top_terms": [
+    [
+      "phonon",
+      39
+    ],
+    [
+      "model",
+      19
+    ],
+    [
+      "ms",
+      19
+    ],
+    [
+      "voices",
+      19
+    ],
+    [
+      "models",
+      16
+    ],
+    [
+      "gradium",
+      15
+    ],
+    [
+      "voice",
+      12
+    ],
+    [
+      "phonon 4.5",
+      8
+    ],
+    [
+      "phonon 6.8",
+      8
+    ],
+    [
+      "audio",
+      7
+    ],
+    [
+      "size",
+      7
+    ],
+    [
+      "small",
+      7
+    ],
+    [
+      "smaller",
+      7
+    ],
+    [
+      "three",
+      7
+    ],
+    [
+      "built-in",
+      6
+    ],
+    [
+      "codec",
+      6
+    ],
+    [
+      "english",
+      6
+    ],
+    [
+      "kokoro",
+      6
+    ],
+    [
+      "phonon 13",
+      6
+    ],
+    [
+      "custom",
+      5
+    ]
+  ],
+  "url": "https://huggingface.co/blog/phonon-small",
+  "url_canonical": "https://huggingface.co/blog/phonon-small",
+  "via_source_id": null
+}

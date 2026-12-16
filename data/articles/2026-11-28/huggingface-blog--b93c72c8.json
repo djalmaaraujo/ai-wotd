@@ -1,0 +1,98 @@
+{
+  "article_id": "huggingface-blog--b93c72c8",
+  "author": "Hugging Face Blog",
+  "content_chars": 22428,
+  "content_sha256": "992ce58c11f861b48887377f7d0d8e348bc7c196d787cf27961315d874d7eedc",
+  "content_tokens": 5607,
+  "fetched_at": "2026-12-16T02:16:05Z",
+  "kind": "article",
+  "published_at": "2026-11-28T00:00:00+00:00",
+  "snippet": "TDLR: Agents can now be evaluated on realistic, long-running benchmarks entirely on the Hugging Face Hub. We evaluated six open models, from Hy4 to Inkling-2-Mini, on Google's Physical-Engineering's Last Exam (PLE). All pieces, from sandboxing to traces, ran on HF's…",
+  "source_id": "huggingface-blog",
+  "title": "Evaluating agents entirely on the Hub",
+  "top_terms": [
+    [
+      "codex",
+      40
+    ],
+    [
+      "tasks",
+      35
+    ],
+    [
+      "task",
+      28
+    ],
+    [
+      "terminus-2",
+      28
+    ],
+    [
+      "run",
+      26
+    ],
+    [
+      "model",
+      21
+    ],
+    [
+      "sandbox",
+      21
+    ],
+    [
+      "glm-5.3",
+      20
+    ],
+    [
+      "harness",
+      20
+    ],
+    [
+      "runs",
+      19
+    ],
+    [
+      "ple",
+      18
+    ],
+    [
+      "images",
+      17
+    ],
+    [
+      "models",
+      17
+    ],
+    [
+      "private",
+      16
+    ],
+    [
+      "flash",
+      15
+    ],
+    [
+      "agent",
+      14
+    ],
+    [
+      "dataset",
+      13
+    ],
+    [
+      "world",
+      13
+    ],
+    [
+      "attempts",
+      12
+    ],
+    [
+      "image",
+      12
+    ]
+  ],
+  "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+  "url_canonical": "https://huggingface.co/blog/agent-evals-on-the-hub",
+  "via_source_id": null
+}

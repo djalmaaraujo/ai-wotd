@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--bef199b7",
+  "author": null,
+  "content_chars": 7148,
+  "content_sha256": "d99635d3cbf5342e746291d1c21823e547cd13fea434103e2d5e05776f4d6da8",
+  "content_tokens": 1787,
+  "fetched_at": "2026-12-16T02:19:12Z",
+  "kind": "article",
+  "published_at": "2026-12-15T07:03:53+00:00",
+  "snippet": "id stringlengths 12 12 | title stringlengths 9 94 | level int32 1 10 | domain stringclasses 41 values | voxel bool 2 classes | messages listlengths 2 3 | |---|---|---|---|---|---| scene-000001 | Bar of soap with stamped oval groove | 1 | household_objects | false | [ { \"role\"…",
+  "source_id": "latent-space",
+  "title": "ccore/ThreeJS-3D-Scenes · Datasets at Hugging Face",
+  "top_terms": [
+    [
+      "content",
+      16
+    ],
+    [
+      "js",
+      14
+    ],
+    [
+      "scene",
+      13
+    ],
+    [
+      "three",
+      13
+    ],
+    [
+      "dataset",
+      12
+    ],
+    [
+      "role",
+      11
+    ],
+    [
+      "cdnjs",
+      10
+    ],
+    [
+      "datasets",
+      9
+    ],
+    [
+      "false",
+      9
+    ],
+    [
+      "html",
+      9
+    ],
+    [
+      "truncated",
+      9
+    ],
+    [
+      "examples",
+      7
+    ],
+    [
+      "messages",
+      7
+    ],
+    [
+      "user",
+      7
+    ],
+    [
+      "from cdnjs",
+      6
+    ],
+    [
+      "id",
+      6
+    ],
+    [
+      "js from",
+      6
+    ],
+    [
+      "js from cdnjs",
+      6
+    ],
+    [
+      "previews",
+      6
+    ],
+    [
+      "train",
+      6
+    ]
+  ],
+  "url": "https://huggingface.co/datasets/ccore/ThreeJS-3D-Scenes",
+  "url_canonical": "https://huggingface.co/datasets/ccore/ThreeJS-3D-Scenes",
+  "via_source_id": "latent-space"
+}

@@ -1,0 +1,98 @@
+{
+  "article_id": "huggingface-blog--40da0005",
+  "author": "Hugging Face Blog",
+  "content_chars": 9869,
+  "content_sha256": "ffc927633e8c1af7a3a554cbc645174a175e9a48aa9f5bf6a14247836c0fc261",
+  "content_tokens": 2467,
+  "fetched_at": "2026-12-16T02:16:05Z",
+  "kind": "article",
+  "published_at": "2026-12-15T18:00:53+00:00",
+  "snippet": "NVIDIA Kumo-Labs Tabular Language Prediction (TLP) is a multimodal large language model that uses NVIDIA Kumo Tabular, a tabular foundation model (TFM) encoder to make predictions on tabular data. It accepts a table together with text describing its columns, contents, and…",
+  "source_id": "huggingface-blog",
+  "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+  "top_terms": [
+    [
+      "context",
+      22
+    ],
+    [
+      "kumo-labs",
+      22
+    ],
+    [
+      "tlp",
+      22
+    ],
+    [
+      "model",
+      20
+    ],
+    [
+      "kumo-labs tlp",
+      19
+    ],
+    [
+      "llm",
+      18
+    ],
+    [
+      "data",
+      16
+    ],
+    [
+      "tfm",
+      16
+    ],
+    [
+      "tabular",
+      14
+    ],
+    [
+      "table",
+      13
+    ],
+    [
+      "rows",
+      11
+    ],
+    [
+      "text",
+      11
+    ],
+    [
+      "the llm",
+      11
+    ],
+    [
+      "the tfm",
+      11
+    ],
+    [
+      "descriptions",
+      8
+    ],
+    [
+      "knowledge",
+      8
+    ],
+    [
+      "nvidia",
+      8
+    ],
+    [
+      "tables",
+      8
+    ],
+    [
+      "llms",
+      7
+    ],
+    [
+      "training",
+      7
+    ]
+  ],
+  "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+  "url_canonical": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+  "via_source_id": null
+}

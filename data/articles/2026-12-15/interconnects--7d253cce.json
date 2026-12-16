@@ -1,0 +1,98 @@
+{
+  "article_id": "interconnects--7d253cce",
+  "author": null,
+  "content_chars": 2794,
+  "content_sha256": "5c3850e2ec3e2de93fd760298e42bc1b1940c442253a663b69e819c66b94ba81",
+  "content_tokens": 698,
+  "fetched_at": "2026-12-16T02:19:02Z",
+  "kind": "article",
+  "published_at": "2026-12-15T12:02:51+00:00",
+  "snippet": "Conversation Replace the private `_commit_hash` plumbing by resolving the requested revision with `HfApi.resolve_revision` at each public loading entry point, then passing the returned `ResolvedRevision` around as the regular `revision` argument. Signed-off-by: Wauplin…",
+  "source_id": "interconnects",
+  "title": "Resolve the Hub revision once per load instead of passing a private _commit_hash around by Wauplin · Pull Request #47611 · huggingface/transformers · GitHub",
+  "top_terms": [
+    [
+      "revision",
+      8
+    ],
+    [
+      "commit",
+      7
+    ],
+    [
+      "config",
+      7
+    ],
+    [
+      "transformers",
+      6
+    ],
+    [
+      "com",
+      5
+    ],
+    [
+      "files",
+      5
+    ],
+    [
+      "ci",
+      4
+    ],
+    [
+      "hash",
+      4
+    ],
+    [
+      "hub",
+      4
+    ],
+    [
+      "huggingface",
+      4
+    ],
+    [
+      "json",
+      4
+    ],
+    [
+      "missing",
+      4
+    ],
+    [
+      "the hub",
+      4
+    ],
+    [
+      "around",
+      3
+    ],
+    [
+      "escape",
+      3
+    ],
+    [
+      "github",
+      3
+    ],
+    [
+      "instead",
+      3
+    ],
+    [
+      "load",
+      3
+    ],
+    [
+      "logic",
+      3
+    ],
+    [
+      "path",
+      3
+    ]
+  ],
+  "url": "https://github.com/huggingface/transformers/pull/47611",
+  "url_canonical": "https://github.com/huggingface/transformers/pull/47611",
+  "via_source_id": "interconnects"
+}
