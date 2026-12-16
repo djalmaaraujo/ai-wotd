@@ -1,0 +1,98 @@
+{
+  "article_id": "huggingface-blog--3d04cca8",
+  "author": "Hugging Face Blog",
+  "content_chars": 26477,
+  "content_sha256": "6291670354d727c59fd67a17b4cd7a8dde0312c67f7ca470d3ea4aa3bc60b98c",
+  "content_tokens": 6619,
+  "fetched_at": "2026-12-16T17:09:46Z",
+  "kind": "article",
+  "published_at": "2026-12-16T00:00:00+00:00",
+  "snippet": "This post looks best in dark mode: switch the theme at the bottom of the page. Three months after the first release candidate, we're excited to announce we have released version 1.0.0 of the tokenizers library: up to 50× faster than 0.23, with the same token ids in 99.99% of…",
+  "source_id": "huggingface-blog",
+  "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+  "top_terms": [
+    [
+      "tokenizers",
+      38
+    ],
+    [
+      "figure",
+      29
+    ],
+    [
+      "text",
+      25
+    ],
+    [
+      "tokens",
+      25
+    ],
+    [
+      "token",
+      24
+    ],
+    [
+      "v1",
+      24
+    ],
+    [
+      "every",
+      23
+    ],
+    [
+      "byte",
+      22
+    ],
+    [
+      "merge",
+      22
+    ],
+    [
+      "bytes",
+      21
+    ],
+    [
+      "word",
+      20
+    ],
+    [
+      "loop",
+      19
+    ],
+    [
+      "llama",
+      18
+    ],
+    [
+      "llama 3",
+      18
+    ],
+    [
+      "tokenizer",
+      18
+    ],
+    [
+      "merges",
+      15
+    ],
+    [
+      "cache",
+      14
+    ],
+    [
+      "tables",
+      14
+    ],
+    [
+      "faster",
+      13
+    ],
+    [
+      "thread",
+      13
+    ]
+  ],
+  "url": "https://huggingface.co/blog/tokenizers-v1-release",
+  "url_canonical": "https://huggingface.co/blog/tokenizers-v1-release",
+  "via_source_id": null
+}

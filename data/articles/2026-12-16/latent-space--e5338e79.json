@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--e5338e79",
+  "author": null,
+  "content_chars": 1884,
+  "content_sha256": "6e3542d4bd61a8115f4c82c7a1b655dcbf7e2d51cf6c0c823176f123b10e2e8f",
+  "content_tokens": 471,
+  "fetched_at": "2026-12-16T17:12:50Z",
+  "kind": "article",
+  "published_at": "2026-12-16T05:10:37+00:00",
+  "snippet": "Presented at 2010 IEEE CVPR 1 Massachusetts Institute of Technology 2 Tel Aviv University 3 Adobe Systems Inc. We explore the problem of reconstructing an image from a bag of square, non-overlapping image patches, the jigsaw puzzle problem. Completing jigsaw puzzles is…",
+  "source_id": "latent-space",
+  "title": "A probabilitic jigsaw puzzle solver",
+  "top_terms": [
+    [
+      "image",
+      6
+    ],
+    [
+      "patches",
+      6
+    ],
+    [
+      "evidence",
+      5
+    ],
+    [
+      "problem",
+      5
+    ],
+    [
+      "jigsaw",
+      4
+    ],
+    [
+      "puzzle",
+      4
+    ],
+    [
+      "bag",
+      3
+    ],
+    [
+      "bag of",
+      3
+    ],
+    [
+      "compatibility",
+      3
+    ],
+    [
+      "graphical",
+      3
+    ],
+    [
+      "graphical model",
+      3
+    ],
+    [
+      "jigsaw puzzle",
+      3
+    ],
+    [
+      "model",
+      3
+    ],
+    [
+      "patch",
+      3
+    ],
+    [
+      "show",
+      3
+    ],
+    [
+      "show that",
+      3
+    ],
+    [
+      "adobe",
+      2
+    ],
+    [
+      "best",
+      2
+    ],
+    [
+      "each patch",
+      2
+    ],
+    [
+      "image from",
+      2
+    ]
+  ],
+  "url": "https://people.csail.mit.edu/taegsang/JigsawPuzzle.html",
+  "url_canonical": "https://people.csail.mit.edu/taegsang/JigsawPuzzle.html",
+  "via_source_id": "latent-space"
+}

@@ -1,0 +1,297 @@
+{
+  "candidates": [
+    {
+      "articles": [
+        "aibreakfast--2573cb06",
+        "latent-space--11478d05",
+        "latent-space--297e4463",
+        "latent-space--3c000487",
+        "latent-space--d187840d"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 5,
+      "score": 169.265305,
+      "term": "fragments",
+      "tf_today": 33
+    },
+    {
+      "articles": [
+        "huggingface-blog--3d04cca8",
+        "mit-tech-review-ai--f4c88733"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 136.948535,
+      "term": "tokenization",
+      "tf_today": 24
+    },
+    {
+      "articles": [
+        "latent-space--02dc4c1d",
+        "latent-space--320c4a35",
+        "latent-space--3c000487",
+        "latent-space--51be78fa",
+        "latent-space--d187840d",
+        "latent-space--e5338e79"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 6,
+      "score": 106.606803,
+      "term": "jigsaw",
+      "tf_today": 22
+    },
+    {
+      "articles": [
+        "aibreakfast--2573cb06",
+        "latent-space--1e0b7b1b",
+        "latent-space--3c000487",
+        "latent-space--70d1df24"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 4,
+      "score": 77.6167,
+      "term": "flash-1214",
+      "tf_today": 19
+    },
+    {
+      "articles": [
+        "latent-space--d10e5676",
+        "latent-space--d187840d"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 62.636247,
+      "term": "fragment",
+      "tf_today": 18
+    },
+    {
+      "articles": [
+        "latent-space--1e0b7b1b",
+        "latent-space--70d1df24"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 58.070196,
+      "term": "upgraded",
+      "tf_today": 17
+    },
+    {
+      "articles": [
+        "aibreakfast--2573cb06",
+        "codenewsletter--f5c6eaf5",
+        "latent-space--11478d05",
+        "latent-space--297e4463",
+        "latent-space--3c000487",
+        "latent-space--d10e5676"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 6,
+      "score": 47.568152,
+      "term": "shredded",
+      "tf_today": 12
+    },
+    {
+      "articles": [
+        "huggingface-blog--3d04cca8",
+        "mit-tech-review-ai--054614bd"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 36.375645,
+      "term": "slot",
+      "tf_today": 12
+    },
+    {
+      "articles": [
+        "latent-space--320c4a35",
+        "latent-space--3c000487",
+        "latent-space--d187840d",
+        "latent-space--e5338e79"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 4,
+      "score": 32.698572,
+      "term": "jigsaw puzzle",
+      "tf_today": 10
+    },
+    {
+      "articles": [
+        "aibreakfast--2573cb06",
+        "codenewsletter--f5c6eaf5",
+        "latent-space--3c000487",
+        "latent-space--d10e5676"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 4,
+      "score": 32.698572,
+      "term": "shredder",
+      "tf_today": 10
+    }
+  ],
+  "date": "2026-12-16",
+  "evidence_article_ids": [
+    "aibreakfast--2573cb06",
+    "codenewsletter--f5c6eaf5",
+    "latent-space--3c000487",
+    "simonwillison--aa92e5de"
+  ],
+  "judge": {
+    "input_tokens": 30019,
+    "model": "jev-1.14.0",
+    "pool_size": 58,
+    "signals": {
+      "astra": {
+        "dominance": 2.91,
+        "event": 0.59,
+        "form": 0.83,
+        "novelty": 0.75,
+        "specificity": 1.92
+      },
+      "challenge": {
+        "dominance": 2.69,
+        "event": 0.33,
+        "form": 0.85,
+        "novelty": 0.73,
+        "specificity": 1.47
+      },
+      "deepseek-v4.1": {
+        "dominance": 1.8,
+        "event": 0.82,
+        "form": 0.83,
+        "novelty": 0.49,
+        "specificity": 2.0
+      },
+      "documents": {
+        "dominance": 2.96,
+        "event": 0.83,
+        "form": 0.72,
+        "novelty": 0.8,
+        "specificity": 0.19
+      },
+      "fragment": {
+        "dominance": 2.79,
+        "event": 0.66,
+        "form": 0.72,
+        "novelty": 0.75,
+        "specificity": 0.45
+      },
+      "fragmented": {
+        "dominance": 2.77,
+        "event": 0.7,
+        "form": 0.45,
+        "novelty": 0.58,
+        "specificity": 0.19
+      },
+      "fragments": {
+        "dominance": 2.92,
+        "event": 0.81,
+        "form": 0.69,
+        "novelty": 0.8,
+        "specificity": 0.25
+      },
+      "gpt-6.3": {
+        "dominance": 2.9,
+        "event": 0.74,
+        "form": 0.88,
+        "novelty": 0.78,
+        "specificity": 1.98
+      },
+      "gpt-6.3 astra": {
+        "dominance": 2.94,
+        "event": 0.76,
+        "form": 0.9,
+        "novelty": 0.83,
+        "specificity": 1.99
+      },
+      "multimodal llms": {
+        "dominance": 2.53,
+        "event": 0.78,
+        "form": 0.85,
+        "novelty": 0.57,
+        "specificity": 1.92
+      },
+      "puzzles": {
+        "dominance": 2.66,
+        "event": 0.39,
+        "form": 0.82,
+        "novelty": 0.7,
+        "specificity": 1.26
+      },
+      "reasoning capabilities": {
+        "dominance": 2.67,
+        "event": 0.73,
+        "form": 0.86,
+        "novelty": 0.49,
+        "specificity": 1.23
+      },
+      "reconstruction": {
+        "dominance": 2.96,
+        "event": 0.84,
+        "form": 0.9,
+        "novelty": 0.84,
+        "specificity": 1.79
+      },
+      "shredded documents": {
+        "dominance": 2.97,
+        "event": 0.9,
+        "form": 0.89,
+        "novelty": 0.88,
+        "specificity": 0.96
+      },
+      "shredder": {
+        "dominance": 2.97,
+        "event": 0.84,
+        "form": 0.91,
+        "novelty": 0.9,
+        "specificity": 0.97
+      },
+      "shredder challenge": {
+        "dominance": 2.96,
+        "event": 0.54,
+        "form": 0.92,
+        "novelty": 0.87,
+        "specificity": 1.13
+      },
+      "shreds": {
+        "dominance": 2.96,
+        "event": 0.86,
+        "form": 0.69,
+        "novelty": 0.91,
+        "specificity": 0.73
+      },
+      "tokenization": {
+        "dominance": 1.93,
+        "event": 0.95,
+        "form": 0.92,
+        "novelty": 0.59,
+        "specificity": 1.99
+      }
+    },
+    "status": "ok",
+    "survivors": [
+      "gpt-6.3 astra",
+      "gpt-6.3",
+      "astra",
+      "multimodal llms",
+      "tokenization",
+      "deepseek-v4.1"
+    ]
+  },
+  "label": "GPT-6.3 Astra",
+  "llm": {
+    "definition": {
+      "references": [
+        "https://en.wikipedia.org/wiki/Generative_pre-trained_transformer",
+        "https://en.wikipedia.org/wiki/DARPA_Shredder_Challenge",
+        "https://arxiv.org/abs/2103.15348"
+      ],
+      "text": "GPT-6.3 Astra is a multimodal large language model (likely part of OpenAI's GPT series) that has demonstrated the ability to reconstruct shredded documents from scanned fragments, effectively solving a visual jigsaw puzzle. In a widely circulated demo, the model reassembled four cross-cut shredded documents — including sensitive forms — from an overhead scan of the pieces, showcasing strong visual reasoning, spatial understanding, and document layout analysis. This capability represents a significant advance in multimodal document understanding, with potential applications in forensics, archives, and data recovery. The model's name suggests it is a version 6.3 variant with the codename \"Astra,\" though no official release announcement has been made by OpenAI."
+    },
+    "generated_at": "2026-12-16T17:14:25.737904+00:00",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "summary": "A viral demonstration of GPT-6.3 Astra reconstructing shredded documents from fragment scans dominated AI discussions today. Developer Thijs Simonian posted a video showing the model recovering four cross-cut shredded documents — including a W-9 and a Social Security card — from an overhead scan of the fragments in 20 minutes, a task that took the winning DARPA Shredder Challenge team 33 days and 600 person-hours in 2011. The demo sparked conversation around the model's visual reasoning capabilities, with the terms \"fragments\" and \"jigsaw\" trending as users described the reconstruction process. Meanwhile, \"tokenization\" appeared in technical analyses of how the model might segment and reassemble the shredded pieces. A separate report noted GPT-6.3 Astra also cracked passwords from a hidden screen, underscoring its multimodal prowess. The latent-space newsletter framed the feat as a milestone in document understanding, while Factory's release of always-on agent teams highlighted the broader shift toward persistent AI agents.",
+    "why": "GPT-6.3 Astra trended because a viral demo by developer Thijs Simonian showed the model reconstructing four cross-cut shredded documents from fragment scans in 20 minutes, a task that previously required 33 days and 600 person-hours in the DARPA Shredder Challenge. The demonstration, widely shared on X and covered by AI Breakfast and Latent Space, highlighted the model's advanced visual reasoning and document understanding capabilities, sparking discussion around terms like \"fragments\" and \"jigsaw.\""
+  },
+  "score": 1.3312,
+  "word": "gpt-6.3 astra"
+}
