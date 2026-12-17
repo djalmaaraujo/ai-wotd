@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--87b84791",
+  "author": null,
+  "content_chars": 81402,
+  "content_sha256": "b36e3d83eea1bb746b5dbe19d12f8d4a94a6bb72c2999d2943472324d983cba6",
+  "content_tokens": 20350,
+  "fetched_at": "2026-12-17T13:00:31Z",
+  "kind": "article",
+  "published_at": "2026-12-17T08:45:17+00:00",
+  "snippet": "We just served DeepSeek V4 Pro, a 1.6T-parameter model, on 11 RTX PRO 6000s spread across seven countries in Europe at a median of 17.8 tok/s per sequence. We did the same with MiMo-V2.6-Pro, a 1.02T model, with 8 GPUs across four countries and a median of 26.6 tok/s. Serving is…",
+  "source_id": "latent-space",
+  "title": "Decentralized Serving of 1T+ Models on Consumer Hardware | Pluralis Research",
+  "top_terms": [
+    [
+      "v4",
+      124
+    ],
+    [
+      "pro",
+      96
+    ],
+    [
+      "decoding",
+      83
+    ],
+    [
+      "ring",
+      80
+    ],
+    [
+      "ms",
+      76
+    ],
+    [
+      "rtx",
+      75
+    ],
+    [
+      "hop",
+      72
+    ],
+    [
+      "model",
+      72
+    ],
+    [
+      "tokens",
+      70
+    ],
+    [
+      "czechia",
+      60
+    ],
+    [
+      "round",
+      60
+    ],
+    [
+      "median",
+      59
+    ],
+    [
+      "v4 pro",
+      51
+    ],
+    [
+      "prefill",
+      49
+    ],
+    [
+      "gpus",
+      47
+    ],
+    [
+      "rate",
+      47
+    ],
+    [
+      "ttft",
+      47
+    ],
+    [
+      "machines",
+      46
+    ],
+    [
+      "prompts",
+      46
+    ],
+    [
+      "token",
+      45
+    ]
+  ],
+  "url": "https://pluralis.ai/blog/decentralized-serving-of-1t-models",
+  "url_canonical": "https://pluralis.ai/blog/decentralized-serving-of-1t-models",
+  "via_source_id": "latent-space"
+}

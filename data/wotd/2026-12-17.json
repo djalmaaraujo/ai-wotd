@@ -1,0 +1,272 @@
+{
+  "candidates": [
+    {
+      "articles": [
+        "latent-space--2762f6df",
+        "latent-space--c4683f3b"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 397.982552,
+      "term": "titanium",
+      "tf_today": 73
+    },
+    {
+      "articles": [
+        "latent-space--87b84791",
+        "latent-space--c4683f3b",
+        "latent-space--e2206a6d"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 3,
+      "score": 302.954389,
+      "term": "v4 pro",
+      "tf_today": 54
+    },
+    {
+      "articles": [
+        "latent-space--278018ff",
+        "latent-space--556bc968"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 188.154318,
+      "term": "model optimizer",
+      "tf_today": 40
+    },
+    {
+      "articles": [
+        "latent-space--278018ff",
+        "latent-space--556bc968"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 188.154318,
+      "term": "optimizer",
+      "tf_today": 40
+    },
+    {
+      "articles": [
+        "latent-space--2762f6df",
+        "latent-space--4cb60c18",
+        "latent-space--c4683f3b"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 3,
+      "score": 181.990263,
+      "term": "codemender",
+      "tf_today": 36
+    },
+    {
+      "articles": [
+        "latent-space--2762f6df",
+        "latent-space--4cb60c18",
+        "latent-space--4d5d0cdd",
+        "latent-space--c4683f3b"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 4,
+      "score": 164.73798,
+      "term": "wiz",
+      "tf_today": 31
+    },
+    {
+      "articles": [
+        "latent-space--87b84791",
+        "latent-space--c4683f3b",
+        "latent-space--e2206a6d"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 3,
+      "score": 150.412938,
+      "term": "v4 flash",
+      "tf_today": 31
+    },
+    {
+      "articles": [
+        "latent-space--c4683f3b",
+        "latent-space--e8e7dba9"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 141.725106,
+      "term": "stblarge",
+      "tf_today": 32
+    },
+    {
+      "articles": [
+        "latent-space--87b84791",
+        "latent-space--e2206a6d"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 136.087896,
+      "term": "per sequence",
+      "tf_today": 31
+    },
+    {
+      "articles": [
+        "latent-space--2762f6df",
+        "latent-space--4cb60c18",
+        "latent-space--6f65cfe1",
+        "latent-space--c4683f3b"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 4,
+      "score": 131.39403,
+      "term": "fairwind",
+      "tf_today": 26
+    }
+  ],
+  "date": "2026-12-17",
+  "evidence_article_ids": [
+    "latent-space--2762f6df",
+    "latent-space--c4683f3b"
+  ],
+  "judge": {
+    "input_tokens": 26194,
+    "model": "jev-1.14.0",
+    "pool_size": 52,
+    "signals": {
+      "codemender": {
+        "dominance": 1.88,
+        "event": 0.6,
+        "form": 0.91,
+        "novelty": 0.78,
+        "specificity": 1.95
+      },
+      "cyber": {
+        "dominance": 2.99,
+        "event": 0.98,
+        "form": 0.85,
+        "novelty": 0.67,
+        "specificity": 0.42
+      },
+      "decentralized serving": {
+        "dominance": 2.25,
+        "event": 0.73,
+        "form": 0.87,
+        "novelty": 0.7,
+        "specificity": 1.91
+      },
+      "defenders": {
+        "dominance": 2.78,
+        "event": 0.91,
+        "form": 0.79,
+        "novelty": 0.67,
+        "specificity": 0.52
+      },
+      "fairwind beacon": {
+        "dominance": 1.86,
+        "event": 0.7,
+        "form": 0.81,
+        "novelty": 0.8,
+        "specificity": 1.93
+      },
+      "fairwind program": {
+        "dominance": 2.65,
+        "event": 0.68,
+        "form": 0.88,
+        "novelty": 0.79,
+        "specificity": 1.91
+      },
+      "frontier": {
+        "dominance": 2.72,
+        "event": 0.95,
+        "form": 0.82,
+        "novelty": 0.49,
+        "specificity": 1.13
+      },
+      "gemini titanium": {
+        "dominance": 2.91,
+        "event": 0.97,
+        "form": 0.94,
+        "novelty": 0.67,
+        "specificity": 1.99
+      },
+      "genetic": {
+        "dominance": 1.95,
+        "event": 0.14,
+        "form": 0.66,
+        "novelty": 0.73,
+        "specificity": 0.06
+      },
+      "inference": {
+        "dominance": 2.2,
+        "event": 0.76,
+        "form": 0.89,
+        "novelty": 0.55,
+        "specificity": 1.92
+      },
+      "lampas": {
+        "dominance": 2.02,
+        "event": 0.57,
+        "form": 0.83,
+        "novelty": 0.8,
+        "specificity": 1.89
+      },
+      "models": {
+        "dominance": 2.82,
+        "event": 0.96,
+        "form": 0.7,
+        "novelty": 0.21,
+        "specificity": 1.05
+      },
+      "security operations": {
+        "dominance": 2.94,
+        "event": 0.95,
+        "form": 0.91,
+        "novelty": 0.71,
+        "specificity": 0.24
+      },
+      "serving": {
+        "dominance": 2.18,
+        "event": 0.8,
+        "form": 0.59,
+        "novelty": 0.65,
+        "specificity": 1.9
+      },
+      "titanium": {
+        "dominance": 2.92,
+        "event": 0.97,
+        "form": 0.93,
+        "novelty": 0.7,
+        "specificity": 1.87
+      },
+      "wiz": {
+        "dominance": 1.97,
+        "event": 0.7,
+        "form": 0.89,
+        "novelty": 0.79,
+        "specificity": 0.82
+      }
+    },
+    "status": "ok",
+    "survivors": [
+      "gemini titanium",
+      "fairwind program",
+      "titanium",
+      "decentralized serving",
+      "lampas",
+      "fairwind beacon",
+      "codemender",
+      "inference"
+    ]
+  },
+  "label": "Gemini Titanium",
+  "llm": {
+    "definition": {
+      "references": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+        "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/"
+      ],
+      "text": "Gemini Titanium is a specialized large language model from Google optimized for frontier cyber defense tasks such as vulnerability discovery, threat analysis, and red/blue team operations. It is not a general-purpose chat model but a domain-specific system distributed exclusively through the Fairwind Beacon tier, a high-assurance access program requiring partner vetting and strict security controls. The model reflects a growing industry trend toward governed, high-capability AI for critical security workflows."
+    },
+    "generated_at": "2026-12-17T13:01:18.100631+00:00",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "summary": "Google launched Gemini Titanium, a frontier cybersecurity model designed for state-of-the-art cyber defense, marking a significant escalation in AI-assisted security tooling. The model is gated behind the new Fairwind Beacon tier, a tightly governed access level within Google's Fairwind Program that requires additional vetting and the strongest security controls for approved partners. This release follows Google's $32 billion acquisition of cloud security startup Wiz and arrives amid a wave of competitive cybersecurity AI initiatives, including Anthropic's Claude Mythos Preview, Project Glasswing, and OpenAI's Patch the Planet and Daybreak. The launch underscores a broader industry pivot toward specialized, high-assurance models for critical infrastructure protection.",
+    "why": "Gemini Titanium trended today because Google publicly announced its release as a dedicated frontier cybersecurity model with state-of-the-art performance, positioning it as the centerpiece of the new Fairwind Beacon tier for vetted partners. The launch drew immediate attention due to its timing after Google's $32B Wiz acquisition and amid a cluster of rival cybersecurity AI announcements from Anthropic and OpenAI."
+  },
+  "score": 87.375772,
+  "word": "gemini titanium"
+}

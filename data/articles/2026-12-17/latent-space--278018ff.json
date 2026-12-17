@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--278018ff",
+  "author": null,
+  "content_chars": 11620,
+  "content_sha256": "bc2b8fc7aff674f09a8bcd4a2b73633e57cc701e6f9a72169190524e3b0d5976",
+  "content_tokens": 2905,
+  "fetched_at": "2026-12-17T13:00:13Z",
+  "kind": "article",
+  "published_at": "2026-12-17T08:45:17+00:00",
+  "snippet": "NVIDIA Model Optimizer (referred to as Model Optimizer, or ModelOpt) is a library comprising state-of-the-art model optimization techniques including quantization, pruning, Neural Architecture Search (NAS), distillation, speculative decoding and sparsity to accelerate models…",
+  "source_id": "latent-space",
+  "title": "GitHub - NVIDIA/Model-Optimizer: A unified library of SOTA model optimization techniques like quantization, distillation, pruning, neural architecture search, speculative decoding, etc. It compresses deep learning models for downstream deployment frameworks like TensorRT-LLM, TensorRT, vLLM, etc. to optimize inference speed. · GitHub",
+  "top_terms": [
+    [
+      "model",
+      51
+    ],
+    [
+      "model optimizer",
+      37
+    ],
+    [
+      "optimizer",
+      37
+    ],
+    [
+      "nvidia",
+      29
+    ],
+    [
+      "quantization",
+      25
+    ],
+    [
+      "blog",
+      18
+    ],
+    [
+      "inference",
+      17
+    ],
+    [
+      "nvfp4",
+      17
+    ],
+    [
+      "face",
+      12
+    ],
+    [
+      "hugging",
+      12
+    ],
+    [
+      "hugging face",
+      12
+    ],
+    [
+      "accuracy",
+      11
+    ],
+    [
+      "distillation",
+      11
+    ],
+    [
+      "models",
+      11
+    ],
+    [
+      "support",
+      11
+    ],
+    [
+      "training",
+      10
+    ],
+    [
+      "matrix",
+      9
+    ],
+    [
+      "pruning",
+      9
+    ],
+    [
+      "support matrix",
+      9
+    ],
+    [
+      "deployment",
+      8
+    ]
+  ],
+  "url": "https://github.com/NVIDIA/Model-Optimizer",
+  "url_canonical": "https://github.com/NVIDIA/Model-Optimizer",
+  "via_source_id": "latent-space"
+}

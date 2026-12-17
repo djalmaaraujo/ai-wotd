@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--7f203c91",
+  "author": null,
+  "content_chars": 660,
+  "content_sha256": "87f771bda0404e4f2b111aedf77f09169f386cd3670bd81f22bd7b4a11f2412b",
+  "content_tokens": 165,
+  "fetched_at": "2026-12-17T13:00:30Z",
+  "kind": "article",
+  "published_at": "2026-12-17T08:45:17+00:00",
+  "snippet": "import requests invoke_url = \"https://integrate.api.nvidia.com/v1/chat/completions\" stream = True headers = { \"Authorization\": \"Bearer $NVIDIA_API_KEY\", \"Accept\": \"text/event-stream\" if stream else \"application/json\", } payload = { \"model\": \"qwen/qwen4-35b-a3b\", \"messages\": [ {…",
+  "source_id": "latent-space",
+  "title": "Qwen4-35B-A3B Model by Qwen | NVIDIA NIM",
+  "top_terms": [
+    [
+      "stream",
+      7
+    ],
+    [
+      "headers",
+      3
+    ],
+    [
+      "json",
+      3
+    ],
+    [
+      "line",
+      3
+    ],
+    [
+      "nvidia",
+      3
+    ],
+    [
+      "response",
+      3
+    ],
+    [
+      "api",
+      2
+    ],
+    [
+      "chat",
+      2
+    ],
+    [
+      "else",
+      2
+    ],
+    [
+      "if stream",
+      2
+    ],
+    [
+      "invoke",
+      2
+    ],
+    [
+      "model",
+      2
+    ],
+    [
+      "payload",
+      2
+    ],
+    [
+      "print",
+      2
+    ],
+    [
+      "qwen",
+      2
+    ],
+    [
+      "qwen4-35b-a3b",
+      2
+    ],
+    [
+      "requests",
+      2
+    ],
+    [
+      "true",
+      2
+    ],
+    [
+      "url",
+      2
+    ],
+    [
+      "accept",
+      1
+    ]
+  ],
+  "url": "https://build.nvidia.com/qwen/qwen4-35b-a3b",
+  "url_canonical": "https://build.nvidia.com/qwen/qwen4-35b-a3b",
+  "via_source_id": "latent-space"
+}
