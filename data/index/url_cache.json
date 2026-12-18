@@ -194,6 +194,10 @@
     "article_id": "latent-space--e6649cd6",
     "first_seen_date": "2026-09-23"
   },
+  "https://ai.engineer/code/2026/talks/lauren-tan": {
+    "article_id": "latent-space--58f6399e",
+    "first_seen_date": "2026-12-18"
+  },
   "https://ai.engineer/code/2026/talks/thariq-shihipar": {
     "article_id": "latent-space--5366456e",
     "first_seen_date": "2026-11-26"
@@ -3666,6 +3670,10 @@
     "article_id": "latent-space--70661453",
     "first_seen_date": "2026-12-06"
   },
+  "https://arxiv.org/abs/2610.03448": {
+    "article_id": "import-ai--10abb949",
+    "first_seen_date": "2026-12-18"
+  },
   "https://arxiv.org/abs/2610.08144": {
     "article_id": "latent-space--d46a7cba",
     "first_seen_date": "2026-11-21"
@@ -3705,6 +3713,10 @@
   "https://arxiv.org/abs/2611.08615": {
     "article_id": "latent-space--2e885855",
     "first_seen_date": "2026-11-10"
+  },
+  "https://arxiv.org/abs/2611.08834": {
+    "article_id": "import-ai--a0548654",
+    "first_seen_date": "2026-12-18"
   },
   "https://arxiv.org/abs/2611.09476": {
     "article_id": "import-ai--c1996741",
@@ -4017,6 +4029,10 @@
     "article_id": "latent-space--f3e978dc",
     "first_seen_date": "2026-12-09"
   },
+  "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma": {
+    "article_id": "import-ai--1bb6256b",
+    "first_seen_date": "2026-12-18"
+  },
   "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie": {
     "article_id": "latent-space--a5757b3b",
     "first_seen_date": "2026-11-19"
@@ -4300,6 +4316,10 @@
   "https://claude.com/product/claude-code?gclsrc=aw.ds&gad_source=1&gad_campaignid=23253558478&gbraid=0AAAAA99jmqtxN6VikarSeDQz8QpVha3Ch": {
     "article_id": "one-useful-thing--229739e0",
     "first_seen_date": "2026-04-13"
+  },
+  "https://claude.com/resources/articles/claude-code-on-the-web": {
+    "article_id": "latent-space--2335c7e9",
+    "first_seen_date": "2026-12-18"
   },
   "https://claude.com/resources/articles/claude-for-financial-advisors": {
     "article_id": "latent-space--d4c062a1",
@@ -5329,6 +5349,10 @@
     "article_id": "codenewsletter--f4fd0f62",
     "first_seen_date": "2026-05-13"
   },
+  "https://codenewsletter.ai/p/this-27b-model-runs-on-an-apple-watch": {
+    "article_id": "codenewsletter--a1f225a8",
+    "first_seen_date": "2026-12-18"
+  },
   "https://codenewsletter.ai/p/this-lab-gave-ai-agents-15k-to-build-real-companies": {
     "article_id": "codenewsletter--c6731740",
     "first_seen_date": "2026-12-07"
@@ -5460,6 +5484,31 @@
   "https://community.openai.com/t/meet-the-all-new-codex-cloud/1402399": {
     "article_id": "latent-space--a6bbcc54",
     "first_seen_date": "2026-11-11"
+  },
+  "https://conjectures.claude.com/genome-gazing/30": {
+    "article_id": null,
+    "first_seen_date": "2026-12-18",
+    "status": "fetch_failed"
+  },
+  "https://conjectures.claude.com/genome-gazing/4": {
+    "article_id": null,
+    "first_seen_date": "2026-12-18",
+    "status": "fetch_failed"
+  },
+  "https://conjectures.claude.com/genome-gazing/genetic-codes": {
+    "article_id": null,
+    "first_seen_date": "2026-12-18",
+    "status": "fetch_failed"
+  },
+  "https://conjectures.claude.com/grant-terms": {
+    "article_id": null,
+    "first_seen_date": "2026-12-18",
+    "status": "fetch_failed"
+  },
+  "https://conjectures.claude.com/grants-faq": {
+    "article_id": null,
+    "first_seen_date": "2026-12-18",
+    "status": "fetch_failed"
   },
   "https://copilot.microsoft.com/": {
     "article_id": "one-useful-thing--d9b0102a",
@@ -6212,6 +6261,11 @@
     "first_seen_date": "2026-09-23",
     "status": "fetch_failed"
   },
+  "https://devops.com/the-origins-of-devops-whats-in-a-name": {
+    "article_id": null,
+    "first_seen_date": "2026-12-18",
+    "status": "fetch_failed"
+  },
   "https://digbench.ai/": {
     "article_id": "import-ai--f209e717",
     "first_seen_date": "2026-12-06"
@@ -6922,6 +6976,10 @@
     "article_id": "latent-space--dc00f83b",
     "first_seen_date": "2026-10-23"
   },
+  "https://github.com/KurrynDev13/Basalt-Ada": {
+    "article_id": "latent-space--296f657a",
+    "first_seen_date": "2026-12-18"
+  },
   "https://github.com/N1rv4n4/LEMMO": {
     "article_id": "import-ai--df4eb01d",
     "first_seen_date": "2026-12-06"
@@ -7147,6 +7205,10 @@
     "article_id": "latent-space--113807e3",
     "first_seen_date": "2026-10-21"
   },
+  "https://github.com/dunkman/Basalt-Ampere": {
+    "article_id": "latent-space--9b493cdc",
+    "first_seen_date": "2026-12-18"
+  },
   "https://github.com/eagle-hq/EAGLE-4": {
     "article_id": "latent-space--36d90dab",
     "first_seen_date": "2026-10-22"
@@ -7359,6 +7421,10 @@
   "https://github.com/meta-llama/llama/blob/llama_v1/llama/model.py": {
     "article_id": "ahead-of-ai--db859454",
     "first_seen_date": "2026-11-15"
+  },
+  "https://github.com/mistral/Mistral5-NemoChonk-Preview": {
+    "article_id": "latent-space--f6049c03",
+    "first_seen_date": "2026-12-18"
   },
   "https://github.com/morluto/rea": {
     "article_id": "latent-space--4e151071",
@@ -7599,6 +7665,10 @@
     "first_seen_date": "2026-12-02",
     "status": "fetch_failed"
   },
+  "https://github.com/searxng/searxng": {
+    "article_id": "latent-space--9af2fbba",
+    "first_seen_date": "2026-12-18"
+  },
   "https://github.com/sgl-project/sgl-amd-mono/pull/227": {
     "article_id": null,
     "first_seen_date": "2026-12-02",
@@ -7730,6 +7800,10 @@
     "article_id": "latent-space--847f5d8e",
     "first_seen_date": "2026-09-23"
   },
+  "https://google.org/": {
+    "article_id": "latent-space--5e9c2cb3",
+    "first_seen_date": "2026-12-18"
+  },
   "https://gordicaleksa.medium.com/eli5-flash-attention-5c44017022ad": {
     "article_id": null,
     "first_seen_date": "2026-09-23",
@@ -7778,6 +7852,10 @@
   "https://hellomoshi.ai/": {
     "article_id": "latent-space--388fee38",
     "first_seen_date": "2026-10-23"
+  },
+  "https://horizon-labs.ai/": {
+    "article_id": "import-ai--4639b6f5",
+    "first_seen_date": "2026-12-18"
   },
   "https://hrexecutive.com/the-truth-behind-ai-driven-layoffs-90-of-companies-arent-ready": {
     "article_id": "ai-snake-oil--61e17d0d",
@@ -8521,6 +8599,10 @@
   "https://huggingface.co/blog/allenai/molmo3": {
     "article_id": "huggingface-blog--0f469ab1",
     "first_seen_date": "2026-12-04"
+  },
+  "https://huggingface.co/blog/allenai/molmo3-vllm": {
+    "article_id": "huggingface-blog--1ec3a74e",
+    "first_seen_date": "2026-12-18"
   },
   "https://huggingface.co/blog/allenai/molmomotion": {
     "article_id": "huggingface-blog--bf74fa17",
@@ -9886,6 +9968,10 @@
     "article_id": "huggingface-blog--afb9e78c",
     "first_seen_date": "2026-10-30"
   },
+  "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2": {
+    "article_id": "huggingface-blog--051a9fda",
+    "first_seen_date": "2026-12-18"
+  },
   "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite": {
     "article_id": "huggingface-blog--4eac1a11",
     "first_seen_date": "2026-11-13"
@@ -10474,6 +10560,10 @@
     "article_id": "huggingface-blog--9558a6a7",
     "first_seen_date": "2026-07-21"
   },
+  "https://huggingface.co/blog/mapping-evaluation-ecosystem": {
+    "article_id": "huggingface-blog--4f82179d",
+    "first_seen_date": "2026-12-18"
+  },
   "https://huggingface.co/blog/mask2former": {
     "article_id": "huggingface-blog--e62ad2f3",
     "first_seen_date": "2026-07-22"
@@ -10821,6 +10911,10 @@
   "https://huggingface.co/blog/nvidia/nemotron-personas-japan-ja": {
     "article_id": "huggingface-blog--742a73cb",
     "first_seen_date": "2026-04-21"
+  },
+  "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts": {
+    "article_id": "huggingface-blog--6e706e6d",
+    "first_seen_date": "2026-12-18"
   },
   "https://huggingface.co/blog/nvidia/nemotron-transcribe-granary": {
     "article_id": "huggingface-blog--8a10eb7c",
@@ -11521,6 +11615,10 @@
   "https://huggingface.co/blog/smollm3": {
     "article_id": "huggingface-blog--0a07aeed",
     "first_seen_date": "2026-05-06"
+  },
+  "https://huggingface.co/blog/smolswarm": {
+    "article_id": "huggingface-blog--0132d550",
+    "first_seen_date": "2026-12-18"
   },
   "https://huggingface.co/blog/smolvla": {
     "article_id": "huggingface-blog--3c128b47",
@@ -12375,6 +12473,10 @@
     "article_id": "latent-space--073aa391",
     "first_seen_date": "2026-10-13"
   },
+  "https://huggingface.co/google/cellgemma-e4b": {
+    "article_id": "import-ai--e2371fff",
+    "first_seen_date": "2026-12-18"
+  },
   "https://huggingface.co/google/gemma-4-31B-it": {
     "article_id": "interconnects--cc269c47",
     "first_seen_date": "2026-09-23"
@@ -12434,6 +12536,14 @@
   "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B": {
     "article_id": "latent-space--c1464be1",
     "first_seen_date": "2026-10-30"
+  },
+  "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview": {
+    "article_id": "latent-space--5f28df4a",
+    "first_seen_date": "2026-12-18"
+  },
+  "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview": {
+    "article_id": "latent-space--2ae22397",
+    "first_seen_date": "2026-12-18"
   },
   "https://huggingface.co/moonshotai/Kimi-K2.5": {
     "article_id": "ahead-of-ai--cd72fdfb",
@@ -12881,6 +12991,10 @@
     "article_id": "import-ai--d517fde0",
     "first_seen_date": "2026-12-06"
   },
+  "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai": {
+    "article_id": "import-ai--e5d93445",
+    "first_seen_date": "2026-12-18"
+  },
   "https://inf.latent.space/": {
     "article_id": null,
     "first_seen_date": "2026-10-21",
@@ -13085,6 +13199,10 @@
     "article_id": "one-useful-thing--97d59d09",
     "first_seen_date": "2026-04-13"
   },
+  "https://labs.ramp.com/research/building-the-missing-layer-between-ai-spend-and-roi": {
+    "article_id": "latent-space--7812a918",
+    "first_seen_date": "2026-12-18"
+  },
   "https://labs.scale.com/papers/humanitys-sixth-sense": {
     "article_id": "import-ai--5ac2c9d1",
     "first_seen_date": "2026-12-06"
@@ -13229,6 +13347,10 @@
   "https://latent.space/p/ainews-building-aie-code-the-top-coding-agent-conference": {
     "article_id": "latent-space--724b9739",
     "first_seen_date": "2026-10-30"
+  },
+  "https://latent.space/p/ainews-claude-conjectures": {
+    "article_id": "latent-space--a68cded3",
+    "first_seen_date": "2026-12-18"
   },
   "https://latent.space/p/ainews-d-day-decision-models-day": {
     "article_id": "latent-space--17cc8341",
@@ -13450,6 +13572,10 @@
     "article_id": "latent-space--a5252644",
     "first_seen_date": "2026-11-12"
   },
+  "https://latent.space/p/langchain-agents": {
+    "article_id": "latent-space--d449d1c0",
+    "first_seen_date": "2026-12-18"
+  },
   "https://latent.space/p/linear-scaling": {
     "article_id": "latent-space--24201f45",
     "first_seen_date": "2026-11-20"
@@ -13501,6 +13627,10 @@
   "https://latent.space/p/time-travel": {
     "article_id": "latent-space--56045b06",
     "first_seen_date": "2026-12-08"
+  },
+  "https://latent.space/p/top-5-ai-dev-trends-2026": {
+    "article_id": "latent-space--d3017d66",
+    "first_seen_date": "2026-12-18"
   },
   "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv": {
     "article_id": "latent-space--92da75bc",
@@ -13586,6 +13716,10 @@
   "https://linear.app/now/sharing-growth-with-the-people-building-linear": {
     "article_id": "latent-space--e54e1b1f",
     "first_seen_date": "2026-11-20"
+  },
+  "https://linearb.io/resources/ai-code-review-bottleneck": {
+    "article_id": "latent-space--4bbf1318",
+    "first_seen_date": "2026-12-18"
   },
   "https://link.springer.com/article/10.1007/s11023-012-9281-3": {
     "article_id": null,
@@ -14126,6 +14260,11 @@
     "first_seen_date": "2026-10-30",
     "status": "fetch_failed"
   },
+  "https://news.ycombinator.com/submitlink?u=https%3A%2F%2Flatent.space%2Fp%2Fainews-claude-conjectures%2F": {
+    "article_id": null,
+    "first_seen_date": "2026-12-18",
+    "status": "fetch_failed"
+  },
   "https://news.ycombinator.com/submitlink?u=https%3A%2F%2Flatent.space%2Fp%2Fainews-d-day-decision-models-day%2F": {
     "article_id": null,
     "first_seen_date": "2026-11-12",
@@ -14401,6 +14540,11 @@
     "first_seen_date": "2026-11-12",
     "status": "fetch_failed"
   },
+  "https://news.ycombinator.com/submitlink?u=https%3A%2F%2Flatent.space%2Fp%2Flangchain-agents%2F": {
+    "article_id": null,
+    "first_seen_date": "2026-12-18",
+    "status": "fetch_failed"
+  },
   "https://news.ycombinator.com/submitlink?u=https%3A%2F%2Flatent.space%2Fp%2Flinear-scaling%2F": {
     "article_id": null,
     "first_seen_date": "2026-11-20",
@@ -14464,6 +14608,11 @@
   "https://news.ycombinator.com/submitlink?u=https%3A%2F%2Flatent.space%2Fp%2Ftime-travel%2F": {
     "article_id": null,
     "first_seen_date": "2026-12-08",
+    "status": "fetch_failed"
+  },
+  "https://news.ycombinator.com/submitlink?u=https%3A%2F%2Flatent.space%2Fp%2Ftop-5-ai-dev-trends-2026%2F": {
+    "article_id": null,
+    "first_seen_date": "2026-12-18",
     "status": "fetch_failed"
   },
   "https://news.ycombinator.com/submitlink?u=https%3A%2F%2Flatent.space%2Fp%2Ftop_100_papers_of_2026_neurips_2026_preview_with_alphaxiv%2F": {
@@ -14588,6 +14737,11 @@
   "https://notion.com/lwai": {
     "article_id": "last-week-in-ai--d06e1bbe",
     "first_seen_date": "2026-09-23"
+  },
+  "https://nvd.nist.gov/": {
+    "article_id": null,
+    "first_seen_date": "2026-12-18",
+    "status": "fetch_failed"
   },
   "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition": {
     "article_id": "latent-space--cebcafb9",
@@ -15588,6 +15742,10 @@
   "https://openai.com/index/gilbert-tobin-sam-nickless": {
     "article_id": "openai-blog--1ce595fc",
     "first_seen_date": "2026-11-11"
+  },
+  "https://openai.com/index/global-post-election-report": {
+    "article_id": "openai-blog--475998df",
+    "first_seen_date": "2026-12-18"
   },
   "https://openai.com/index/government-national-security-partnerships": {
     "article_id": "openai-blog--b231bcb5",
@@ -17976,6 +18134,34 @@
     "article_id": "simonwillison--9da5e01f",
     "first_seen_date": "2026-12-17"
   },
+  "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2": {
+    "article_id": "simonwillison--1ff10bdc",
+    "first_seen_date": "2026-12-18"
+  },
+  "https://simonwillison.net/2026/Dec/17/datasette-paper": {
+    "article_id": "simonwillison--ef936d4e",
+    "first_seen_date": "2026-12-18"
+  },
+  "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon": {
+    "article_id": "simonwillison--61c1f087",
+    "first_seen_date": "2026-12-18"
+  },
+  "https://simonwillison.net/2026/Dec/17/re2-pyodide": {
+    "article_id": "simonwillison--58eb6be1",
+    "first_seen_date": "2026-12-18"
+  },
+  "https://simonwillison.net/2026/Dec/18/gilad-edelman": {
+    "article_id": "simonwillison--a9f1fd77",
+    "first_seen_date": "2026-12-18"
+  },
+  "https://simonwillison.net/2026/Dec/18/hang-xu": {
+    "article_id": "simonwillison--935459a1",
+    "first_seen_date": "2026-12-18"
+  },
+  "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex": {
+    "article_id": "simonwillison--72b6797f",
+    "first_seen_date": "2026-12-18"
+  },
   "https://simonwillison.net/2026/Dec/2/datasette": {
     "article_id": "simonwillison--9ea83c6a",
     "first_seen_date": "2026-12-03"
@@ -19584,6 +19770,10 @@
     "article_id": "latent-space--f4144278",
     "first_seen_date": "2026-12-03"
   },
+  "https://workos.com/blog/black-october-2026-ai-security": {
+    "article_id": "latent-space--6fc2d818",
+    "first_seen_date": "2026-12-18"
+  },
   "https://world-nuclear.org/information-library/safety-and-security/non-proliferation/safeguards-to-prevent-nuclear-proliferation": {
     "article_id": "ai-snake-oil--598f7303",
     "first_seen_date": "2026-09-23"
@@ -19788,6 +19978,10 @@
     "article_id": "latent-space--99be6547",
     "first_seen_date": "2026-09-29"
   },
+  "https://www.anthropic.com/conjectures": {
+    "article_id": "latent-space--5405c399",
+    "first_seen_date": "2026-12-18"
+  },
   "https://www.anthropic.com/engineering/building-c-compiler": {
     "article_id": "ai-snake-oil--2890fc5a",
     "first_seen_date": "2026-09-23"
@@ -19855,6 +20049,10 @@
   "https://www.anthropic.com/research/claude-character": {
     "article_id": "one-useful-thing--ed66ba72",
     "first_seen_date": "2026-04-13"
+  },
+  "https://www.anthropic.com/research/claude-discovers-novel-enzyme-system": {
+    "article_id": "latent-space--0703f70a",
+    "first_seen_date": "2026-12-18"
   },
   "https://www.anthropic.com/research/employment-at-anthropic": {
     "article_id": "interconnects--f7904d90",
@@ -20094,6 +20292,10 @@
     "first_seen_date": "2026-11-24",
     "status": "fetch_failed"
   },
+  "https://www.boson.ai/blog/higgs-multilingual": {
+    "article_id": "import-ai--a486ce2b",
+    "first_seen_date": "2026-12-18"
+  },
   "https://www.broadcom.com/products/pcie-switches-bridges/pcie-switches": {
     "article_id": null,
     "first_seen_date": "2026-11-24",
@@ -20166,6 +20368,10 @@
   "https://www.canva.dev/blog/developers/image-gen-with-craft": {
     "article_id": "latent-space--2f019d22",
     "first_seen_date": "2026-11-30"
+  },
+  "https://www.cbsnews.com/news/anthropics-amodei-on-how-ai-can-help-study-and-potentially-cure-disease-60-minutes": {
+    "article_id": "latent-space--763e2a93",
+    "first_seen_date": "2026-12-18"
   },
   "https://www.cftc.gov/PressRoom/PressReleases/6289-12": {
     "article_id": "latent-space--610c5e2f",
@@ -20465,6 +20671,10 @@
     "article_id": "interconnects--ddcaa4e4",
     "first_seen_date": "2026-09-23"
   },
+  "https://www.faros.ai/blog/ai-acceleration-whiplash-takeaways": {
+    "article_id": "latent-space--b94f5876",
+    "first_seen_date": "2026-12-18"
+  },
   "https://www.faros.ai/blog/ai-software-engineering": {
     "article_id": "latent-space--95501945",
     "first_seen_date": "2026-11-09"
@@ -20566,6 +20776,10 @@
     "article_id": null,
     "first_seen_date": "2026-09-24",
     "status": "fetch_failed"
+  },
+  "https://www.geoffreylitt.com/2026/07/02/understanding-is-the-new-bottleneck": {
+    "article_id": "latent-space--85c1c22f",
+    "first_seen_date": "2026-12-18"
   },
   "https://www.geoffreylitt.com/2026/07/02/understanding-is-the-new-bottleneck.html": {
     "article_id": "latent-space--71e10689",
@@ -20941,6 +21155,10 @@
     "first_seen_date": "2026-11-21",
     "status": "fetch_failed"
   },
+  "https://www.iru.com/blog/black-october": {
+    "article_id": "latent-space--4743c997",
+    "first_seen_date": "2026-12-18"
+  },
   "https://www.iso.org/standard/68383.html": {
     "article_id": null,
     "first_seen_date": "2026-09-23",
@@ -21001,6 +21219,22 @@
   "https://www.kirkland.com/news/press-release/2026/08/kirkland-advises-ode-with-anthropic-on-acquisition-of-casper-studios": {
     "article_id": "latent-space--5a3947aa",
     "first_seen_date": "2026-12-05"
+  },
+  "https://www.langchain.com/": {
+    "article_id": "latent-space--da972d49",
+    "first_seen_date": "2026-12-18"
+  },
+  "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine": {
+    "article_id": "latent-space--ebe7fef5",
+    "first_seen_date": "2026-12-18"
+  },
+  "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories": {
+    "article_id": "latent-space--6f0c946b",
+    "first_seen_date": "2026-12-18"
+  },
+  "https://www.langchain.com/blog/open-swe-an-open-source-framework-for-internal-coding-agents": {
+    "article_id": "latent-space--20b16c6b",
+    "first_seen_date": "2026-12-18"
   },
   "https://www.langchain.com/blog/series-c": {
     "article_id": "latent-space--df89b115",
@@ -21774,6 +22008,11 @@
   "https://www.nytimes.com/2026/03/04/opinion/block-jack-dorsey-layoffs-ai.html": {
     "article_id": null,
     "first_seen_date": "2026-04-13",
+    "status": "fetch_failed"
+  },
+  "https://www.nytimes.com/2026/03/20/technology/tokenmaxxing-ai-agents.html": {
+    "article_id": null,
+    "first_seen_date": "2026-12-18",
     "status": "fetch_failed"
   },
   "https://www.nytimes.com/2026/04/30/opinion/ai-labor-work-force-silicon-valley.html": {
@@ -23498,6 +23737,14 @@
     "article_id": "last-week-in-ai--55d6d187",
     "first_seen_date": "2026-10-03"
   },
+  "https://www.theverge.com/transportation/937116/uber-ai-investment-hard-to-justify": {
+    "article_id": "latent-space--4da1f22d",
+    "first_seen_date": "2026-12-18"
+  },
+  "https://www.thoughtworks.com/insights/blog/generative-ai/does-every-feature-build-ai-token-budget": {
+    "article_id": "latent-space--269e1d57",
+    "first_seen_date": "2026-12-18"
+  },
   "https://www.tobyord.com/writing/swarm-scaling": {
     "article_id": "import-ai--525b414f",
     "first_seen_date": "2026-12-06"
@@ -23529,6 +23776,11 @@
   "https://www.twitch.tv/ai_diplomacy/clip/StylishPleasantSowPMSTwin-AyEMUIrw5r7eavf6": {
     "article_id": "latent-space--a7d6a067",
     "first_seen_date": "2026-09-23"
+  },
+  "https://www.uber.com/us/en/blog/efficient-software-factory": {
+    "article_id": null,
+    "first_seen_date": "2026-12-18",
+    "status": "fetch_failed"
   },
   "https://www.understandingai.org/p/i-got-fooled-by-ai-for-science-hypeheres": {
     "article_id": "ai-snake-oil--135e410c",

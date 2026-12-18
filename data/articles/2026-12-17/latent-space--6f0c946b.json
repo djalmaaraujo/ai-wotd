@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--6f0c946b",
+  "author": null,
+  "content_chars": 15759,
+  "content_sha256": "c61bd34589266aa2a2ffe2434717b0ae03a35d6e948006a2673432bd80dca3f0",
+  "content_tokens": 3939,
+  "fetched_at": "2026-12-18T12:39:20Z",
+  "kind": "article",
+  "published_at": "2026-12-17T14:07:52+00:00",
+  "snippet": "Today, we introduced raven-1 , a model specifically designed to evaluate agent trajectories. It delivers frontier performance for analyzing agent trajectories at a fraction of the cost of existing LLMs and decision models. We call this class of models Trajectory Models because…",
+  "source_id": "latent-space",
+  "title": "How we built raven-1 to evaluate million-token agent trajectories",
+  "top_terms": [
+    [
+      "trajectory",
+      42
+    ],
+    [
+      "model",
+      38
+    ],
+    [
+      "agent",
+      30
+    ],
+    [
+      "trajectories",
+      30
+    ],
+    [
+      "raven-1",
+      26
+    ],
+    [
+      "cost",
+      18
+    ],
+    [
+      "projection",
+      17
+    ],
+    [
+      "questions",
+      17
+    ],
+    [
+      "tokens",
+      17
+    ],
+    [
+      "decision",
+      15
+    ],
+    [
+      "the trajectory",
+      14
+    ],
+    [
+      "evaluation",
+      13
+    ],
+    [
+      "agent trajectories",
+      12
+    ],
+    [
+      "evidence",
+      11
+    ],
+    [
+      "decision model",
+      10
+    ],
+    [
+      "models",
+      10
+    ],
+    [
+      "question",
+      10
+    ],
+    [
+      "the agent",
+      10
+    ],
+    [
+      "token",
+      10
+    ],
+    [
+      "compute",
+      9
+    ]
+  ],
+  "url": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories",
+  "url_canonical": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories",
+  "via_source_id": "latent-space"
+}

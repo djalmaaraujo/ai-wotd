@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--4bbf1318",
+  "author": null,
+  "content_chars": 13304,
+  "content_sha256": "c1e3bc6009f3340db531b82e31f4863eb6573a451044847c89f96d8b5fb546ec",
+  "content_tokens": 3326,
+  "fetched_at": "2026-12-18T12:39:17Z",
+  "kind": "article",
+  "published_at": "2026-12-17T15:00:00+00:00",
+  "snippet": "Summary - Agentic AI pull requests wait 5.3x longer for a reviewer than unassisted ones: 17.6 hours vs 3.4 at the 75th percentile (LinearB 2026 Benchmarks Report). - Only 32.7% of AI-generated pull requests are accepted, against 84.4% for human-written ones, and the fixing lands…",
+  "source_id": "latent-space",
+  "title": "AI Code Review Bottleneck: Why AI Code Waits 5x Longer | LinearB",
+  "top_terms": [
+    [
+      "pull",
+      39
+    ],
+    [
+      "review",
+      33
+    ],
+    [
+      "code",
+      31
+    ],
+    [
+      "pull requests",
+      25
+    ],
+    [
+      "requests",
+      25
+    ],
+    [
+      "engineers",
+      17
+    ],
+    [
+      "agentic",
+      16
+    ],
+    [
+      "human",
+      16
+    ],
+    [
+      "work",
+      15
+    ],
+    [
+      "ai-generated",
+      13
+    ],
+    [
+      "pull request",
+      13
+    ],
+    [
+      "request",
+      13
+    ],
+    [
+      "engineering",
+      12
+    ],
+    [
+      "rate",
+      12
+    ],
+    [
+      "team",
+      12
+    ],
+    [
+      "bottleneck",
+      11
+    ],
+    [
+      "ones",
+      11
+    ],
+    [
+      "survey",
+      11
+    ],
+    [
+      "agent",
+      10
+    ],
+    [
+      "changes",
+      10
+    ]
+  ],
+  "url": "https://linearb.io/resources/ai-code-review-bottleneck",
+  "url_canonical": "https://linearb.io/resources/ai-code-review-bottleneck",
+  "via_source_id": "latent-space"
+}

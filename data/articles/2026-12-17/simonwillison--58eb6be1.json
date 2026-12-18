@@ -1,0 +1,98 @@
+{
+  "article_id": "simonwillison--58eb6be1",
+  "author": "Simon Willison",
+  "content_chars": 1144,
+  "content_sha256": "6662d0c1f86de9c74a0e32017acadfa1ed1b0aa8be47db767663674057d542bc",
+  "content_tokens": 286,
+  "fetched_at": "2026-12-18T12:39:08Z",
+  "kind": "article",
+  "published_at": "2026-12-17T00:42:42+00:00",
+  "snippet": "17th December 2026 Google's re2 library provides a fast and safe regular expression implementation, designed to handle regular expressions from untrusted sources (user-provided expressions, for example) without risk of catastrophic performance edge-cases. It's published as…",
+  "source_id": "simonwillison",
+  "title": "re2-pyodide v1.1.20261208",
+  "top_terms": [
+    [
+      "th",
+      5
+    ],
+    [
+      "december",
+      4
+    ],
+    [
+      "december 2026",
+      4
+    ],
+    [
+      "th december",
+      4
+    ],
+    [
+      "th december 2026",
+      4
+    ],
+    [
+      "platform",
+      3
+    ],
+    [
+      "re2-pyodide",
+      3
+    ],
+    [
+      "emscripten'",
+      2
+    ],
+    [
+      "expressions",
+      2
+    ],
+    [
+      "pyodide",
+      2
+    ],
+    [
+      "pypi",
+      2
+    ],
+    [
+      "re2",
+      2
+    ],
+    [
+      "regular",
+      2
+    ],
+    [
+      "sys",
+      2
+    ],
+    [
+      "adding",
+      1
+    ],
+    [
+      "adding this",
+      1
+    ],
+    [
+      "adding this to",
+      1
+    ],
+    [
+      "almost",
+      1
+    ],
+    [
+      "almost every",
+      1
+    ],
+    [
+      "almost every platform",
+      1
+    ]
+  ],
+  "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
+  "url_canonical": "https://simonwillison.net/2026/Dec/17/re2-pyodide",
+  "via_source_id": null
+}

@@ -1,0 +1,297 @@
+{
+  "candidates": [
+    {
+      "articles": [
+        "latent-space--2ae22397",
+        "latent-space--5f28df4a",
+        "latent-space--a68cded3",
+        "latent-space--f6049c03"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 4,
+      "score": 278.984553,
+      "term": "mistral 5",
+      "tf_today": 47
+    },
+    {
+      "articles": [
+        "latent-space--5405c399",
+        "latent-space--a68cded3"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 188.154318,
+      "term": "conjectures",
+      "tf_today": 40
+    },
+    {
+      "articles": [
+        "latent-space--2ae22397",
+        "latent-space--5f28df4a",
+        "latent-space--a68cded3",
+        "latent-space--f6049c03"
+      ],
+      "avg_tf_baseline": 2.0,
+      "df_today": 4,
+      "score": 187.703424,
+      "term": "mistral",
+      "tf_today": 105
+    },
+    {
+      "articles": [
+        "latent-space--0703f70a",
+        "latent-space--5405c399",
+        "latent-space--a68cded3"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 3,
+      "score": 156.643539,
+      "term": "dna",
+      "tf_today": 32
+    },
+    {
+      "articles": [
+        "latent-space--2ae22397",
+        "latent-space--a68cded3",
+        "latent-space--f6049c03"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 3,
+      "score": 114.033379,
+      "term": "mistral 5 nano",
+      "tf_today": 25
+    },
+    {
+      "articles": [
+        "latent-space--5f28df4a",
+        "latent-space--a68cded3",
+        "latent-space--f6049c03"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 3,
+      "score": 63.463979,
+      "term": "mistral 5 flash",
+      "tf_today": 16
+    },
+    {
+      "articles": [
+        "latent-space--296f657a",
+        "latent-space--9b493cdc",
+        "latent-space--a68cded3"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 3,
+      "score": 58.224363,
+      "term": "basalt-ada",
+      "tf_today": 15
+    },
+    {
+      "articles": [
+        "latent-space--2ae22397",
+        "latent-space--5f28df4a",
+        "latent-space--a68cded3"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 3,
+      "score": 58.224363,
+      "term": "mistralai",
+      "tf_today": 15
+    },
+    {
+      "articles": [
+        "latent-space--2ae22397",
+        "latent-space--5f28df4a",
+        "latent-space--f6049c03"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 3,
+      "score": 58.224363,
+      "term": "runai",
+      "tf_today": 15
+    },
+    {
+      "articles": [
+        "latent-space--2ae22397",
+        "latent-space--5f28df4a",
+        "latent-space--a68cded3",
+        "latent-space--f6049c03"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 4,
+      "score": 58.132811,
+      "term": "mistral5-nemochonk-preview",
+      "tf_today": 14
+    }
+  ],
+  "date": "2026-12-18",
+  "evidence_article_ids": [
+    "latent-space--5405c399",
+    "latent-space--a68cded3"
+  ],
+  "judge": {
+    "input_tokens": 29724,
+    "model": "jev-1.14.0",
+    "pool_size": 59,
+    "signals": {
+      "ai-generated": {
+        "dominance": 2.63,
+        "event": 0.93,
+        "form": 0.75,
+        "novelty": 0.43,
+        "specificity": 0.94
+      },
+      "arabic asr": {
+        "dominance": 1.94,
+        "event": 0.92,
+        "form": 0.86,
+        "novelty": 0.73,
+        "specificity": 1.98
+      },
+      "claude conjectures": {
+        "dominance": 2.92,
+        "event": 0.96,
+        "form": 0.91,
+        "novelty": 0.85,
+        "specificity": 1.99
+      },
+      "conjectures": {
+        "dominance": 2.92,
+        "event": 0.97,
+        "form": 0.89,
+        "novelty": 0.84,
+        "specificity": 1.35
+      },
+      "dna": {
+        "dominance": 2.37,
+        "event": 0.68,
+        "form": 0.71,
+        "novelty": 0.61,
+        "specificity": 0.06
+      },
+      "gene": {
+        "dominance": 2.36,
+        "event": 0.51,
+        "form": 0.86,
+        "novelty": 0.61,
+        "specificity": 0.04
+      },
+      "grants": {
+        "dominance": 2.54,
+        "event": 0.87,
+        "form": 0.78,
+        "novelty": 0.75,
+        "specificity": 0.05
+      },
+      "mistral 5 flash": {
+        "dominance": 2.17,
+        "event": 0.85,
+        "form": 0.92,
+        "novelty": 0.72,
+        "specificity": 2.0
+      },
+      "mistral 5 nano": {
+        "dominance": 2.07,
+        "event": 0.86,
+        "form": 0.91,
+        "novelty": 0.81,
+        "specificity": 2.0
+      },
+      "mistral vibe": {
+        "dominance": 2.39,
+        "event": 0.7,
+        "form": 0.64,
+        "novelty": 0.69,
+        "specificity": 1.0
+      },
+      "mistral5-nemochonk-preview": {
+        "dominance": 2.58,
+        "event": 0.67,
+        "form": 0.77,
+        "novelty": 0.78,
+        "specificity": 2.0
+      },
+      "mistralai": {
+        "dominance": 2.59,
+        "event": 0.85,
+        "form": 0.7,
+        "novelty": 0.63,
+        "specificity": 1.27
+      },
+      "nemochonk": {
+        "dominance": 2.49,
+        "event": 0.86,
+        "form": 0.69,
+        "novelty": 0.84,
+        "specificity": 1.96
+      },
+      "nemochonk-nano-95b-a7b-preview": {
+        "dominance": 2.16,
+        "event": 0.79,
+        "form": 0.74,
+        "novelty": 0.79,
+        "specificity": 2.0
+      },
+      "nemotron": {
+        "dominance": 1.68,
+        "event": 0.81,
+        "form": 0.91,
+        "novelty": 0.8,
+        "specificity": 2.0
+      },
+      "nemotron 3.5 transcribe": {
+        "dominance": 1.87,
+        "event": 0.87,
+        "form": 0.88,
+        "novelty": 0.81,
+        "specificity": 2.0
+      },
+      "nvidia ada lovelace": {
+        "dominance": 1.87,
+        "event": 0.66,
+        "form": 0.82,
+        "novelty": 0.74,
+        "specificity": 1.95
+      },
+      "protein": {
+        "dominance": 2.3,
+        "event": 0.76,
+        "form": 0.91,
+        "novelty": 0.73,
+        "specificity": 0.04
+      },
+      "proteins": {
+        "dominance": 2.33,
+        "event": 0.72,
+        "form": 0.86,
+        "novelty": 0.74,
+        "specificity": 0.03
+      }
+    },
+    "status": "ok",
+    "survivors": [
+      "claude conjectures",
+      "mistral 5 nano",
+      "mistral 5 flash",
+      "nemotron 3.5 transcribe",
+      "arabic asr",
+      "nvidia ada lovelace",
+      "nemotron"
+    ]
+  },
+  "label": "Claude Conjectures",
+  "llm": {
+    "definition": {
+      "references": [
+        "https://www.anthropic.com/conjectures",
+        "https://latent.space/p/ainews-claude-conjectures/"
+      ],
+      "text": "Claude Conjectures is an Anthropic initiative that uses teams of Claude AI agents to autonomously mine public genomic and proteomic datasets, generate millions of research leads, and filter them into a curated set of testable scientific hypotheses. The conjectures are published in an open catalog alongside up to $100 million in grants for external researchers to pursue experimental validation. It represents a production-scale implementation of AI-as-hypothesis-generator in the life sciences."
+    },
+    "generated_at": "2026-12-18T12:39:42.674050+00:00",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "summary": "Anthropic launched Claude Conjectures, an open catalog of 270 AI-generated biological hypotheses distilled from 2.3 million leads produced by Claude agents analyzing public genomic and protein data over an 11-week campaign. The company committed up to $100 million in grants for scientists to experimentally validate the most promising conjectures. This marks a shift from AI-assisted discovery to AI-driven hypothesis generation at scale, mirroring recent efforts in automated theorem proving but applied to molecular biology. Meanwhile, Mistral continues to appear frequently in today's corpus, though the dominant narrative centers on Anthropic's structured pipeline from agent-based literature mining to human-testable conjectures.",
+    "why": "Claude Conjectures trended because Anthropic publicly released a first-of-its-kind catalog of 270 high-confidence biological hypotheses generated entirely by Claude agents, backed by a $100M grant program to fund their experimental validation. The announcement detailed a concrete funnel — 2.3 million leads to 270 conjectures — making it a landmark case study in AI-driven scientific discovery."
+  },
+  "score": 30.37334,
+  "word": "claude conjectures"
+}

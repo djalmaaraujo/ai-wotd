@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--7812a918",
+  "author": null,
+  "content_chars": 22774,
+  "content_sha256": "6bcd27ad1d55ad82e34f84616c4bd20ef8b7f30f0a62b02c65d7aace7055da4f",
+  "content_tokens": 5693,
+  "fetched_at": "2026-12-18T12:39:16Z",
+  "kind": "article",
+  "published_at": "2026-12-17T15:00:00+00:00",
+  "snippet": "On this page AI telemetry tells us which models our agents use and what they cost, but not what we are paying them to do. We built a semantic layer that turns agent traces into the record of purpose, outcome, and cost needed for ROI attribution. The pipeline builds this semantic…",
+  "source_id": "latent-space",
+  "title": "Building the missing layer between AI spend and ROI · Ramp Labs Research",
+  "top_terms": [
+    [
+      "work",
+      78
+    ],
+    [
+      "run",
+      35
+    ],
+    [
+      "model",
+      33
+    ],
+    [
+      "spend",
+      33
+    ],
+    [
+      "inspect",
+      28
+    ],
+    [
+      "item",
+      23
+    ],
+    [
+      "runs",
+      23
+    ],
+    [
+      "session",
+      22
+    ],
+    [
+      "backend",
+      21
+    ],
+    [
+      "sessions",
+      20
+    ],
+    [
+      "labels",
+      19
+    ],
+    [
+      "work item",
+      19
+    ],
+    [
+      "product",
+      18
+    ],
+    [
+      "technical",
+      18
+    ],
+    [
+      "the work",
+      18
+    ],
+    [
+      "frontend",
+      16
+    ],
+    [
+      "items",
+      16
+    ],
+    [
+      "work items",
+      16
+    ],
+    [
+      "agent",
+      15
+    ],
+    [
+      "domain",
+      15
+    ]
+  ],
+  "url": "https://labs.ramp.com/research/building-the-missing-layer-between-ai-spend-and-roi",
+  "url_canonical": "https://labs.ramp.com/research/building-the-missing-layer-between-ai-spend-and-roi",
+  "via_source_id": "latent-space"
+}

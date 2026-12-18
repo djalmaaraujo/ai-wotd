@@ -1,0 +1,98 @@
+{
+  "article_id": "huggingface-blog--6e706e6d",
+  "author": "Hugging Face Blog",
+  "content_chars": 18493,
+  "content_sha256": "513a3afa25cd925d5ba2902551bee2f1a1e22c347fb084df0fad9e65e353292a",
+  "content_tokens": 4623,
+  "fetched_at": "2026-12-18T12:38:48Z",
+  "kind": "article",
+  "published_at": "2026-12-18T05:00:13+00:00",
+  "snippet": "If the prompt already says “Use Arabic script only,” does it matter whether it’s written in English or Arabic? For Arabic transcription, it’s worth testing both. On the 6,189-clip SADA test set, NVIDIA Nemotron 3.5 Transcribe’s word error rate (WER) was 19.9% lower with the…",
+  "source_id": "huggingface-blog",
+  "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+  "top_terms": [
+    [
+      "arabic",
+      73
+    ],
+    [
+      "english",
+      38
+    ],
+    [
+      "instruction",
+      36
+    ],
+    [
+      "wer",
+      33
+    ],
+    [
+      "clips",
+      29
+    ],
+    [
+      "language",
+      25
+    ],
+    [
+      "prompt",
+      25
+    ],
+    [
+      "audio",
+      23
+    ],
+    [
+      "model",
+      21
+    ],
+    [
+      "points",
+      18
+    ],
+    [
+      "sada",
+      15
+    ],
+    [
+      "the arabic",
+      15
+    ],
+    [
+      "nemotron",
+      14
+    ],
+    [
+      "script",
+      14
+    ],
+    [
+      "test",
+      14
+    ],
+    [
+      "arabic instruction",
+      13
+    ],
+    [
+      "comparison",
+      13
+    ],
+    [
+      "nemotron 3.5",
+      13
+    ],
+    [
+      "instructions",
+      12
+    ],
+    [
+      "speech",
+      12
+    ]
+  ],
+  "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+  "url_canonical": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+  "via_source_id": null
+}

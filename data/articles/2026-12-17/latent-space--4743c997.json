@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--4743c997",
+  "author": null,
+  "content_chars": 10311,
+  "content_sha256": "2d46d2330bda92c40f31babb29abf6320c54bdae255d17c0ceedf6ba7844b76c",
+  "content_tokens": 2577,
+  "fetched_at": "2026-12-18T12:39:18Z",
+  "kind": "article",
+  "published_at": "2026-12-17T15:00:00+00:00",
+  "snippet": "On December 8, 2026, Iru's machine-learning malware classifier flagged a macOS application that 0 of 59 antivirus engines on VirusTotal detected as of December 10. Reversing it uncovered a backdoor we call DotNetAgent, and its infrastructure led us back to an Iranian espionage…",
+  "source_id": "latent-space",
+  "title": "Black October: The haystack doubled… but what about the needles?",
+  "top_terms": [
+    [
+      "cves",
+      23
+    ],
+    [
+      "october",
+      15
+    ],
+    [
+      "kev",
+      12
+    ],
+    [
+      "exploitation",
+      9
+    ],
+    [
+      "exploited",
+      9
+    ],
+    [
+      "additions",
+      8
+    ],
+    [
+      "confirmed",
+      8
+    ],
+    [
+      "cve",
+      7
+    ],
+    [
+      "bugs",
+      6
+    ],
+    [
+      "days",
+      5
+    ],
+    [
+      "iru",
+      5
+    ],
+    [
+      "kev additions",
+      5
+    ],
+    [
+      "nvd",
+      5
+    ],
+    [
+      "risk",
+      5
+    ],
+    [
+      "roughly",
+      5
+    ],
+    [
+      "share",
+      5
+    ],
+    [
+      "three",
+      5
+    ],
+    [
+      "volume",
+      5
+    ],
+    [
+      "already",
+      4
+    ],
+    [
+      "confirmed exploitation",
+      4
+    ]
+  ],
+  "url": "https://www.iru.com/blog/black-october",
+  "url_canonical": "https://www.iru.com/blog/black-october",
+  "via_source_id": "latent-space"
+}

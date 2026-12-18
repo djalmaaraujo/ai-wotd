@@ -1,0 +1,98 @@
+{
+  "article_id": "huggingface-blog--0132d550",
+  "author": "Hugging Face Blog",
+  "content_chars": 19065,
+  "content_sha256": "c220090b0d3e709f65241130a4401c623c60239b27b5e31c7fbbd48d61bf6c38",
+  "content_tokens": 4766,
+  "fetched_at": "2026-12-18T12:38:49Z",
+  "kind": "article",
+  "published_at": "2026-12-17T00:00:00+00:00",
+  "snippet": "We show how a simple training recipe can turn open models into effective teammates, matching the performance of larger swarms with a fraction of the tokens. In an agent swarm, multiple agents work towards a common goal in parallel, exploring different approaches and building on…",
+  "source_id": "huggingface-blog",
+  "title": "SmolSwarm: learning to collaborate through self-distillation",
+  "top_terms": [
+    [
+      "agents",
+      58
+    ],
+    [
+      "training",
+      31
+    ],
+    [
+      "agent",
+      25
+    ],
+    [
+      "accuracy",
+      24
+    ],
+    [
+      "team",
+      24
+    ],
+    [
+      "four",
+      19
+    ],
+    [
+      "tokens",
+      19
+    ],
+    [
+      "trajectories",
+      18
+    ],
+    [
+      "swarm",
+      17
+    ],
+    [
+      "problems",
+      16
+    ],
+    [
+      "message",
+      15
+    ],
+    [
+      "problem",
+      14
+    ],
+    [
+      "single",
+      14
+    ],
+    [
+      "teammates",
+      13
+    ],
+    [
+      "answer",
+      12
+    ],
+    [
+      "model",
+      12
+    ],
+    [
+      "collaboration",
+      11
+    ],
+    [
+      "smolswarm-9b",
+      11
+    ],
+    [
+      "board",
+      10
+    ],
+    [
+      "single agent",
+      10
+    ]
+  ],
+  "url": "https://huggingface.co/blog/smolswarm",
+  "url_canonical": "https://huggingface.co/blog/smolswarm",
+  "via_source_id": null
+}

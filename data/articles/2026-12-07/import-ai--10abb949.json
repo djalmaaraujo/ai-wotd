@@ -1,0 +1,98 @@
+{
+  "article_id": "import-ai--10abb949",
+  "author": null,
+  "content_chars": 2268,
+  "content_sha256": "c5a801f34d91285c4d1ecc90e70b98c17a671cd2ccfc453362624e77f6a8954a",
+  "content_tokens": 567,
+  "fetched_at": "2026-12-18T12:38:51Z",
+  "kind": "article",
+  "published_at": "2026-12-07T14:02:45+00:00",
+  "snippet": "Computer Science > Cryptography and Security Title:Passing the Test You Trained On: Re-evaluating Prompt-Injection Detectors for LLM Agents View PDF HTML (experimental)Abstract:LLM agents increasingly screen tool outputs with small prompt-injection detectors, and teams choose…",
+  "source_id": "import-ai",
+  "title": "[2610.03448] Passing the Test You Trained On: Re-evaluating Prompt-Injection Detectors for LLM Agents",
+  "top_terms": [
+    [
+      "outputs",
+      7
+    ],
+    [
+      "tool",
+      6
+    ],
+    [
+      "benchmarks",
+      5
+    ],
+    [
+      "detector",
+      5
+    ],
+    [
+      "detectors",
+      5
+    ],
+    [
+      "llm",
+      5
+    ],
+    [
+      "tool outputs",
+      5
+    ],
+    [
+      "trained",
+      5
+    ],
+    [
+      "trained on",
+      5
+    ],
+    [
+      "agent",
+      4
+    ],
+    [
+      "arxivlabs",
+      4
+    ],
+    [
+      "bipia",
+      4
+    ],
+    [
+      "data",
+      4
+    ],
+    [
+      "agent benchmarks",
+      3
+    ],
+    [
+      "agentdojo",
+      3
+    ],
+    [
+      "agents",
+      3
+    ],
+    [
+      "catches",
+      3
+    ],
+    [
+      "community",
+      3
+    ],
+    [
+      "false-positive",
+      3
+    ],
+    [
+      "inputs",
+      3
+    ]
+  ],
+  "url": "https://arxiv.org/abs/2610.03448",
+  "url_canonical": "https://arxiv.org/abs/2610.03448",
+  "via_source_id": "import-ai"
+}

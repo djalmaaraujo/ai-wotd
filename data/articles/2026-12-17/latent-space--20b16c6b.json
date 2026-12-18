@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--20b16c6b",
+  "author": null,
+  "content_chars": 13344,
+  "content_sha256": "a5ba129dd1f458cc1ecf5f4cd88e71b5e31fce86ff70baedd2c0d0146401aaa3",
+  "content_tokens": 3336,
+  "fetched_at": "2026-12-18T12:39:19Z",
+  "kind": "article",
+  "published_at": "2026-12-17T14:07:52+00:00",
+  "snippet": "Over the past year, we've observed several engineering organizations building internal coding agents that operate alongside their development teams. Stripe developed Minions, Ramp built Inspect, and Coinbase created Cloudbot. These systems integrate into existing workflows…",
+  "source_id": "latent-space",
+  "title": "Open SWE: An Open-Source Framework for Internal Coding Agents",
+  "top_terms": [
+    [
+      "agents",
+      30
+    ],
+    [
+      "open",
+      25
+    ],
+    [
+      "agent",
+      20
+    ],
+    [
+      "open swe",
+      18
+    ],
+    [
+      "swe",
+      18
+    ],
+    [
+      "context",
+      17
+    ],
+    [
+      "slack",
+      16
+    ],
+    [
+      "deep",
+      15
+    ],
+    [
+      "middleware",
+      15
+    ],
+    [
+      "deep agents",
+      13
+    ],
+    [
+      "sandbox",
+      13
+    ],
+    [
+      "linear",
+      12
+    ],
+    [
+      "github",
+      11
+    ],
+    [
+      "internal",
+      11
+    ],
+    [
+      "pr",
+      11
+    ],
+    [
+      "tools",
+      11
+    ],
+    [
+      "the agent",
+      10
+    ],
+    [
+      "tool",
+      10
+    ],
+    [
+      "file",
+      8
+    ],
+    [
+      "framework",
+      8
+    ]
+  ],
+  "url": "https://www.langchain.com/blog/open-swe-an-open-source-framework-for-internal-coding-agents",
+  "url_canonical": "https://www.langchain.com/blog/open-swe-an-open-source-framework-for-internal-coding-agents",
+  "via_source_id": "latent-space"
+}

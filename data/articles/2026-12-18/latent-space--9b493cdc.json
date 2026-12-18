@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--9b493cdc",
+  "author": null,
+  "content_chars": 6795,
+  "content_sha256": "8794af0ef195d3b8ed84df2a8a51ffa11d47f2bcaf77c9b4eca777b013031309",
+  "content_tokens": 1698,
+  "fetched_at": "2026-12-18T12:39:13Z",
+  "kind": "article",
+  "published_at": "2026-12-18T03:39:31+00:00",
+  "snippet": "Basalt-Ampere is the community NVIDIA Ampere (sm_86 — RTX 3090, RTX 3080, RTX A6000, etc.) fork of KurrynDev13/Basalt-Ada (v0.7.2-ada.6 ), built on upstream Basalt. It is a local 3-tier inference engine (VRAM, system RAM, and NVMe SSD) for large language models…",
+  "source_id": "latent-space",
+  "title": "GitHub - dunkman/Basalt-Ampere: Standalone NVIDIA Ampere (sm_86) fork of Basalt-Ada (all 10 models, RTX 3090/3080/A6000) · GitHub",
+  "top_terms": [
+    [
+      "models",
+      15
+    ],
+    [
+      "precision",
+      12
+    ],
+    [
+      "basalt",
+      10
+    ],
+    [
+      "flash",
+      10
+    ],
+    [
+      "sm",
+      10
+    ],
+    [
+      "face",
+      9
+    ],
+    [
+      "gb",
+      9
+    ],
+    [
+      "hugging",
+      9
+    ],
+    [
+      "hugging face",
+      9
+    ],
+    [
+      "vram",
+      9
+    ],
+    [
+      "ampere",
+      8
+    ],
+    [
+      "basalt-ampere",
+      8
+    ],
+    [
+      "rtx",
+      8
+    ],
+    [
+      "build",
+      7
+    ],
+    [
+      "qwen3.8",
+      7
+    ],
+    [
+      "yes",
+      7
+    ],
+    [
+      "basalt-ada",
+      6
+    ],
+    [
+      "dflash",
+      6
+    ],
+    [
+      "dflash 2",
+      6
+    ],
+    [
+      "model",
+      6
+    ]
+  ],
+  "url": "https://github.com/dunkman/Basalt-Ampere",
+  "url_canonical": "https://github.com/dunkman/Basalt-Ampere",
+  "via_source_id": "latent-space"
+}
