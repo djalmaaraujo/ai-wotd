@@ -1,0 +1,98 @@
+{
+  "article_id": "openai-blog--0fee9005",
+  "author": "OpenAI Blog",
+  "content_chars": 2938,
+  "content_sha256": "7509cee5a78235f1c864cab25d05ec6f21f344e089ff317559a36bbe72190d29",
+  "content_tokens": 734,
+  "fetched_at": "2026-12-19T11:58:37Z",
+  "kind": "article",
+  "published_at": "2026-12-18T00:00:00+00:00",
+  "snippet": "From better models to faster inference with Etched Developing and optimizing kernels for new silicon has traditionally required a deep understanding of the target hardware and painstaking kernel engineering. OpenAI and Etched collaborated to demonstrate how our models can…",
+  "source_id": "openai-blog",
+  "title": "From better models to faster inference with Etched",
+  "top_terms": [
+    [
+      "models",
+      15
+    ],
+    [
+      "etched",
+      8
+    ],
+    [
+      "our models",
+      8
+    ],
+    [
+      "hardware",
+      6
+    ],
+    [
+      "inference",
+      6
+    ],
+    [
+      "performance",
+      6
+    ],
+    [
+      "hours",
+      5
+    ],
+    [
+      "kernel",
+      5
+    ],
+    [
+      "model",
+      5
+    ],
+    [
+      "optimized",
+      5
+    ],
+    [
+      "across",
+      4
+    ],
+    [
+      "architecture",
+      4
+    ],
+    [
+      "decode",
+      4
+    ],
+    [
+      "prefill",
+      4
+    ],
+    [
+      "compute",
+      3
+    ],
+    [
+      "data",
+      3
+    ],
+    [
+      "faster",
+      3
+    ],
+    [
+      "given",
+      3
+    ],
+    [
+      "models can",
+      3
+    ],
+    [
+      "models to",
+      3
+    ]
+  ],
+  "url": "https://openai.com/index/faster-inference-with-etched",
+  "url_canonical": "https://openai.com/index/faster-inference-with-etched",
+  "via_source_id": null
+}

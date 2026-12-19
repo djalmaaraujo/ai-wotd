@@ -1,0 +1,98 @@
+{
+  "article_id": "google-research--5b79d8a1",
+  "author": "Google Research Blog",
+  "content_chars": 12127,
+  "content_sha256": "155d8672352616beb2b7ffe07ae3b569c8e8e2656f7e1fe79eb05e4dadce4e84",
+  "content_tokens": 3031,
+  "fetched_at": "2026-12-19T11:58:52Z",
+  "kind": "article",
+  "published_at": "2026-12-18T16:53:57+00:00",
+  "snippet": "December 18, 2026 Peggy Bui, Product Manager, and Andy Gao, Research Scientist, Google Research We introduce Model Specializer, an experimental autonomous agent research system that enables domain experts to adapt LLMs on their own data through automated data checks, prompt…",
+  "source_id": "google-research",
+  "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+  "top_terms": [
+    [
+      "model",
+      25
+    ],
+    [
+      "model specializer",
+      17
+    ],
+    [
+      "specializer",
+      17
+    ],
+    [
+      "data",
+      15
+    ],
+    [
+      "models",
+      14
+    ],
+    [
+      "across",
+      13
+    ],
+    [
+      "pts",
+      10
+    ],
+    [
+      "clinical",
+      9
+    ],
+    [
+      "research",
+      9
+    ],
+    [
+      "system",
+      8
+    ],
+    [
+      "test",
+      8
+    ],
+    [
+      "agent",
+      7
+    ],
+    [
+      "datasets",
+      7
+    ],
+    [
+      "automated",
+      6
+    ],
+    [
+      "engineering",
+      6
+    ],
+    [
+      "learning",
+      6
+    ],
+    [
+      "machine",
+      6
+    ],
+    [
+      "machine learning",
+      6
+    ],
+    [
+      "raw",
+      6
+    ],
+    [
+      "simulated",
+      6
+    ]
+  ],
+  "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+  "url_canonical": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer",
+  "via_source_id": null
+}

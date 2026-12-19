@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--96532a40",
+  "author": null,
+  "content_chars": 37672,
+  "content_sha256": "473a5eda7c729829f28cac1c3c8f4f36c3bcc05ce89be415a9425f6b93421643",
+  "content_tokens": 9418,
+  "fetched_at": "2026-12-19T11:58:58Z",
+  "kind": "article",
+  "published_at": "2026-12-19T06:17:33+00:00",
+  "snippet": "GPT-Live delegates reasoning and tool use to a backend while it manages the spoken conversation. Backend work can run through the configured Responses model or, with client delegation, any model, agent, or service your application operates. In either mode, your application owns…",
+  "source_id": "latent-space",
+  "title": "Delegation and tools in GPT-Live | OpenAI API",
+  "top_terms": [
+    [
+      "delegation",
+      104
+    ],
+    [
+      "session",
+      84
+    ],
+    [
+      "backend",
+      72
+    ],
+    [
+      "responses",
+      62
+    ],
+    [
+      "send",
+      55
+    ],
+    [
+      "id",
+      54
+    ],
+    [
+      "event",
+      50
+    ],
+    [
+      "application",
+      47
+    ],
+    [
+      "model",
+      47
+    ],
+    [
+      "live",
+      44
+    ],
+    [
+      "tool",
+      43
+    ],
+    [
+      "response",
+      41
+    ],
+    [
+      "append",
+      38
+    ],
+    [
+      "gpt-live",
+      38
+    ],
+    [
+      "client",
+      37
+    ],
+    [
+      "results",
+      35
+    ],
+    [
+      "your application",
+      35
+    ],
+    [
+      "the backend",
+      31
+    ],
+    [
+      "type",
+      30
+    ],
+    [
+      "call",
+      28
+    ]
+  ],
+  "url": "https://developers.openai.com/api/docs/guides/live-delegation",
+  "url_canonical": "https://developers.openai.com/api/docs/guides/live-delegation",
+  "via_source_id": "latent-space"
+}

@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--312cafc4",
+  "author": null,
+  "content_chars": 37277,
+  "content_sha256": "743da96e3d42fc7e4c5c5c6e73ad86680286bd005f2598ecb361623a59a6184d",
+  "content_tokens": 9319,
+  "fetched_at": "2026-12-19T11:58:59Z",
+  "kind": "article",
+  "published_at": "2026-12-19T06:17:33+00:00",
+  "snippet": "After connecting to GPT-Live, use session events to add context, display transcripts, and manage the connection. GPT-Live can listen and speak at the same time. Track transcript text, played audio, and backend task progress separately so your interface can show what the…",
+  "source_id": "latent-space",
+  "title": "Managing GPT-Live sessions | OpenAI API",
+  "top_terms": [
+    [
+      "session",
+      191
+    ],
+    [
+      "event",
+      51
+    ],
+    [
+      "audio",
+      44
+    ],
+    [
+      "id",
+      44
+    ],
+    [
+      "application",
+      41
+    ],
+    [
+      "the session",
+      41
+    ],
+    [
+      "connection",
+      36
+    ],
+    [
+      "natural",
+      34
+    ],
+    [
+      "input",
+      32
+    ],
+    [
+      "conversation",
+      31
+    ],
+    [
+      "start",
+      31
+    ],
+    [
+      "keep",
+      30
+    ],
+    [
+      "context",
+      29
+    ],
+    [
+      "send",
+      29
+    ],
+    [
+      "fork",
+      28
+    ],
+    [
+      "speech",
+      28
+    ],
+    [
+      "your application",
+      28
+    ],
+    [
+      "type",
+      27
+    ],
+    [
+      "voice",
+      26
+    ],
+    [
+      "delegation",
+      25
+    ]
+  ],
+  "url": "https://developers.openai.com/api/docs/guides/live-conversations",
+  "url_canonical": "https://developers.openai.com/api/docs/guides/live-conversations",
+  "via_source_id": "latent-space"
+}

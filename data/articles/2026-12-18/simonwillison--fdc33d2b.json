@@ -1,0 +1,98 @@
+{
+  "article_id": "simonwillison--fdc33d2b",
+  "author": "Simon Willison",
+  "content_chars": 730,
+  "content_sha256": "fcb7d842d55c5ba9596414810cea480ecf0a99187341a50c1b6f2ca10c920d6e",
+  "content_tokens": 182,
+  "fetched_at": "2026-12-19T11:58:54Z",
+  "kind": "article",
+  "published_at": "2026-12-18T15:33:37+00:00",
+  "snippet": "18th December 2026 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @hookimpl def actor_from_request(): return {\"id\": \"root\"} I found myself wanting this for my local development servers - running this to get a root session for…",
+  "source_id": "simonwillison",
+  "title": "datasette-unsafe-root-for-all 0.1a0",
+  "top_terms": [
+    [
+      "th",
+      5
+    ],
+    [
+      "december",
+      4
+    ],
+    [
+      "december 2026",
+      4
+    ],
+    [
+      "th december",
+      4
+    ],
+    [
+      "th december 2026",
+      4
+    ],
+    [
+      "datasette",
+      3
+    ],
+    [
+      "datasette-unsafe-root-for-all",
+      2
+    ],
+    [
+      "hookimpl",
+      2
+    ],
+    [
+      "root",
+      2
+    ],
+    [
+      "running",
+      2
+    ],
+    [
+      "a0",
+      1
+    ],
+    [
+      "a0 18",
+      1
+    ],
+    [
+      "a0 18 th",
+      1
+    ],
+    [
+      "actor",
+      1
+    ],
+    [
+      "all requests",
+      1
+    ],
+    [
+      "all requests is",
+      1
+    ],
+    [
+      "and bluesky",
+      1
+    ],
+    [
+      "app",
+      1
+    ],
+    [
+      "app for",
+      1
+    ],
+    [
+      "app for running",
+      1
+    ]
+  ],
+  "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+  "url_canonical": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all",
+  "via_source_id": null
+}

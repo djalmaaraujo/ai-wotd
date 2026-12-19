@@ -1,0 +1,98 @@
+{
+  "article_id": "simonwillison--02440695",
+  "author": "Simon Willison",
+  "content_chars": 843,
+  "content_sha256": "dbd107e1d1dca58fed8f94aa7fab19abab69b126bae8dd8412be663ef7ff4421",
+  "content_tokens": 210,
+  "fetched_at": "2026-12-19T11:58:54Z",
+  "kind": "article",
+  "published_at": "2026-12-18T17:30:39+00:00",
+  "snippet": "18th December 2026 See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own. You can use it in pyproject.toml like this…",
+  "source_id": "simonwillison",
+  "title": "ijson-pyodide 3.6.0.post1",
+  "top_terms": [
+    [
+      "th",
+      5
+    ],
+    [
+      "december",
+      4
+    ],
+    [
+      "december 2026",
+      4
+    ],
+    [
+      "th december",
+      4
+    ],
+    [
+      "th december 2026",
+      4
+    ],
+    [
+      "datasette",
+      2
+    ],
+    [
+      "dependencies",
+      2
+    ],
+    [
+      "emscripten'",
+      2
+    ],
+    [
+      "ijson",
+      2
+    ],
+    [
+      "ijson-pyodide",
+      2
+    ],
+    [
+      "platform",
+      2
+    ],
+    [
+      "pyodide",
+      2
+    ],
+    [
+      "pyodide wheel",
+      2
+    ],
+    [
+      "sys",
+      2
+    ],
+    [
+      "wheel",
+      2
+    ],
+    [
+      "alse",
+      1
+    ],
+    [
+      "alse re2-pyodide",
+      1
+    ],
+    [
+      "alse re2-pyodide the",
+      1
+    ],
+    [
+      "and bluesky",
+      1
+    ],
+    [
+      "app",
+      1
+    ]
+  ],
+  "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+  "url_canonical": "https://simonwillison.net/2026/Dec/18/ijson-pyodide",
+  "via_source_id": null
+}

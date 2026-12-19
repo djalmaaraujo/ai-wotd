@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--58f6fcab",
+  "author": null,
+  "content_chars": 9369,
+  "content_sha256": "7b6d0c4a43a302bc4ba8ca1149aa97536f52e8985a9f14cd01bdf37b2623a49e",
+  "content_tokens": 2342,
+  "fetched_at": "2026-12-19T11:58:59Z",
+  "kind": "article",
+  "published_at": "2026-12-19T06:17:33+00:00",
+  "snippet": "Flagship models For models and service tiers with Long rates, use Short for requests with up to 272,000 input tokens, including cached input. Above 272,000 input tokens, Long rates apply to all input and output tokens in that request. | Model | Input | Output | Cached input |…",
+  "source_id": "latent-space",
+  "title": "Pricing | OpenAI API",
+  "top_terms": [
+    [
+      "long",
+      103
+    ],
+    [
+      "short",
+      103
+    ],
+    [
+      "input",
+      30
+    ],
+    [
+      "model",
+      24
+    ],
+    [
+      "audio",
+      15
+    ],
+    [
+      "tokens",
+      14
+    ],
+    [
+      "gpt-6.2",
+      13
+    ],
+    [
+      "search",
+      13
+    ],
+    [
+      "models",
+      12
+    ],
+    [
+      "output",
+      12
+    ],
+    [
+      "astra",
+      11
+    ],
+    [
+      "cached",
+      11
+    ],
+    [
+      "cached input",
+      11
+    ],
+    [
+      "minute",
+      11
+    ],
+    [
+      "rates",
+      11
+    ],
+    [
+      "write",
+      10
+    ],
+    [
+      "gb",
+      9
+    ],
+    [
+      "gpt-6.3",
+      9
+    ],
+    [
+      "sol",
+      7
+    ],
+    [
+      "image",
+      6
+    ]
+  ],
+  "url": "https://developers.openai.com/api/docs/pricing",
+  "url_canonical": "https://developers.openai.com/api/docs/pricing",
+  "via_source_id": "latent-space"
+}

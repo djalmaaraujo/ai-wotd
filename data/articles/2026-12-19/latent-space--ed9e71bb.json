@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--ed9e71bb",
+  "author": null,
+  "content_chars": 4970,
+  "content_sha256": "6e3aa5fb2ab7559ddce4c58494599f96b828bf202a918cecc281fe53c7d7b9f7",
+  "content_tokens": 1242,
+  "fetched_at": "2026-12-19T11:58:58Z",
+  "kind": "article",
+  "published_at": "2026-12-19T06:17:33+00:00",
+  "snippet": "GPT-Live handles a spoken conversation while a backend agent looks up information, uses tools, and completes tasks. It can listen while speaking (full duplex). Sending work to the backend is called delegation. With GPT-Live-1.2, callers can share live video while they talk. Try…",
+  "source_id": "latent-space",
+  "title": "Getting started with GPT-Live | OpenAI API",
+  "top_terms": [
+    [
+      "backend",
+      16
+    ],
+    [
+      "gpt-live",
+      16
+    ],
+    [
+      "conversation",
+      10
+    ],
+    [
+      "session",
+      10
+    ],
+    [
+      "delegation",
+      9
+    ],
+    [
+      "the backend",
+      9
+    ],
+    [
+      "connection",
+      8
+    ],
+    [
+      "audio",
+      7
+    ],
+    [
+      "connect",
+      7
+    ],
+    [
+      "choose",
+      6
+    ],
+    [
+      "video",
+      6
+    ],
+    [
+      "application",
+      5
+    ],
+    [
+      "microphone",
+      5
+    ],
+    [
+      "model",
+      5
+    ],
+    [
+      "openai",
+      5
+    ],
+    [
+      "the session",
+      5
+    ],
+    [
+      "tools",
+      5
+    ],
+    [
+      "voice",
+      5
+    ],
+    [
+      "your application",
+      5
+    ],
+    [
+      "agent",
+      4
+    ]
+  ],
+  "url": "https://developers.openai.com/api/docs/guides/live",
+  "url_canonical": "https://developers.openai.com/api/docs/guides/live",
+  "via_source_id": "latent-space"
+}

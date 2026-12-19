@@ -4,7 +4,14 @@
     <title>AI Word Of The Day</title>
     <link>https://djalmaaraujo.github.io/ai-wotd/</link>
     <description>Daily AI term picked from RSS, newsletters, and X.</description>
-    <lastBuildDate>2026-12-18T12:39:44+00:00</lastBuildDate>
+    <lastBuildDate>2026-12-19T11:59:43+00:00</lastBuildDate>
+    <item>
+      <title>GPT-Live (2026-12-19)</title>
+      <link>https://djalmaaraujo.github.io/ai-wotd/d/2026-12-19/</link>
+      <guid isPermaLink="false">wotd-2026-12-19</guid>
+      <pubDate>2026-12-19</pubDate>
+      <description>GPT-Live trended today because OpenAI published a system card for GPT-Live-1.2 highlighting full-duplex video capabilities, released updated API guides for session management and delegation, and launched interactive training materials — all signaling a major push for real-time multimodal voice applications.</description>
+    </item>
     <item>
       <title>Claude Conjectures (2026-12-18)</title>
       <link>https://djalmaaraujo.github.io/ai-wotd/d/2026-12-18/</link>
@@ -347,13 +354,6 @@
       <guid isPermaLink="false">wotd-2026-10-26</guid>
       <pubDate>2026-10-26</pubDate>
       <description>Word of the day: None</description>
-    </item>
-    <item>
-      <title>Kimi K3.1 Pro (2026-10-24)</title>
-      <link>https://djalmaaraujo.github.io/ai-wotd/d/2026-10-24/</link>
-      <guid isPermaLink="false">wotd-2026-10-24</guid>
-      <pubDate>2026-10-24</pubDate>
-      <description>Kimi K3.1 Pro trended because Moonshot AI announced a new open-weight model that beats the Fable 5.1 benchmark — a milestone previously expected only from closed-source labs — and committed to releasing full weights within weeks. The combination of a 1M-token context, highspeed API variant, and immediate availability across multiple platforms amplified developer interest.</description>
     </item>
   </channel>
 </rss>

@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--1bd68e59",
+  "author": null,
+  "content_chars": 4932,
+  "content_sha256": "2afe0aee59ae8ad10c0d3a4e9aff03f8f76c9be79e73b3a27b83a5568f976b8c",
+  "content_tokens": 1233,
+  "fetched_at": "2026-12-19T11:59:06Z",
+  "kind": "article",
+  "published_at": "2026-12-18T15:00:00+00:00",
+  "snippet": "| Production debugging | 63.6 | 0.57 | Speed | Fix first | 1 | High impact, low favorability | |---| | Decision-making | 66.7 | 0.5 | Speed | Maintain | 2 | High impact, high favorability | |---| | Documentation | 61.5 | 0.47 | Speed | Fix first | 3 | High impact, low…",
+  "source_id": "latent-space",
+  "title": "The Atlassian AI SDLC Index - Inside Atlassian",
+  "top_terms": [
+    [
+      "impact",
+      56
+    ],
+    [
+      "high",
+      45
+    ],
+    [
+      "ease",
+      28
+    ],
+    [
+      "ease of",
+      28
+    ],
+    [
+      "favorability",
+      28
+    ],
+    [
+      "high impact",
+      28
+    ],
+    [
+      "lower",
+      28
+    ],
+    [
+      "lower impact",
+      28
+    ],
+    [
+      "speed",
+      18
+    ],
+    [
+      "high favorability",
+      17
+    ],
+    [
+      "maintain",
+      17
+    ],
+    [
+      "delivery",
+      14
+    ],
+    [
+      "ease of delivery",
+      14
+    ],
+    [
+      "ease of release",
+      14
+    ],
+    [
+      "of delivery",
+      14
+    ],
+    [
+      "of release",
+      14
+    ],
+    [
+      "quality",
+      14
+    ],
+    [
+      "release",
+      14
+    ],
+    [
+      "first",
+      11
+    ],
+    [
+      "fix",
+      11
+    ]
+  ],
+  "url": "https://www.atlassian.com/ai-sdlc-index",
+  "url_canonical": "https://www.atlassian.com/ai-sdlc-index",
+  "via_source_id": "latent-space"
+}
