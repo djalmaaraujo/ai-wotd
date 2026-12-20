@@ -1,0 +1,98 @@
+{
+  "article_id": "ahead-of-ai--17cfa24f",
+  "author": null,
+  "content_chars": 1380,
+  "content_sha256": "a865ea040d7cc413d12aa947bd61d317edaacb6d0846302d07b3eb3553677b2f",
+  "content_tokens": 345,
+  "fetched_at": "2026-12-20T12:10:09Z",
+  "kind": "article",
+  "published_at": "2026-12-19T12:51:30+00:00",
+  "snippet": "NVIDIA's vision-language model extends the Nemotron 3 Super backbone with C-RADIO vision encoding and shared-weight multi-token prediction. The figure shows the language backbone, with the vision encoder and MTP omitted. NVIDIA · Fact sheet updated Architecture and…",
+  "source_id": "ahead-of-ai",
+  "title": "Nemotron 3.5 Super VL 120B Architecture | Sebastian Raschka, PhD",
+  "top_terms": [
+    [
+      "nemotron",
+      5
+    ],
+    [
+      "backbone",
+      3
+    ],
+    [
+      "distillation",
+      3
+    ],
+    [
+      "gqa",
+      3
+    ],
+    [
+      "nemotron 3.5",
+      3
+    ],
+    [
+      "super",
+      3
+    ],
+    [
+      "tokens",
+      3
+    ],
+    [
+      "active",
+      2
+    ],
+    [
+      "architecture",
+      2
+    ],
+    [
+      "dimensional",
+      2
+    ],
+    [
+      "mamba-2",
+      2
+    ],
+    [
+      "model",
+      2
+    ],
+    [
+      "moe",
+      2
+    ],
+    [
+      "mtp",
+      2
+    ],
+    [
+      "nemotron 3",
+      2
+    ],
+    [
+      "nemotron 3 super",
+      2
+    ],
+    [
+      "nemotron 3.5 technical",
+      2
+    ],
+    [
+      "report",
+      2
+    ],
+    [
+      "rl",
+      2
+    ],
+    [
+      "sft",
+      2
+    ]
+  ],
+  "url": "https://sebastianraschka.com/llm-architecture-gallery/models/nemotron-3-5-super-vl-120b-a12b",
+  "url_canonical": "https://sebastianraschka.com/llm-architecture-gallery/models/nemotron-3-5-super-vl-120b-a12b",
+  "via_source_id": "ahead-of-ai"
+}

@@ -1,0 +1,98 @@
+{
+  "article_id": "ahead-of-ai--78f09bd6",
+  "author": null,
+  "content_chars": 769,
+  "content_sha256": "01d34e47cbc672af58208afc5a245f3303878dff9f56ff0291dd2e730294f07a",
+  "content_tokens": 192,
+  "fetched_at": "2026-12-20T12:10:10Z",
+  "kind": "article",
+  "published_at": "2026-12-19T12:51:30+00:00",
+  "snippet": "Recursive's coding model uses two dense FFN layers followed by 47 MoE layers. The active-parameter count includes the output head. Recursive · Fact sheet updated Architecture and specifications - Scale - 39.8B total, 2.5B active (6.3% active) - Context (tokens) - 262,144…",
+  "source_id": "ahead-of-ai",
+  "title": "Recursive Flint 40B-A2.5B Architecture | Sebastian Raschka, PhD",
+  "top_terms": [
+    [
+      "layers",
+      4
+    ],
+    [
+      "attention",
+      3
+    ],
+    [
+      "global",
+      3
+    ],
+    [
+      "active",
+      2
+    ],
+    [
+      "architecture",
+      2
+    ],
+    [
+      "gqa",
+      2
+    ],
+    [
+      "license",
+      2
+    ],
+    [
+      "local",
+      2
+    ],
+    [
+      "model",
+      2
+    ],
+    [
+      "moe",
+      2
+    ],
+    [
+      "recursive",
+      2
+    ],
+    [
+      "sliding-window",
+      2
+    ],
+    [
+      "tokens",
+      2
+    ],
+    [
+      "uses",
+      2
+    ],
+    [
+      "active-parameter",
+      1
+    ],
+    [
+      "active-parameter count",
+      1
+    ],
+    [
+      "active-parameter count includes",
+      1
+    ],
+    [
+      "and sliding-window",
+      1
+    ],
+    [
+      "and specifications",
+      1
+    ],
+    [
+      "apache",
+      1
+    ]
+  ],
+  "url": "https://sebastianraschka.com/llm-architecture-gallery/models/recursive-flint-40b-a2-5b",
+  "url_canonical": "https://sebastianraschka.com/llm-architecture-gallery/models/recursive-flint-40b-a2-5b",
+  "via_source_id": "ahead-of-ai"
+}

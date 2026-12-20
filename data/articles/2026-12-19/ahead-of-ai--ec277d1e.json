@@ -1,0 +1,98 @@
+{
+  "article_id": "ahead-of-ai--ec277d1e",
+  "author": null,
+  "content_chars": 1281,
+  "content_sha256": "93eae3e9942a4627a8c4bbaa2e61b0f3ddbcb6fdfe4747f63abfe095c5e23b2d",
+  "content_tokens": 320,
+  "fetched_at": "2026-12-20T12:10:08Z",
+  "kind": "article",
+  "published_at": "2026-12-19T12:51:30+00:00",
+  "snippet": "Catching up on the 10 (!) open LLM architecture releases from the past month. Quite a lot happened in October. I guess we can call it “Open October”! - Kolibri-1 (78B): A notable model from Germany. Features classic Grouped Query Attention (GQA) and Sliding Window Attention…",
+  "source_id": "ahead-of-ai",
+  "title": "Open October LLM Architecture Notes | Sebastian Raschka, PhD",
+  "top_terms": [
+    [
+      "attention",
+      9
+    ],
+    [
+      "architecture",
+      5
+    ],
+    [
+      "open",
+      5
+    ],
+    [
+      "gqa",
+      4
+    ],
+    [
+      "swa",
+      4
+    ],
+    [
+      "uses",
+      4
+    ],
+    [
+      "october",
+      3
+    ],
+    [
+      "attention module",
+      2
+    ],
+    [
+      "classic",
+      2
+    ],
+    [
+      "combines",
+      2
+    ],
+    [
+      "flash",
+      2
+    ],
+    [
+      "latentmoe",
+      2
+    ],
+    [
+      "layers",
+      2
+    ],
+    [
+      "llm",
+      2
+    ],
+    [
+      "llm architecture",
+      2
+    ],
+    [
+      "minimax",
+      2
+    ],
+    [
+      "mla",
+      2
+    ],
+    [
+      "module",
+      2
+    ],
+    [
+      "muse",
+      2
+    ],
+    [
+      "note",
+      2
+    ]
+  ],
+  "url": "https://sebastianraschka.com/blog/2026/open-october-llm-architecture-releases.html",
+  "url_canonical": "https://sebastianraschka.com/blog/2026/open-october-llm-architecture-releases.html",
+  "via_source_id": "ahead-of-ai"
+}

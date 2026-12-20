@@ -1,0 +1,98 @@
+{
+  "article_id": "ahead-of-ai--efb68d81",
+  "author": null,
+  "content_chars": 1212,
+  "content_sha256": "81c7212b3750cbe70bb877362484b1bf52276a5d5aaecde30bee0bdc79c2b6f2",
+  "content_tokens": 303,
+  "fetched_at": "2026-12-20T12:10:11Z",
+  "kind": "article",
+  "published_at": "2026-12-19T12:51:30+00:00",
+  "snippet": "MiniMax M3 successor with sparse attention in all 60 decoder layers, quantization-aware training, and a DSpark draft head for speculative decoding. MiniMax · Fact sheet updated Architecture and specifications - Scale - 428B total, 23B active (5.4% active) - Context (tokens)…",
+  "source_id": "ahead-of-ai",
+  "title": "MiniMax M3.1-Flash 428B Architecture | Sebastian Raschka, PhD",
+  "top_terms": [
+    [
+      "minimax",
+      10
+    ],
+    [
+      "attention",
+      5
+    ],
+    [
+      "flash",
+      5
+    ],
+    [
+      "m3.1",
+      5
+    ],
+    [
+      "minimax m3.1",
+      5
+    ],
+    [
+      "sparse",
+      5
+    ],
+    [
+      "m3.1 flash",
+      4
+    ],
+    [
+      "minimax m3.1 flash",
+      4
+    ],
+    [
+      "model",
+      4
+    ],
+    [
+      "release",
+      4
+    ],
+    [
+      "sparse attention",
+      4
+    ],
+    [
+      "card",
+      3
+    ],
+    [
+      "model card",
+      3
+    ],
+    [
+      "total",
+      3
+    ],
+    [
+      "active",
+      2
+    ],
+    [
+      "architecture",
+      2
+    ],
+    [
+      "decoder",
+      2
+    ],
+    [
+      "dense",
+      2
+    ],
+    [
+      "disclosed",
+      2
+    ],
+    [
+      "flash model",
+      2
+    ]
+  ],
+  "url": "https://sebastianraschka.com/llm-architecture-gallery/models/minimax-m3-1-flash-428b",
+  "url_canonical": "https://sebastianraschka.com/llm-architecture-gallery/models/minimax-m3-1-flash-428b",
+  "via_source_id": "ahead-of-ai"
+}

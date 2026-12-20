@@ -1,0 +1,98 @@
+{
+  "article_id": "ahead-of-ai--0883aaa6",
+  "author": null,
+  "content_chars": 684,
+  "content_sha256": "1528c31b7702f7d99f021d91f90384270b81b1543004984b75db7227a9a3cb03",
+  "content_tokens": 171,
+  "fetched_at": "2026-12-20T12:10:08Z",
+  "kind": "article",
+  "published_at": "2026-12-19T12:51:30+00:00",
+  "snippet": "Aleph Alpha's German-English reasoning model uses 50 MoE blocks with a 4:1 mix of sliding-window and global GQA. Aleph Alpha · Fact sheet updated Architecture and specifications - Scale - 78B total, 3.46B active (4.4% active) - Context (tokens) - 262,144 native; 1,048,576…",
+  "source_id": "ahead-of-ai",
+  "title": "Kolibri-1 78B Architecture | Sebastian Raschka, PhD",
+  "top_terms": [
+    [
+      "global",
+      4
+    ],
+    [
+      "gqa",
+      3
+    ],
+    [
+      "sliding-window",
+      3
+    ],
+    [
+      "active",
+      2
+    ],
+    [
+      "aleph",
+      2
+    ],
+    [
+      "architecture",
+      2
+    ],
+    [
+      "attention",
+      2
+    ],
+    [
+      "global gqa",
+      2
+    ],
+    [
+      "layers",
+      2
+    ],
+    [
+      "license",
+      2
+    ],
+    [
+      "mix",
+      2
+    ],
+    [
+      "model",
+      2
+    ],
+    [
+      "moe",
+      2
+    ],
+    [
+      "uses",
+      2
+    ],
+    [
+      "aleph alpha",
+      1
+    ],
+    [
+      "aleph alpha's",
+      1
+    ],
+    [
+      "aleph alpha's german-english",
+      1
+    ],
+    [
+      "alpha",
+      1
+    ],
+    [
+      "alpha's",
+      1
+    ],
+    [
+      "alpha's german-english",
+      1
+    ]
+  ],
+  "url": "https://sebastianraschka.com/llm-architecture-gallery/models/kolibri-1-78b",
+  "url_canonical": "https://sebastianraschka.com/llm-architecture-gallery/models/kolibri-1-78b",
+  "via_source_id": "ahead-of-ai"
+}

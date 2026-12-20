@@ -1,0 +1,98 @@
+{
+  "article_id": "ahead-of-ai--f5abd98e",
+  "author": null,
+  "content_chars": 1011,
+  "content_sha256": "41518a3da8ec8c889104bcfa7717b08a97dbea88a77df5b29795c9e9e582d3d1",
+  "content_tokens": 252,
+  "fetched_at": "2026-12-20T12:10:10Z",
+  "kind": "article",
+  "published_at": "2026-12-19T12:51:30+00:00",
+  "snippet": "Text-only MoE decoder with three dense FFN layers followed by 49 expert layers. Each MoE layer activates 8 of 256 experts without a shared expert. Reflection · Fact sheet updated Architecture and specifications - Scale - 501.3B total, 23.4B active (4.7% active) - Context…",
+  "source_id": "ahead-of-ai",
+  "title": "Reflection Beam 501B Architecture | Sebastian Raschka, PhD",
+  "top_terms": [
+    [
+      "attention",
+      3
+    ],
+    [
+      "card",
+      3
+    ],
+    [
+      "global",
+      3
+    ],
+    [
+      "model",
+      3
+    ],
+    [
+      "moe",
+      3
+    ],
+    [
+      "active",
+      2
+    ],
+    [
+      "architecture",
+      2
+    ],
+    [
+      "decoder",
+      2
+    ],
+    [
+      "disclosed",
+      2
+    ],
+    [
+      "expert",
+      2
+    ],
+    [
+      "gqa",
+      2
+    ],
+    [
+      "layer",
+      2
+    ],
+    [
+      "layers",
+      2
+    ],
+    [
+      "license",
+      2
+    ],
+    [
+      "model card",
+      2
+    ],
+    [
+      "not disclosed",
+      2
+    ],
+    [
+      "reflection",
+      2
+    ],
+    [
+      "rl",
+      2
+    ],
+    [
+      "sliding-window",
+      2
+    ],
+    [
+      "token",
+      2
+    ]
+  ],
+  "url": "https://sebastianraschka.com/llm-architecture-gallery/models/reflection-beam-501b",
+  "url_canonical": "https://sebastianraschka.com/llm-architecture-gallery/models/reflection-beam-501b",
+  "via_source_id": "ahead-of-ai"
+}

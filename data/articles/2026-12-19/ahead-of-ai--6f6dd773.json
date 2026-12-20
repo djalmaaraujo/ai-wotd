@@ -1,0 +1,98 @@
+{
+  "article_id": "ahead-of-ai--6f6dd773",
+  "author": null,
+  "content_chars": 1282,
+  "content_sha256": "731f23f5b7f4f79c95cda2feb5d05ec8013c392d2d4cc12bcc354fcc2995dd53",
+  "content_tokens": 320,
+  "fetched_at": "2026-12-20T12:10:09Z",
+  "kind": "article",
+  "published_at": "2026-12-19T12:51:30+00:00",
+  "snippet": "Meta's multimodal MoE model combines 62 latent-expert blocks with gated GQA, local-only RoPE, global NoPE, and learned residual gates; the figure focuses on the text decoder. Meta · Fact sheet updated Architecture and specifications - Scale - 816B total, 42B active (5.1% active)…",
+  "source_id": "ahead-of-ai",
+  "title": "Muse Spark Open 816B-A42B Architecture | Sebastian Raschka, PhD",
+  "top_terms": [
+    [
+      "model",
+      6
+    ],
+    [
+      "card",
+      4
+    ],
+    [
+      "global",
+      4
+    ],
+    [
+      "muse",
+      4
+    ],
+    [
+      "expert",
+      3
+    ],
+    [
+      "gated",
+      3
+    ],
+    [
+      "gated gqa",
+      3
+    ],
+    [
+      "gqa",
+      3
+    ],
+    [
+      "model card",
+      3
+    ],
+    [
+      "muse spark",
+      3
+    ],
+    [
+      "muse spark open",
+      3
+    ],
+    [
+      "open",
+      3
+    ],
+    [
+      "spark",
+      3
+    ],
+    [
+      "spark open",
+      3
+    ],
+    [
+      "total",
+      3
+    ],
+    [
+      "active",
+      2
+    ],
+    [
+      "architecture",
+      2
+    ],
+    [
+      "attention",
+      2
+    ],
+    [
+      "data",
+      2
+    ],
+    [
+      "decoder",
+      2
+    ]
+  ],
+  "url": "https://sebastianraschka.com/llm-architecture-gallery/models/muse-spark-open-816b-a42b",
+  "url_canonical": "https://sebastianraschka.com/llm-architecture-gallery/models/muse-spark-open-816b-a42b",
+  "via_source_id": "ahead-of-ai"
+}

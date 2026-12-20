@@ -1,0 +1,98 @@
+{
+  "article_id": "ahead-of-ai--ad3b9e37",
+  "author": null,
+  "content_chars": 1029,
+  "content_sha256": "7eec0cfba7f4fee5d1de2837198178c955788750d5d45999d70e108e462ac585",
+  "content_tokens": 257,
+  "fetched_at": "2026-12-20T12:10:11Z",
+  "kind": "article",
+  "published_at": "2026-12-19T12:51:30+00:00",
+  "snippet": "Liquid AI's 1.73B dense hybrid combines short convolutions with sliding-window and global GQA in a 24-layer stack. Liquid AI · Fact sheet updated Architecture and specifications - Scale - 1.73B parameters - Context (tokens) - 262,144 - Vocabulary - 128,000 - License - LFM Open…",
+  "source_id": "ahead-of-ai",
+  "title": "LFM3 1.7B Architecture | Sebastian Raschka, PhD",
+  "top_terms": [
+    [
+      "attention",
+      4
+    ],
+    [
+      "global",
+      4
+    ],
+    [
+      "rl",
+      4
+    ],
+    [
+      "gqa",
+      3
+    ],
+    [
+      "model",
+      3
+    ],
+    [
+      "sft",
+      3
+    ],
+    [
+      "shortconv",
+      3
+    ],
+    [
+      "sliding-window",
+      3
+    ],
+    [
+      "tokens",
+      3
+    ],
+    [
+      "architecture",
+      2
+    ],
+    [
+      "card",
+      2
+    ],
+    [
+      "context",
+      2
+    ],
+    [
+      "dense",
+      2
+    ],
+    [
+      "dense hybrid",
+      2
+    ],
+    [
+      "distillation",
+      2
+    ],
+    [
+      "global attention",
+      2
+    ],
+    [
+      "global gqa",
+      2
+    ],
+    [
+      "hybrid",
+      2
+    ],
+    [
+      "layer",
+      2
+    ],
+    [
+      "license",
+      2
+    ]
+  ],
+  "url": "https://sebastianraschka.com/llm-architecture-gallery/models/lfm3-1-7b",
+  "url_canonical": "https://sebastianraschka.com/llm-architecture-gallery/models/lfm3-1-7b",
+  "via_source_id": "ahead-of-ai"
+}
