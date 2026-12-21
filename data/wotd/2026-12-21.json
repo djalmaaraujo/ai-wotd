@@ -1,0 +1,263 @@
+{
+  "candidates": [
+    {
+      "articles": [
+        "openai-blog--28a2dd62",
+        "openai-blog--c68a0e06",
+        "openai-blog--ed1705e5"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 3,
+      "score": 520.293778,
+      "term": "gpt-ada",
+      "tf_today": 58
+    },
+    {
+      "articles": [
+        "openai-blog--28a2dd62",
+        "openai-blog--c68a0e06",
+        "openai-blog--ed1705e5"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 3,
+      "score": 160.809524,
+      "term": "voyager",
+      "tf_today": 23
+    },
+    {
+      "articles": [
+        "openai-blog--28a2dd62",
+        "openai-blog--c68a0e06",
+        "openai-blog--ed1705e5"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 3,
+      "score": 99.72911,
+      "term": "new window",
+      "tf_today": 16
+    },
+    {
+      "articles": [
+        "aibreakfast--344f9d5a",
+        "openai-blog--c68a0e06",
+        "openai-blog--ed1705e5"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 3,
+      "score": 32.0234,
+      "term": "in codex",
+      "tf_today": 7
+    },
+    {
+      "articles": [
+        "openai-blog--28a2dd62",
+        "openai-blog--c68a0e06",
+        "openai-blog--ed1705e5"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 3,
+      "score": 32.0234,
+      "term": "openai voyager",
+      "tf_today": 7
+    },
+    {
+      "articles": [
+        "openai-blog--c68a0e06",
+        "openai-blog--ed1705e5"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 26.200963,
+      "term": "critterz",
+      "tf_today": 7
+    },
+    {
+      "articles": [
+        "openai-blog--c68a0e06",
+        "openai-blog--ed1705e5"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 26.200963,
+      "term": "island",
+      "tf_today": 7
+    },
+    {
+      "articles": [
+        "openai-blog--28a2dd62",
+        "openai-blog--c68a0e06",
+        "openai-blog--ed1705e5"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 3,
+      "score": 25.686014,
+      "term": "with gpt-ada",
+      "tf_today": 6
+    },
+    {
+      "articles": [
+        "openai-blog--c68a0e06",
+        "openai-blog--ed1705e5"
+      ],
+      "avg_tf_baseline": 4.0769,
+      "df_today": 2,
+      "score": 22.742066,
+      "term": "game",
+      "tf_today": 30
+    },
+    {
+      "articles": [
+        "openai-blog--c68a0e06",
+        "openai-blog--ed1705e5"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 21.01583,
+      "term": "small team",
+      "tf_today": 6
+    }
+  ],
+  "date": "2026-12-21",
+  "evidence_article_ids": [
+    "openai-blog--28a2dd62",
+    "openai-blog--c68a0e06",
+    "openai-blog--ed1705e5"
+  ],
+  "judge": {
+    "input_tokens": 14696,
+    "model": "jev-1.14.0",
+    "pool_size": 30,
+    "signals": {
+      "animations": {
+        "dominance": 1.23,
+        "event": 0.45,
+        "form": 0.81,
+        "novelty": 0.46,
+        "specificity": 0.12
+      },
+      "artists": {
+        "dominance": 1.05,
+        "event": 0.18,
+        "form": 0.79,
+        "novelty": 0.55,
+        "specificity": 0.04
+      },
+      "change": {
+        "dominance": 1.93,
+        "event": 0.97,
+        "form": 0.8,
+        "novelty": 0.24,
+        "specificity": 0.23
+      },
+      "companies": {
+        "dominance": 2.16,
+        "event": 0.97,
+        "form": 0.65,
+        "novelty": 0.36,
+        "specificity": 0.26
+      },
+      "companies and research": {
+        "dominance": 2.79,
+        "event": 0.97,
+        "form": 0.43,
+        "novelty": 0.48,
+        "specificity": 0.64
+      },
+      "game developers": {
+        "dominance": 1.93,
+        "event": 0.78,
+        "form": 0.86,
+        "novelty": 0.76,
+        "specificity": 0.06
+      },
+      "gemini helium": {
+        "dominance": 1.91,
+        "event": 0.94,
+        "form": 0.89,
+        "novelty": 0.88,
+        "specificity": 1.97
+      },
+      "gpt-ada": {
+        "dominance": 2.74,
+        "event": 0.92,
+        "form": 0.92,
+        "novelty": 0.83,
+        "specificity": 2.0
+      },
+      "gravity": {
+        "dominance": 1.05,
+        "event": 0.63,
+        "form": 0.86,
+        "novelty": 0.58,
+        "specificity": 1.1
+      },
+      "helium": {
+        "dominance": 1.79,
+        "event": 0.9,
+        "form": 0.92,
+        "novelty": 0.85,
+        "specificity": 1.88
+      },
+      "openai voyager": {
+        "dominance": 2.92,
+        "event": 0.97,
+        "form": 0.91,
+        "novelty": 0.81,
+        "specificity": 1.99
+      },
+      "opens": {
+        "dominance": 1.86,
+        "event": 0.93,
+        "form": 0.23,
+        "novelty": 0.46,
+        "specificity": 0.27
+      },
+      "research organizations": {
+        "dominance": 2.16,
+        "event": 0.82,
+        "form": 0.74,
+        "novelty": 0.44,
+        "specificity": 0.49
+      },
+      "voyager program": {
+        "dominance": 2.82,
+        "event": 0.97,
+        "form": 0.87,
+        "novelty": 0.85,
+        "specificity": 1.97
+      },
+      "worlds": {
+        "dominance": 1.76,
+        "event": 0.76,
+        "form": 0.7,
+        "novelty": 0.57,
+        "specificity": 0.41
+      }
+    },
+    "status": "ok",
+    "survivors": [
+      "openai voyager",
+      "voyager program",
+      "gpt-ada",
+      "gemini helium",
+      "helium"
+    ]
+  },
+  "label": "OpenAI Voyager",
+  "llm": {
+    "definition": {
+      "references": [
+        "https://openai.com/index/voyager",
+        "https://openai.com/index/gpt-ada-physics",
+        "https://en.wikipedia.org/wiki/OpenAI"
+      ],
+      "text": "OpenAI Voyager is a program that grants select companies and research organizations access to advanced AI models, such as GPT‑Ada, via a dedicated interface and limited early‑access enrollment. It enables users to apply the models to complex problems in physics, game development, and other domains, reducing the engineering effort required to integrate cutting‑edge AI. The initiative reflects OpenAI’s strategy to provide structured pathways for external users to leverage its latest capabilities."
+    },
+    "generated_at": "2026-12-21T15:23:48.044358+00:00",
+    "model": "openrouter/free",
+    "summary": "OpenAI Voyager is expanding access to advanced AI models for scientific and creative applications. The program, announced in a recent OpenAI blog post, makes GPT‑Ada available through a dedicated Voyager interface, enabling researchers to apply the model to longstanding physics problems and to generate fully editable 3D game environments. Physicists using GPT‑Ada have produced preprints on M‑theory unification and accelerated expansion, while game developers report reduced time and cost for prototyping interactive worlds. Early access is limited to select companies and research organizations, with interested parties required to contact OpenAI for enrollment. The initiative reflects a broader trend of AI providers offering specialized programs that lower barriers to cutting‑edge model deployment. The Voyager program also includes a web‑based interface that lets users resize artwork, navigate squares, and select the next step, as demonstrated in the accompanying video. These capabilities illustrate how AI can automate complex creative workflows without requiring extensive engineering effort.",
+    "why": "Voyager trended today because OpenAI publicly launched the program, announcing that GPT‑Ada would be made available through a dedicated Voyager platform to solve longstanding scientific and creative challenges. The announcement was accompanied by blog posts highlighting early use cases with physicists and game developers, which directly referenced the Voyager term and drove its higher term frequency."
+  },
+  "score": 32.0234,
+  "word": "openai voyager"
+}
