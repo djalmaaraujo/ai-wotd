@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--317bb12b",
+  "author": null,
+  "content_chars": 8989,
+  "content_sha256": "e8d3bf0cec2ed2d689e17b0f7ba26fde63299f27af85997e363bd156063052ca",
+  "content_tokens": 2247,
+  "fetched_at": "2026-12-22T13:58:54Z",
+  "kind": "article",
+  "published_at": "2026-12-22T03:18:21+00:00",
+  "snippet": "α ORIONIS · LOCAL INFERENCE ENGINE More context. Less hardware. Extra Performance. High-performance local inference on the hardware you already own. Models · Install · Performance · Hardware · API · Documentation · Support English · 简体中文 · 日本語 · Deutsch · Français · Español ·…",
+  "source_id": "latent-space",
+  "title": "GitHub - Betelgeuse-AI/Betelgeuse: A custom fork for frontier-scale mixture-of-experts inference on an RTX 3060 with 12 GB VRAM, 16 GB system RAM and local NVMe. Betelgeuse keeps dense computation on the GPU and brings routed experts into a bounded VRAM pool only when needed. · GitHub",
+  "top_terms": [
+    [
+      "betelgeuse",
+      28
+    ],
+    [
+      "gb",
+      12
+    ],
+    [
+      "model",
+      12
+    ],
+    [
+      "models",
+      11
+    ],
+    [
+      "qwen4",
+      10
+    ],
+    [
+      "basinkv",
+      8
+    ],
+    [
+      "gguf",
+      8
+    ],
+    [
+      "hardware",
+      8
+    ],
+    [
+      "muse-glimmer-1.5",
+      8
+    ],
+    [
+      "tok",
+      8
+    ],
+    [
+      "validated",
+      8
+    ],
+    [
+      "inkling",
+      7
+    ],
+    [
+      "install",
+      7
+    ],
+    [
+      "local",
+      7
+    ],
+    [
+      "ordinary",
+      7
+    ],
+    [
+      "server",
+      7
+    ],
+    [
+      "cache",
+      6
+    ],
+    [
+      "decode",
+      6
+    ],
+    [
+      "kv",
+      6
+    ],
+    [
+      "sh",
+      6
+    ]
+  ],
+  "url": "https://github.com/Betelgeuse-AI/Betelgeuse",
+  "url_canonical": "https://github.com/Betelgeuse-AI/Betelgeuse",
+  "via_source_id": "latent-space"
+}

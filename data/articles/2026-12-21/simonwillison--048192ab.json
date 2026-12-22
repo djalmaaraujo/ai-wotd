@@ -1,0 +1,98 @@
+{
+  "article_id": "simonwillison--048192ab",
+  "author": "Simon Willison",
+  "content_chars": 835,
+  "content_sha256": "d514354cd8da7402ff09dd6e8df91a4e5f0308a293da48d7cf8d88ec40635129",
+  "content_tokens": 208,
+  "fetched_at": "2026-12-22T13:58:44Z",
+  "kind": "article",
+  "published_at": "2026-12-21T20:27:51+00:00",
+  "snippet": "21st December 2026 - Link Blog Datasette Files (Datasette Advent Day 21). datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3. Files…",
+  "source_id": "simonwillison",
+  "title": "Datasette Files (Datasette Advent Day 21)",
+  "top_terms": [
+    [
+      "datasette",
+      6
+    ],
+    [
+      "december",
+      5
+    ],
+    [
+      "december 2026",
+      5
+    ],
+    [
+      "file",
+      3
+    ],
+    [
+      "files",
+      3
+    ],
+    [
+      "th",
+      3
+    ],
+    [
+      "th december",
+      3
+    ],
+    [
+      "th december 2026",
+      3
+    ],
+    [
+      "advent",
+      2
+    ],
+    [
+      "advent day",
+      2
+    ],
+    [
+      "datasette advent",
+      2
+    ],
+    [
+      "datasette advent day",
+      2
+    ],
+    [
+      "datasette files",
+      2
+    ],
+    [
+      "st",
+      2
+    ],
+    [
+      "st december",
+      2
+    ],
+    [
+      "st december 2026",
+      2
+    ],
+    [
+      "storage",
+      2
+    ],
+    [
+      "table",
+      2
+    ],
+    [
+      "adds",
+      1
+    ],
+    [
+      "adds file",
+      1
+    ]
+  ],
+  "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+  "url_canonical": "https://simonwillison.net/2026/Dec/21/datasette-files",
+  "via_source_id": null
+}

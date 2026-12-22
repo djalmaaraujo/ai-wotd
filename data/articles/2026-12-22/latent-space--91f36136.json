@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--91f36136",
+  "author": null,
+  "content_chars": 14316,
+  "content_sha256": "1ebbac05ec8fa1fa2e1a176103a17747075dfafc52d5477c596bf49c95dc80f8",
+  "content_tokens": 3579,
+  "fetched_at": "2026-12-22T13:58:55Z",
+  "kind": "article",
+  "published_at": "2026-12-22T03:18:21+00:00",
+  "snippet": "#1 on BOTH unboundBench v3 judges (85.46 Bison · 80.09 Jev), #1 Benign False Alarms (93.90 / 91.32 ), #1 GPQA-198 (85.35% ) & BFCL-100 (94.0% ), #1 harm64 (1.56%–3.12% ), and 4.2× fewer CoT loops — full ready-to-serve BF16 weights. Quantizers, researchers & providers welcome (…",
+  "source_id": "latent-space",
+  "title": "nokeepai/Muse-Glimmer-1.5-30B-Unbound · Hugging Face",
+  "top_terms": [
+    [
+      "muse-glimmer-1.5",
+      25
+    ],
+    [
+      "jev",
+      20
+    ],
+    [
+      "bison",
+      19
+    ],
+    [
+      "reasoning",
+      16
+    ],
+    [
+      "loops",
+      14
+    ],
+    [
+      "nokeep",
+      13
+    ],
+    [
+      "b-unbound",
+      12
+    ],
+    [
+      "muse",
+      12
+    ],
+    [
+      "alarms",
+      9
+    ],
+    [
+      "false",
+      9
+    ],
+    [
+      "high",
+      9
+    ],
+    [
+      "glimmer",
+      8
+    ],
+    [
+      "devbench",
+      7
+    ],
+    [
+      "empty",
+      7
+    ],
+    [
+      "full",
+      7
+    ],
+    [
+      "https",
+      7
+    ],
+    [
+      "model",
+      7
+    ],
+    [
+      "openuncensored",
+      7
+    ],
+    [
+      "ub",
+      7
+    ],
+    [
+      "unbound",
+      7
+    ]
+  ],
+  "url": "https://huggingface.co/nokeepai/Muse-Glimmer-1.5-30B-Unbound",
+  "url_canonical": "https://huggingface.co/nokeepai/Muse-Glimmer-1.5-30B-Unbound",
+  "via_source_id": "latent-space"
+}

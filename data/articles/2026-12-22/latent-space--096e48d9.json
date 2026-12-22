@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--096e48d9",
+  "author": null,
+  "content_chars": 8089,
+  "content_sha256": "76026998cf93b445cbefefbdd5b50fe3c4eca2560ab983e5797d46db7e614d8a",
+  "content_tokens": 2022,
+  "fetched_at": "2026-12-22T13:58:55Z",
+  "kind": "article",
+  "published_at": "2026-12-22T03:18:21+00:00",
+  "snippet": "Production GGUF package of Muse Glimmer 1.5 30B (INT4) and validated speculative drafters for Betelgeuse v0.10.1 (Linux x86-64, CUDA SM86, 12 GiB VRAM reference). The target model preserves the exact original packed INT4 codes, FP16 scales, and FP16 fractional offsets (FQ4_G256…",
+  "source_id": "latent-space",
+  "title": "Betelgeuse-AI/Muse-Glimmer-1.5-30B-Betelgeuse-GGUF · Hugging Face",
+  "top_terms": [
+    [
+      "muse-glimmer-1.5",
+      18
+    ],
+    [
+      "gguf",
+      17
+    ],
+    [
+      "gib",
+      14
+    ],
+    [
+      "mib",
+      13
+    ],
+    [
+      "mix",
+      13
+    ],
+    [
+      "agent",
+      12
+    ],
+    [
+      "host",
+      10
+    ],
+    [
+      "reasoning",
+      10
+    ],
+    [
+      "drafts",
+      9
+    ],
+    [
+      "tok",
+      9
+    ],
+    [
+      "bel-server",
+      8
+    ],
+    [
+      "glimmer-mode",
+      8
+    ],
+    [
+      "sm86",
+      8
+    ],
+    [
+      "exact",
+      7
+    ],
+    [
+      "parallel",
+      7
+    ],
+    [
+      "solospec",
+      7
+    ],
+    [
+      "temp",
+      7
+    ],
+    [
+      "capacity",
+      6
+    ],
+    [
+      "da2",
+      6
+    ],
+    [
+      "draft",
+      6
+    ]
+  ],
+  "url": "https://huggingface.co/Betelgeuse-AI/Muse-Glimmer-1.5-30B-Betelgeuse-GGUF",
+  "url_canonical": "https://huggingface.co/Betelgeuse-AI/Muse-Glimmer-1.5-30B-Betelgeuse-GGUF",
+  "via_source_id": "latent-space"
+}

@@ -1,0 +1,279 @@
+{
+  "candidates": [
+    {
+      "articles": [
+        "latent-space--02e547aa",
+        "latent-space--096e48d9",
+        "latent-space--317bb12b",
+        "latent-space--4740b82f",
+        "latent-space--7978ede0",
+        "latent-space--902bddc0",
+        "latent-space--91f36136"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 7,
+      "score": 1085.474089,
+      "term": "muse-glimmer-1.5",
+      "tf_today": 107
+    },
+    {
+      "articles": [
+        "latent-space--7978ede0",
+        "latent-space--fc1a5db0"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 744.226801,
+      "term": "opus 5.6",
+      "tf_today": 117
+    },
+    {
+      "articles": [
+        "latent-space--7978ede0",
+        "latent-space--fc1a5db0"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 363.103411,
+      "term": "sonnet 5.6",
+      "tf_today": 65
+    },
+    {
+      "articles": [
+        "latent-space--02e547aa",
+        "latent-space--096e48d9",
+        "latent-space--317bb12b",
+        "latent-space--4740b82f",
+        "latent-space--902bddc0",
+        "latent-space--91f36136"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 6,
+      "score": 214.875626,
+      "term": "dflash-2",
+      "tf_today": 31
+    },
+    {
+      "articles": [
+        "latent-space--02e547aa",
+        "latent-space--4740b82f",
+        "latent-space--902bddc0",
+        "latent-space--91f36136"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 4,
+      "score": 149.949203,
+      "term": "b-unbound",
+      "tf_today": 27
+    },
+    {
+      "articles": [
+        "latent-space--7978ede0",
+        "latent-space--fc1a5db0"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 143.250417,
+      "term": "claude opus 5.6",
+      "tf_today": 31
+    },
+    {
+      "articles": [
+        "latent-space--7978ede0",
+        "latent-space--fc1a5db0"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 137.359488,
+      "term": "opus 5.6 and",
+      "tf_today": 30
+    },
+    {
+      "articles": [
+        "latent-space--7978ede0",
+        "latent-space--fc1a5db0"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 108.603218,
+      "term": "and sonnet",
+      "tf_today": 25
+    },
+    {
+      "articles": [
+        "latent-space--7978ede0",
+        "latent-space--fc1a5db0"
+      ],
+      "avg_tf_baseline": 6.3077,
+      "df_today": 2,
+      "score": 99.553071,
+      "term": "opus",
+      "tf_today": 181
+    },
+    {
+      "articles": [
+        "latent-space--02e547aa",
+        "latent-space--096e48d9",
+        "latent-space--317bb12b",
+        "latent-space--4740b82f",
+        "latent-space--7978ede0",
+        "latent-space--902bddc0",
+        "latent-space--91f36136"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 7,
+      "score": 90.109133,
+      "term": "meta-models",
+      "tf_today": 15
+    }
+  ],
+  "date": "2026-12-22",
+  "evidence_article_ids": [
+    "latent-space--02e547aa",
+    "latent-space--096e48d9",
+    "latent-space--317bb12b",
+    "latent-space--4740b82f",
+    "latent-space--7978ede0",
+    "latent-space--902bddc0",
+    "latent-space--91f36136"
+  ],
+  "judge": {
+    "input_tokens": 25282,
+    "model": "jev-1.14.0",
+    "pool_size": 47,
+    "signals": {
+      "anthropic": {
+        "dominance": 2.78,
+        "event": 0.98,
+        "form": 0.9,
+        "novelty": 0.82,
+        "specificity": 1.05
+      },
+      "b-unbound": {
+        "dominance": 2.4,
+        "event": 0.66,
+        "form": 0.27,
+        "novelty": 0.81,
+        "specificity": 1.72
+      },
+      "betelgeuse": {
+        "dominance": 2.29,
+        "event": 0.78,
+        "form": 0.91,
+        "novelty": 0.85,
+        "specificity": 1.88
+      },
+      "betelgeuse-ai": {
+        "dominance": 2.15,
+        "event": 0.71,
+        "form": 0.63,
+        "novelty": 0.84,
+        "specificity": 1.91
+      },
+      "claude opus 5.6": {
+        "dominance": 2.4,
+        "event": 0.98,
+        "form": 0.96,
+        "novelty": 0.88,
+        "specificity": 2.0
+      },
+      "claude sonnet 5.6": {
+        "dominance": 2.53,
+        "event": 0.98,
+        "form": 0.95,
+        "novelty": 0.88,
+        "specificity": 2.0
+      },
+      "dflash-2": {
+        "dominance": 1.99,
+        "event": 0.15,
+        "form": 0.73,
+        "novelty": 0.87,
+        "specificity": 1.99
+      },
+      "glimmer reasoning": {
+        "dominance": 2.77,
+        "event": 0.87,
+        "form": 0.65,
+        "novelty": 0.78,
+        "specificity": 1.75
+      },
+      "gpu": {
+        "dominance": 2.32,
+        "event": 0.3,
+        "form": 0.79,
+        "novelty": 0.67,
+        "specificity": 1.58
+      },
+      "int4": {
+        "dominance": 2.13,
+        "event": 0.62,
+        "form": 0.49,
+        "novelty": 0.83,
+        "specificity": 1.99
+      },
+      "meta muse glimmer": {
+        "dominance": 2.9,
+        "event": 0.84,
+        "form": 0.75,
+        "novelty": 0.81,
+        "specificity": 1.98
+      },
+      "muse glimmer": {
+        "dominance": 2.91,
+        "event": 0.92,
+        "form": 0.92,
+        "novelty": 0.81,
+        "specificity": 1.99
+      },
+      "muse-glimmer-1.5": {
+        "dominance": 2.94,
+        "event": 0.92,
+        "form": 0.85,
+        "novelty": 0.83,
+        "specificity": 2.0
+      },
+      "opus 5.6": {
+        "dominance": 2.36,
+        "event": 0.98,
+        "form": 0.91,
+        "novelty": 0.92,
+        "specificity": 2.0
+      },
+      "sonnet 5.6": {
+        "dominance": 2.29,
+        "event": 0.98,
+        "form": 0.92,
+        "novelty": 0.9,
+        "specificity": 2.0
+      }
+    },
+    "status": "ok",
+    "survivors": [
+      "muse glimmer",
+      "muse-glimmer-1.5",
+      "claude sonnet 5.6",
+      "opus 5.6",
+      "claude opus 5.6",
+      "sonnet 5.6",
+      "betelgeuse"
+    ]
+  },
+  "label": "Muse Glimmer",
+  "llm": {
+    "definition": {
+      "references": [
+        "https://huggingface.co/nokeepai/Muse-Glimmer-1.5-30B-Unbound",
+        "https://github.com/Betelgeuse-AI/Betelgeuse",
+        "https://nokeep.ai/labs/models/muse-glimmer-unbound"
+      ],
+      "text": "Muse Glimmer 1.5 is a 30-billion-parameter dense multimodal large language model developed by nokeep labs. It combines a text decoder with a ViT-G/14 vision encoder, native chain-of-thought reasoning channels, and function-calling support, and is distributed under an Apache 2.0 license. The model is optimized for local inference on consumer GPUs (12 GB VRAM and up) via quantization formats such as INT4, NVFP4, and GGUF, and includes Meta's DFlash-2 speculative drafter for accelerated decoding. Its 'Unbound' variants are fine-tuned to minimize refusal on sensitive prompts while preserving benchmark performance."
+    },
+    "generated_at": "2026-12-22T13:59:20.354467+00:00",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "summary": "The open-source community is rallying around Muse Glimmer 1.5, a 30B dense multimodal reasoning model from nokeep labs that tops the unboundBench leaderboard with 85.46 on Bison and 85.35% on GPQA-198. The model ships with native tool-calling channels, a ViT-G/14 vision encoder, and Meta's DFlash-2 speculative drafter, packaged as single-file Basalt bundles for 12–32 GB GPUs and GGUF quantizations for llama.cpp, Betelgeuse, and Ollama. Meanwhile, Anthropic dropped Claude Opus 5.6 and Sonnet 5.6, claiming a 10× cost-of-intelligence reduction while facing #DeClaude backlash over new research restrictions. Betelgeuse, a llama.cpp fork, demonstrates Muse Glimmer 1.5 running at 512K context on a 12 GB RTX 3060 using host-backed NVFP4 KV cache and MT12 weight packing.",
+    "why": "Muse Glimmer trended because nokeep labs released Unbound variants that claim the #1 spot on unboundBench across multiple judges (Bison, Jev, GPQA, BFCL, HumanEval) while maintaining full reasoning and tool-calling capability without censorship. The simultaneous drop of production-ready Basalt and GGUF packages for consumer GPUs, plus integration into the Betelgeuse inference engine, gave practitioners immediate local deployment paths."
+  },
+  "score": 30.944246,
+  "word": "muse glimmer"
+}

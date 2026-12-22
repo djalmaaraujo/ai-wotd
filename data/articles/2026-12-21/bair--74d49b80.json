@@ -1,0 +1,98 @@
+{
+  "article_id": "bair--74d49b80",
+  "author": "Berkeley AI Research Blog",
+  "content_chars": 33986,
+  "content_sha256": "2fccaf4b13f38aa29c9c33e06cfc031e2d001b27c8de5d6d96820ecefe7b745a",
+  "content_tokens": 8496,
+  "fetched_at": "2026-12-22T13:58:43Z",
+  "kind": "article",
+  "published_at": "2026-12-21T20:54:00+00:00",
+  "snippet": "This post originally appeared on Akshat Gupta’s blog. A deployed model can continually learn from the inference compute it already uses. We present a new inference paradigm called population serving: instead of serving every user the exact same weights, serve a population of…",
+  "source_id": "bair",
+  "title": "Learning Continually from Inference Compute",
+  "top_terms": [
+    [
+      "model",
+      52
+    ],
+    [
+      "learning",
+      45
+    ],
+    [
+      "population",
+      38
+    ],
+    [
+      "data",
+      36
+    ],
+    [
+      "es",
+      36
+    ],
+    [
+      "reward",
+      35
+    ],
+    [
+      "every",
+      32
+    ],
+    [
+      "perturbation",
+      30
+    ],
+    [
+      "inference",
+      29
+    ],
+    [
+      "perturbations",
+      28
+    ],
+    [
+      "judge",
+      27
+    ],
+    [
+      "serving",
+      26
+    ],
+    [
+      "models",
+      23
+    ],
+    [
+      "deployment",
+      20
+    ],
+    [
+      "heterogeneous",
+      20
+    ],
+    [
+      "update",
+      18
+    ],
+    [
+      "figure",
+      16
+    ],
+    [
+      "iteration",
+      16
+    ],
+    [
+      "regime",
+      15
+    ],
+    [
+      "the population",
+      15
+    ]
+  ],
+  "url": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
+  "url_canonical": "https://bair.berkeley.edu/blog/2026/12/21/population-serving",
+  "via_source_id": null
+}

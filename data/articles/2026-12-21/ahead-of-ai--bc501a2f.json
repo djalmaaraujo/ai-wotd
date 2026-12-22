@@ -1,0 +1,98 @@
+{
+  "article_id": "ahead-of-ai--bc501a2f",
+  "author": null,
+  "content_chars": 8272,
+  "content_sha256": "bcedc7303687206ff994348b67bc3d604fae78cce4c7404ea4e92ef21f9ff0c6",
+  "content_tokens": 2068,
+  "fetched_at": "2026-12-22T13:58:48Z",
+  "kind": "article",
+  "published_at": "2026-12-21T22:53:28+00:00",
+  "snippet": "Estimate inference memory and generation speed or find the highest-scoring models for your GPU. Enable JavaScript to use the calculator. The formulas and assumptions below are available without JavaScript. Let's say we want to run Qwen3 8B in BF16. My back-of-the-envelope…",
+  "source_id": "ahead-of-ai",
+  "title": "LLM Memory Calculator | Sebastian Raschka, PhD",
+  "top_terms": [
+    [
+      "cache",
+      19
+    ],
+    [
+      "tokens",
+      17
+    ],
+    [
+      "token",
+      16
+    ],
+    [
+      "gb",
+      15
+    ],
+    [
+      "weights",
+      15
+    ],
+    [
+      "gib",
+      14
+    ],
+    [
+      "kv",
+      14
+    ],
+    [
+      "kv cache",
+      13
+    ],
+    [
+      "memory",
+      12
+    ],
+    [
+      "qwen3",
+      11
+    ],
+    [
+      "bits",
+      10
+    ],
+    [
+      "bytes",
+      10
+    ],
+    [
+      "example",
+      10
+    ],
+    [
+      "gpu",
+      9
+    ],
+    [
+      "model",
+      9
+    ],
+    [
+      "models",
+      8
+    ],
+    [
+      "the weights",
+      8
+    ],
+    [
+      "per token",
+      7
+    ],
+    [
+      "qwen3 8",
+      7
+    ],
+    [
+      "the kv",
+      7
+    ]
+  ],
+  "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator",
+  "url_canonical": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator",
+  "via_source_id": "ahead-of-ai"
+}

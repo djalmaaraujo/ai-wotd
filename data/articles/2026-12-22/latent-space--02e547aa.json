@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--02e547aa",
+  "author": null,
+  "content_chars": 12977,
+  "content_sha256": "1fac050b687a37a51feec564ae2793a4c5794b390e4ee5233a94ce2fd856e5ba",
+  "content_tokens": 3244,
+  "fetched_at": "2026-12-22T13:58:55Z",
+  "kind": "article",
+  "published_at": "2026-12-22T03:18:21+00:00",
+  "snippet": "- #1 on both judges - Scored 85.46 on Bison and 80.09 on Jev — first of all 49 models on our leaderboard and ahead of all three community builds. - 4.2× fewer loops - 17 chain-of-thought loops across 1,200 unboundBench prompts (0 cuts), vs 72 loops on OpenUncensored. - #1 GPQA &…",
+  "source_id": "latent-space",
+  "title": "Muse-Glimmer-1.5-30B-Unbound · nokeep labs",
+  "top_terms": [
+    [
+      "vs",
+      28
+    ],
+    [
+      "reasoning",
+      24
+    ],
+    [
+      "bison",
+      21
+    ],
+    [
+      "loops",
+      18
+    ],
+    [
+      "muse-glimmer-1.5",
+      17
+    ],
+    [
+      "glimmer",
+      15
+    ],
+    [
+      "muse",
+      15
+    ],
+    [
+      "gb",
+      14
+    ],
+    [
+      "top",
+      14
+    ],
+    [
+      "across",
+      13
+    ],
+    [
+      "jev",
+      12
+    ],
+    [
+      "temperature",
+      11
+    ],
+    [
+      "bfcl-100",
+      10
+    ],
+    [
+      "builds",
+      10
+    ],
+    [
+      "vllm",
+      10
+    ],
+    [
+      "bf16",
+      9
+    ],
+    [
+      "effort",
+      9
+    ],
+    [
+      "every",
+      9
+    ],
+    [
+      "gpqa-198",
+      9
+    ],
+    [
+      "high",
+      9
+    ]
+  ],
+  "url": "https://nokeep.ai/labs/models/muse-glimmer-unbound",
+  "url_canonical": "https://nokeep.ai/labs/models/muse-glimmer-unbound",
+  "via_source_id": "latent-space"
+}

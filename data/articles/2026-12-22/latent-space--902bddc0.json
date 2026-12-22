@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--902bddc0",
+  "author": null,
+  "content_chars": 7253,
+  "content_sha256": "e1f2258734b81856d5acd1ef003b4c3d79fd311cf46513f5f7d9a2cf400281c1",
+  "content_tokens": 1813,
+  "fetched_at": "2026-12-22T13:58:56Z",
+  "kind": "article",
+  "published_at": "2026-12-22T03:18:21+00:00",
+  "snippet": "Run uncensored Muse Glimmer 1.5 (30B dense multimodal reasoning model) locally with llama.cpp , glimmer-turbo , LM Studio, or Ollama. Built by nokeep labs directly from the verified full BF16 weights of nokeepai/Muse-Glimmer-1.5-30B-Unbound using upstream ggml-org/llama.cpp…",
+  "source_id": "latent-space",
+  "title": "nokeepai/Muse-Glimmer-1.5-30B-Unbound-GGUF · Hugging Face",
+  "top_terms": [
+    [
+      "gb",
+      33
+    ],
+    [
+      "gib",
+      21
+    ],
+    [
+      "gguf",
+      19
+    ],
+    [
+      "muse-glimmer-1.5",
+      19
+    ],
+    [
+      "vision",
+      16
+    ],
+    [
+      "dflash-2",
+      14
+    ],
+    [
+      "imatrix",
+      11
+    ],
+    [
+      "int4",
+      11
+    ],
+    [
+      "q8",
+      11
+    ],
+    [
+      "vram",
+      10
+    ],
+    [
+      "gb vram",
+      8
+    ],
+    [
+      "bf16",
+      7
+    ],
+    [
+      "int4-q4",
+      7
+    ],
+    [
+      "meta",
+      7
+    ],
+    [
+      "low",
+      6
+    ],
+    [
+      "official",
+      6
+    ],
+    [
+      "pass",
+      6
+    ],
+    [
+      "q4",
+      6
+    ],
+    [
+      "full",
+      5
+    ],
+    [
+      "glimmer-turbo",
+      5
+    ]
+  ],
+  "url": "https://huggingface.co/nokeepai/Muse-Glimmer-1.5-30B-Unbound-GGUF",
+  "url_canonical": "https://huggingface.co/nokeepai/Muse-Glimmer-1.5-30B-Unbound-GGUF",
+  "via_source_id": "latent-space"
+}

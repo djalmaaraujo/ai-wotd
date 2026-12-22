@@ -1,0 +1,98 @@
+{
+  "article_id": "ahead-of-ai--6e354904",
+  "author": null,
+  "content_chars": 3984,
+  "content_sha256": "70f709399a4bd15476241ea5c522cd1c4de9c8417db892f7a0065a3dcdca6f3b",
+  "content_tokens": 996,
+  "fetched_at": "2026-12-22T13:58:49Z",
+  "kind": "article",
+  "published_at": "2026-12-21T22:53:28+00:00",
+  "snippet": "Nice! Thinky just shared the open-weight Inkling 2 Mini base model. Base model releases are rarer than we want them to be. (P.S. This one happens to be a looped transformer.) From the model card - 24 layers. The middle 12 run 3 times with shared weights (48 layer applications…",
+  "source_id": "ahead-of-ai",
+  "title": "Inkling 2 Mini Base, a Looped Transformer | Sebastian Raschka, PhD",
+  "top_terms": [
+    [
+      "model",
+      10
+    ],
+    [
+      "looped",
+      9
+    ],
+    [
+      "token",
+      9
+    ],
+    [
+      "passes",
+      8
+    ],
+    [
+      "tokens",
+      8
+    ],
+    [
+      "transformer",
+      8
+    ],
+    [
+      "block",
+      7
+    ],
+    [
+      "layers",
+      7
+    ],
+    [
+      "layer",
+      6
+    ],
+    [
+      "regular",
+      6
+    ],
+    [
+      "ms",
+      5
+    ],
+    [
+      "the model",
+      5
+    ],
+    [
+      "base",
+      4
+    ],
+    [
+      "per token",
+      4
+    ],
+    [
+      "reasoning",
+      4
+    ],
+    [
+      "weights",
+      4
+    ],
+    [
+      "applications",
+      3
+    ],
+    [
+      "base model",
+      3
+    ],
+    [
+      "blocks",
+      3
+    ],
+    [
+      "checkpoint",
+      3
+    ]
+  ],
+  "url": "https://sebastianraschka.com/blog/2026/inkling-2-mini-base-looped-transformer.html",
+  "url_canonical": "https://sebastianraschka.com/blog/2026/inkling-2-mini-base-looped-transformer.html",
+  "via_source_id": "ahead-of-ai"
+}

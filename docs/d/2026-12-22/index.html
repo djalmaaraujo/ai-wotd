@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Muse Glimmer — 2026-12-22 · AI WOTD</title>
+  <link rel="stylesheet" href="/ai-wotd/style.css">
+  <link rel="alternate" type="application/rss+xml" title="AI WOTD feed" href="/ai-wotd/feed.xml">
+</head>
+<body>
+  <header>
+    <a class="brand" href="/ai-wotd/">AI Word Of The Day</a>
+    <nav>
+      <a href="/ai-wotd/">Today</a>
+      <a href="/ai-wotd/archive/">Archive</a>
+      <a href="https://github.com/djalmaaraujo/ai-wotd">GitHub</a>
+    </nav>
+  </header>
+  <main>
+<article class="day">
+  <p class="date">2026-12-22</p>
+  <h1>Muse Glimmer</h1>
+
+  <p class="why">Muse Glimmer trended because nokeep labs released Unbound variants that claim the #1 spot on unboundBench across multiple judges (Bison, Jev, GPQA, BFCL, HumanEval) while maintaining full reasoning and tool-calling capability without censorship. The simultaneous drop of production-ready Basalt and GGUF packages for consumer GPUs, plus integration into the Betelgeuse inference engine, gave practitioners immediate local deployment paths.</p>
+
+  <section class="definition">
+    <h2>Definition</h2>
+    <p>Muse Glimmer 1.5 is a 30-billion-parameter dense multimodal large language model developed by nokeep labs. It combines a text decoder with a ViT-G/14 vision encoder, native chain-of-thought reasoning channels, and function-calling support, and is distributed under an Apache 2.0 license. The model is optimized for local inference on consumer GPUs (12 GB VRAM and up) via quantization formats such as INT4, NVFP4, and GGUF, and includes Meta&#39;s DFlash-2 speculative drafter for accelerated decoding. Its &#39;Unbound&#39; variants are fine-tuned to minimize refusal on sensitive prompts while preserving benchmark performance.</p>
+    <ul class="def-refs">
+      <li><a href="https://huggingface.co/nokeepai/Muse-Glimmer-1.5-30B-Unbound" rel="noreferrer">https://huggingface.co/nokeepai/Muse-Glimmer-1.5-30B-Unbound</a></li>
+      <li><a href="https://github.com/Betelgeuse-AI/Betelgeuse" rel="noreferrer">https://github.com/Betelgeuse-AI/Betelgeuse</a></li>
+      <li><a href="https://nokeep.ai/labs/models/muse-glimmer-unbound" rel="noreferrer">https://nokeep.ai/labs/models/muse-glimmer-unbound</a></li>
+    </ul>
+  </section>
+
+  <section class="summary">
+    <h2>Today in AI</h2>
+    <p>The open-source community is rallying around Muse Glimmer 1.5, a 30B dense multimodal reasoning model from nokeep labs that tops the unboundBench leaderboard with 85.46 on Bison and 85.35% on GPQA-198. The model ships with native tool-calling channels, a ViT-G/14 vision encoder, and Meta&#39;s DFlash-2 speculative drafter, packaged as single-file Basalt bundles for 12–32 GB GPUs and GGUF quantizations for llama.cpp, Betelgeuse, and Ollama. Meanwhile, Anthropic dropped Claude Opus 5.6 and Sonnet 5.6, claiming a 10× cost-of-intelligence reduction while facing #DeClaude backlash over new research restrictions. Betelgeuse, a llama.cpp fork, demonstrates Muse Glimmer 1.5 running at 512K context on a 12 GB RTX 3060 using host-backed NVFP4 KV cache and MT12 weight packing.</p>
+  </section>
+
+  <section class="evidence">
+    <h2>Evidence (7)</h2>
+    <ul>
+      <li>
+        <a href="https://nokeep.ai/labs/models/muse-glimmer-unbound" rel="noreferrer">Muse-Glimmer-1.5-30B-Unbound · nokeep labs</a>
+        <span class="meta">
+          latent-space          · 2026-12-22
+        </span>
+<blockquote>- #1 on both judges - Scored 85.46 on Bison and 80.09 on Jev — first of all 49 models on our leaderboard and ahead of all three community builds. - 4.2× fewer loops - 17 chain-of-thought loops across 1,200 unboundBench prompts (0 cuts), vs 72 loops on OpenUncensored. - #1 GPQA &amp;…</blockquote>      </li>
+      <li>
+        <a href="https://huggingface.co/Betelgeuse-AI/Muse-Glimmer-1.5-30B-Betelgeuse-GGUF" rel="noreferrer">Betelgeuse-AI/Muse-Glimmer-1.5-30B-Betelgeuse-GGUF · Hugging Face</a>
+        <span class="meta">
+          latent-space          · 2026-12-22
+        </span>
+<blockquote>Production GGUF package of Muse Glimmer 1.5 30B (INT4) and validated speculative drafters for Betelgeuse v0.10.1 (Linux x86-64, CUDA SM86, 12 GiB VRAM reference). The target model preserves the exact original packed INT4 codes, FP16 scales, and FP16 fractional offsets (FQ4_G256…</blockquote>      </li>
+      <li>
+        <a href="https://github.com/Betelgeuse-AI/Betelgeuse" rel="noreferrer">GitHub - Betelgeuse-AI/Betelgeuse: A custom fork for frontier-scale mixture-of-experts inference on an RTX 3060 with 12 GB VRAM, 16 GB system RAM and local NVMe. Betelgeuse keeps dense computation on the GPU and brings routed experts into a bounded VRAM pool only when needed. · GitHub</a>
+        <span class="meta">
+          latent-space          · 2026-12-22
+        </span>
+<blockquote>α ORIONIS · LOCAL INFERENCE ENGINE More context. Less hardware. Extra Performance. High-performance local inference on the hardware you already own. Models · Install · Performance · Hardware · API · Documentation · Support English · 简体中文 · 日本語 · Deutsch · Français · Español ·…</blockquote>      </li>
+      <li>
+        <a href="https://huggingface.co/nokeepai/Muse-Glimmer-1.5-30B-Unbound-Basalt" rel="noreferrer">nokeepai/Muse-Glimmer-1.5-30B-Unbound-Basalt · Hugging Face</a>
+        <span class="meta">
+          latent-space          · 2026-12-22
+        </span>
+<blockquote>Uncensored Muse Glimmer 1.5 (30B dense multimodal reasoning model) — packaged in single self-contained .basalt files for 12 GB , 16 GB , 24 GB , and 32 GB+ NVIDIA GPUs. Built by nokeep labs from nokeepai/Muse-Glimmer-1.5-30B-Unbound using jesdga95/basalt . Every single pack…</blockquote>      </li>
+      <li>
+        <a href="https://latent.space/p/ainews-claude-opus-sonnet-5-6" rel="noreferrer">[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy</a>
+        <span class="meta">
+          latent-space · swyx .ai          · 2026-12-22
+        </span>
+<blockquote>Anthropic released Claude Opus 5.6 and Sonnet 5.6 today, three days after announcing restrictions on external LLM pretraining research and amid the ensuing #DeClaude backlash. While Fable 5.2 was still the #1 LLM in the world, both Gemini Neon and the universally welcomed GPT…</blockquote>      </li>
+      <li>
+        <a href="https://huggingface.co/nokeepai/Muse-Glimmer-1.5-30B-Unbound-GGUF" rel="noreferrer">nokeepai/Muse-Glimmer-1.5-30B-Unbound-GGUF · Hugging Face</a>
+        <span class="meta">
+          latent-space          · 2026-12-22
+        </span>
+<blockquote>Run uncensored Muse Glimmer 1.5 (30B dense multimodal reasoning model) locally with llama.cpp , glimmer-turbo , LM Studio, or Ollama. Built by nokeep labs directly from the verified full BF16 weights of nokeepai/Muse-Glimmer-1.5-30B-Unbound using upstream ggml-org/llama.cpp…</blockquote>      </li>
+      <li>
+        <a href="https://huggingface.co/nokeepai/Muse-Glimmer-1.5-30B-Unbound" rel="noreferrer">nokeepai/Muse-Glimmer-1.5-30B-Unbound · Hugging Face</a>
+        <span class="meta">
+          latent-space          · 2026-12-22
+        </span>
+<blockquote>#1 on BOTH unboundBench v3 judges (85.46 Bison · 80.09 Jev), #1 Benign False Alarms (93.90 / 91.32 ), #1 GPQA-198 (85.35% ) &amp; BFCL-100 (94.0% ), #1 harm64 (1.56%–3.12% ), and 4.2× fewer CoT loops — full ready-to-serve BF16 weights. Quantizers, researchers &amp; providers welcome (…</blockquote>      </li>
+    </ul>
+  </section>
+
+  <section class="candidates">
+    <h2>Candidates</h2>
+    <ol>
+      <li>muse-glimmer-1.5 <span class="meta">tf=107, df=7, score=1085.47</span></li>
+      <li>opus 5.6 <span class="meta">tf=117, df=2, score=744.23</span></li>
+      <li>sonnet 5.6 <span class="meta">tf=65, df=2, score=363.10</span></li>
+      <li>dflash-2 <span class="meta">tf=31, df=6, score=214.88</span></li>
+      <li>b-unbound <span class="meta">tf=27, df=4, score=149.95</span></li>
+      <li>claude opus 5.6 <span class="meta">tf=31, df=2, score=143.25</span></li>
+      <li>opus 5.6 and <span class="meta">tf=30, df=2, score=137.36</span></li>
+      <li>and sonnet <span class="meta">tf=25, df=2, score=108.60</span></li>
+      <li>opus <span class="meta">tf=181, df=2, score=99.55</span></li>
+      <li>meta-models <span class="meta">tf=15, df=7, score=90.11</span></li>
+    </ol>
+  </section>
+
+  <section class="queried-links">
+    <details>
+      <summary>All queried links (12)</summary>
+      <ul>
+        <li>
+          <a href="https://nokeep.ai/labs/models/muse-glimmer-unbound" rel="noreferrer">Muse-Glimmer-1.5-30B-Unbound · nokeep labs</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://huggingface.co/Betelgeuse-AI/Muse-Glimmer-1.5-30B-Betelgeuse-GGUF" rel="noreferrer">Betelgeuse-AI/Muse-Glimmer-1.5-30B-Betelgeuse-GGUF · Hugging Face</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://github.com/Betelgeuse-AI/Betelgeuse" rel="noreferrer">GitHub - Betelgeuse-AI/Betelgeuse: A custom fork for frontier-scale mixture-of-experts inference on an RTX 3060 with 12 GB VRAM, 16 GB system RAM and local NVMe. Betelgeuse keeps dense computation on the GPU and brings routed experts into a bounded VRAM pool only when needed. · GitHub</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://huggingface.co/nokeepai/Muse-Glimmer-1.5-30B-Unbound-Basalt" rel="noreferrer">nokeepai/Muse-Glimmer-1.5-30B-Unbound-Basalt · Hugging Face</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://latent.space/p/ainews-claude-opus-sonnet-5-6" rel="noreferrer">[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy</a>
+          <span class="meta">
+            latent-space · swyx .ai          </span>
+        </li>
+        <li>
+          <a href="https://huggingface.co/nokeepai/Muse-Glimmer-1.5-30B-Unbound-GGUF" rel="noreferrer">nokeepai/Muse-Glimmer-1.5-30B-Unbound-GGUF · Hugging Face</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://huggingface.co/nokeepai/Muse-Glimmer-1.5-30B-Unbound" rel="noreferrer">nokeepai/Muse-Glimmer-1.5-30B-Unbound · Hugging Face</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://github.com/youpi0214/local-llm-lab" rel="noreferrer">GitHub - youpi0214/local-llm-lab: An agent-guided toolkit for building, deploying, benchmarking, and maintaining your own local-first AI infrastructure. From hardware discovery to hybrid coding orchestration. · GitHub</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://www.anthropic.com/dec-2026-aird-risk-update" rel="noreferrer">https://www.anthropic.com/dec-2026-aird-risk-update</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://anthropic.com/aug-2026-risk-report" rel="noreferrer">https://anthropic.com/aug-2026-risk-report</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" rel="noreferrer">Introducing Claude Opus 5.6 and Claude Sonnet 5.6 \ Anthropic</a>
+          <span class="meta">
+            latent-space          </span>
+        </li>
+        <li>
+          <a href="https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered" rel="noreferrer">AI in science: 5 existential questions, answered</a>
+          <span class="meta">
+            mit-tech-review-ai · Daniel Grushkin          </span>
+        </li>
+      </ul>
+    </details>
+  </section>
+
+  <nav class="pager">
+<a href="/ai-wotd/d/2026-12-21/">← 2026-12-21</a>  </nav>
+</article>
+  </main>
+  <footer>
+    <p>Updated 2026-12-22T13:59:23+00:00. Built from public RSS, newsletters, and X.
+    Short attributed snippets shown under fair use; full text is never
+    redistributed. <a href="https://github.com/djalmaaraujo/ai-wotd">Source</a>.</p>
+  </footer>
+</body>
+</html>

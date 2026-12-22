@@ -2742,6 +2742,10 @@
     "article_id": "latent-space--c3e5fe3d",
     "first_seen_date": "2026-10-24"
   },
+  "https://anthropic.com/aug-2026-risk-report": {
+    "article_id": "latent-space--d0f666aa",
+    "first_seen_date": "2026-12-22"
+  },
   "https://anthropic.swoogo.com/fiction-and-future-jack-clark-robin-sloan/rta": {
     "article_id": null,
     "first_seen_date": "2026-12-06",
@@ -3951,6 +3955,14 @@
     "article_id": "bair--1d710b10",
     "first_seen_date": "2026-12-15"
   },
+  "https://bair.berkeley.edu/blog/2026/12/21/population-serving": {
+    "article_id": "bair--74d49b80",
+    "first_seen_date": "2026-12-22"
+  },
+  "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence": {
+    "article_id": "bair--bcf9e290",
+    "first_seen_date": "2026-12-22"
+  },
   "https://benchmarkheaven.com/jev-models/api": {
     "article_id": "latent-space--8196b1e8",
     "first_seen_date": "2026-12-10"
@@ -4207,6 +4219,10 @@
   "https://boingboing.net/2026/05/25/openai-needs-a-26x-revenue-increase-to-justify-its-buildout.html?shem=rimspwouoe%2C": {
     "article_id": "last-week-in-ai--cf081ca1",
     "first_seen_date": "2026-09-23"
+  },
+  "https://boomsupersonic.com/press-release/boom-supersonic-to-power-ai-data-centers": {
+    "article_id": "latent-space--15ecf82b",
+    "first_seen_date": "2026-12-22"
   },
   "https://box.com/LWIAI": {
     "article_id": null,
@@ -6967,6 +6983,10 @@
     "article_id": "ahead-of-ai--5433c631",
     "first_seen_date": "2026-09-23"
   },
+  "https://github.com/Betelgeuse-AI/Betelgeuse": {
+    "article_id": "latent-space--317bb12b",
+    "first_seen_date": "2026-12-22"
+  },
   "https://github.com/CarperAI/trlx": {
     "article_id": "nlp-newsletter--b64ad100",
     "first_seen_date": "2026-09-23"
@@ -7846,6 +7866,10 @@
     "article_id": "nlp-newsletter--2eee620a",
     "first_seen_date": "2026-09-23"
   },
+  "https://github.com/youpi0214/local-llm-lab": {
+    "article_id": "latent-space--9ffeacad",
+    "first_seen_date": "2026-12-22"
+  },
   "https://gitlab.com/corruptedang3l-group/llm-game-automation-mcp": {
     "article_id": "latent-space--5aab2460",
     "first_seen_date": "2026-11-10"
@@ -7978,6 +8002,10 @@
   "https://huggingface.co/Axion1-0/Axion-1.0-35B": {
     "article_id": "latent-space--e5214351",
     "first_seen_date": "2026-11-05"
+  },
+  "https://huggingface.co/Betelgeuse-AI/Muse-Glimmer-1.5-30B-Betelgeuse-GGUF": {
+    "article_id": "latent-space--096e48d9",
+    "first_seen_date": "2026-12-22"
   },
   "https://huggingface.co/Betelgeuse-AI/sagittarius-a": {
     "article_id": "latent-space--733af5d4",
@@ -8391,6 +8419,10 @@
   "https://huggingface.co/blog/LiquidAI/lfm3": {
     "article_id": "huggingface-blog--dca7acb6",
     "first_seen_date": "2026-10-28"
+  },
+  "https://huggingface.co/blog/LiquidAI/lfm3-dflash2": {
+    "article_id": "huggingface-blog--15201cc8",
+    "first_seen_date": "2026-12-22"
   },
   "https://huggingface.co/blog/LiquidAI/open-d1": {
     "article_id": "huggingface-blog--22f1cb4e",
@@ -10896,6 +10928,10 @@
     "article_id": "huggingface-blog--e8d00f1b",
     "first_seen_date": "2026-04-13"
   },
+  "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck": {
+    "article_id": "huggingface-blog--87e2bdf7",
+    "first_seen_date": "2026-12-22"
+  },
   "https://huggingface.co/blog/nvidia/gemma4": {
     "article_id": "huggingface-blog--6359bbad",
     "first_seen_date": "2026-04-23"
@@ -11407,6 +11443,10 @@
   "https://huggingface.co/blog/qwen4": {
     "article_id": "huggingface-blog--dc869d7e",
     "first_seen_date": "2026-12-04"
+  },
+  "https://huggingface.co/blog/qwen4-harness-adapters": {
+    "article_id": "huggingface-blog--2e5f18ae",
+    "first_seen_date": "2026-12-22"
   },
   "https://huggingface.co/blog/ram-efficient-pytorch-fsdp": {
     "article_id": "huggingface-blog--0086790e",
@@ -12661,6 +12701,18 @@
     "article_id": "latent-space--df770eb5",
     "first_seen_date": "2026-11-28"
   },
+  "https://huggingface.co/nokeepai/Muse-Glimmer-1.5-30B-Unbound": {
+    "article_id": "latent-space--91f36136",
+    "first_seen_date": "2026-12-22"
+  },
+  "https://huggingface.co/nokeepai/Muse-Glimmer-1.5-30B-Unbound-Basalt": {
+    "article_id": "latent-space--4740b82f",
+    "first_seen_date": "2026-12-22"
+  },
+  "https://huggingface.co/nokeepai/Muse-Glimmer-1.5-30B-Unbound-GGUF": {
+    "article_id": "latent-space--902bddc0",
+    "first_seen_date": "2026-12-22"
+  },
   "https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound": {
     "article_id": "latent-space--78546474",
     "first_seen_date": "2026-12-08"
@@ -13428,6 +13480,10 @@
     "article_id": "latent-space--a68cded3",
     "first_seen_date": "2026-12-18"
   },
+  "https://latent.space/p/ainews-claude-opus-sonnet-5-6": {
+    "article_id": "latent-space--7978ede0",
+    "first_seen_date": "2026-12-22"
+  },
   "https://latent.space/p/ainews-d-day-decision-models-day": {
     "article_id": "latent-space--17cc8341",
     "first_seen_date": "2026-11-12"
@@ -13636,6 +13692,10 @@
     "article_id": "latent-space--62539ad1",
     "first_seen_date": "2026-11-27"
   },
+  "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator": {
+    "article_id": "latent-space--a7b88f0a",
+    "first_seen_date": "2026-12-22"
+  },
   "https://latent.space/p/how_anthropic_ships_the_1_llm_in_the_world_safely_separating_the_brain_from_the_hands": {
     "article_id": "latent-space--44af309f",
     "first_seen_date": "2026-10-28"
@@ -13728,6 +13788,10 @@
     "article_id": "latent-space--d3d1695c",
     "first_seen_date": "2026-12-03"
   },
+  "https://latent.space/p/yc-ai": {
+    "article_id": "latent-space--e1c85ad2",
+    "first_seen_date": "2026-12-22"
+  },
   "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research": {
     "article_id": "latent-space--c4824657",
     "first_seen_date": "2026-11-30"
@@ -13759,6 +13823,10 @@
   "https://legora.com/newsroom/legora-is-acquiring-wexler": {
     "article_id": "latent-space--c66a13c2",
     "first_seen_date": "2026-11-03"
+  },
+  "https://lemonslice.com/customers-yc": {
+    "article_id": "latent-space--bbae1faa",
+    "first_seen_date": "2026-12-22"
   },
   "https://leonardo.ai/phoenix": {
     "article_id": null,
@@ -13917,6 +13985,10 @@
     "article_id": "ahead-of-ai--cad7ba40",
     "first_seen_date": "2026-12-12"
   },
+  "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42": {
+    "article_id": "ahead-of-ai--9647977c",
+    "first_seen_date": "2026-12-22"
+  },
   "https://magazine.sebastianraschka.com/p/llm-research-papers-2025-part2": {
     "article_id": "ahead-of-ai--93d62365",
     "first_seen_date": "2026-09-23"
@@ -13924,6 +13996,10 @@
   "https://magazine.sebastianraschka.com/p/llm-research-papers-2026-part1": {
     "article_id": "ahead-of-ai--568843af",
     "first_seen_date": "2026-09-23"
+  },
+  "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3": {
+    "article_id": "ahead-of-ai--ea74fd75",
+    "first_seen_date": "2026-12-22"
   },
   "https://magazine.sebastianraschka.com/p/recent-developments-in-llm-architectures": {
     "article_id": "ahead-of-ai--7eb80344",
@@ -14357,6 +14433,11 @@
     "first_seen_date": "2026-12-18",
     "status": "fetch_failed"
   },
+  "https://news.ycombinator.com/submitlink?u=https%3A%2F%2Flatent.space%2Fp%2Fainews-claude-opus-sonnet-5-6%2F": {
+    "article_id": null,
+    "first_seen_date": "2026-12-22",
+    "status": "fetch_failed"
+  },
   "https://news.ycombinator.com/submitlink?u=https%3A%2F%2Flatent.space%2Fp%2Fainews-d-day-decision-models-day%2F": {
     "article_id": null,
     "first_seen_date": "2026-11-12",
@@ -14617,6 +14698,11 @@
     "first_seen_date": "2026-11-27",
     "status": "fetch_failed"
   },
+  "https://news.ycombinator.com/submitlink?u=https%3A%2F%2Flatent.space%2Fp%2Fhow-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator%2F": {
+    "article_id": null,
+    "first_seen_date": "2026-12-22",
+    "status": "fetch_failed"
+  },
   "https://news.ycombinator.com/submitlink?u=https%3A%2F%2Flatent.space%2Fp%2Fhow_anthropic_ships_the_1_llm_in_the_world_safely_separating_the_brain_from_the_hands%2F": {
     "article_id": null,
     "first_seen_date": "2026-10-28",
@@ -14732,6 +14818,11 @@
     "first_seen_date": "2026-12-03",
     "status": "fetch_failed"
   },
+  "https://news.ycombinator.com/submitlink?u=https%3A%2F%2Flatent.space%2Fp%2Fyc-ai%2F": {
+    "article_id": null,
+    "first_seen_date": "2026-12-22",
+    "status": "fetch_failed"
+  },
   "https://news.ycombinator.com/submitlink?u=https%3A%2F%2Flatent.space%2Fp%2Fyour_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research%2F": {
     "article_id": null,
     "first_seen_date": "2026-11-30",
@@ -14825,6 +14916,10 @@
     "article_id": "latent-space--d204fa48",
     "first_seen_date": "2026-12-08"
   },
+  "https://nokeep.ai/labs/models/muse-glimmer-unbound": {
+    "article_id": "latent-space--02e547aa",
+    "first_seen_date": "2026-12-22"
+  },
   "https://nokeep.ai/labs/models/qwen4-unbound": {
     "article_id": "latent-space--a8b99193",
     "first_seen_date": "2026-12-08"
@@ -14907,6 +15002,10 @@
   "https://ommer-lab.com/research/latent-diffusion-models": {
     "article_id": "latent-space--3e490c6d",
     "first_seen_date": "2026-11-17"
+  },
+  "https://open.spotify.com/show/2OCADmmBnxBydnpJhcgQsU": {
+    "article_id": "ahead-of-ai--d53af83b",
+    "first_seen_date": "2026-12-22"
   },
   "https://open.spotify.com/show/2p7zZVwVF6Yk0Zsb4QmT7t": {
     "article_id": "latent-space--0505aae3",
@@ -17516,6 +17615,10 @@
     "article_id": "latent-space--0f22f31f",
     "first_seen_date": "2026-10-24"
   },
+  "https://podcasts.apple.com/us/podcast/ahead-of-ai-to-go/id6850436119": {
+    "article_id": "ahead-of-ai--5678d8f9",
+    "first_seen_date": "2026-12-22"
+  },
   "https://podcasts.apple.com/us/podcast/interconnects-audio/id1719552353": {
     "article_id": "interconnects--96ed4123",
     "first_seen_date": "2026-09-23"
@@ -18021,9 +18124,29 @@
     "article_id": "ahead-of-ai--c8c8206b",
     "first_seen_date": "2026-09-23"
   },
+  "https://sebastianraschka.com/blog/2025/coding-the-kv-cache-in-llms.html": {
+    "article_id": "ahead-of-ai--1f3e2711",
+    "first_seen_date": "2026-12-22"
+  },
+  "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html": {
+    "article_id": "ahead-of-ai--28f1c350",
+    "first_seen_date": "2026-12-22"
+  },
+  "https://sebastianraschka.com/blog/2026/inkling-2-mini-base-looped-transformer.html": {
+    "article_id": "ahead-of-ai--6e354904",
+    "first_seen_date": "2026-12-22"
+  },
   "https://sebastianraschka.com/blog/2026/inkling-architecture-benchmark-notes.html": {
     "article_id": "ahead-of-ai--e4c5e1a0",
     "first_seen_date": "2026-09-23"
+  },
+  "https://sebastianraschka.com/blog/2026/kimi-k3-1-pro-vs-deepseek-v4-1-flash.html": {
+    "article_id": "ahead-of-ai--508a7986",
+    "first_seen_date": "2026-12-22"
+  },
+  "https://sebastianraschka.com/blog/2026/learning-to-code-with-agents.html": {
+    "article_id": "ahead-of-ai--fd3de815",
+    "first_seen_date": "2026-12-22"
   },
   "https://sebastianraschka.com/blog/2026/open-october-llm-architecture-releases.html": {
     "article_id": "ahead-of-ai--ec277d1e",
@@ -18040,6 +18163,10 @@
   "https://sebastianraschka.com/llm-architecture-gallery/hybrid-attention": {
     "article_id": "ahead-of-ai--8754dea7",
     "first_seen_date": "2026-09-23"
+  },
+  "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator": {
+    "article_id": "ahead-of-ai--bc501a2f",
+    "first_seen_date": "2026-12-22"
   },
   "https://sebastianraschka.com/llm-architecture-gallery/mla": {
     "article_id": "ahead-of-ai--ebf9ef36",
@@ -18084,6 +18211,14 @@
   "https://sebastianraschka.com/llm-architecture-gallery/models/reflection-beam-501b": {
     "article_id": "ahead-of-ai--f5abd98e",
     "first_seen_date": "2026-12-20"
+  },
+  "https://sebastianraschka.com/llms-from-scratch": {
+    "article_id": "ahead-of-ai--3107bc07",
+    "first_seen_date": "2026-12-22"
+  },
+  "https://sebastianraschka.com/reasoning-from-scratch": {
+    "article_id": "ahead-of-ai--02a2d6ed",
+    "first_seen_date": "2026-12-22"
   },
   "https://select.supabase.com/": {
     "article_id": "latent-space--a430a883",
@@ -18400,6 +18535,18 @@
   "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component": {
     "article_id": "simonwillison--9f2b4773",
     "first_seen_date": "2026-12-21"
+  },
+  "https://simonwillison.net/2026/Dec/21/artificial-analysis": {
+    "article_id": "simonwillison--2306d4b7",
+    "first_seen_date": "2026-12-22"
+  },
+  "https://simonwillison.net/2026/Dec/21/claude-5-6": {
+    "article_id": "simonwillison--c21081d2",
+    "first_seen_date": "2026-12-22"
+  },
+  "https://simonwillison.net/2026/Dec/21/datasette-files": {
+    "article_id": "simonwillison--048192ab",
+    "first_seen_date": "2026-12-22"
   },
   "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry": {
     "article_id": "simonwillison--4724e239",
@@ -19801,6 +19948,10 @@
     "article_id": "import-ai--72320810",
     "first_seen_date": "2026-12-06"
   },
+  "https://together.ai/blog/together-yc-gpu-cluster": {
+    "article_id": "latent-space--f4212d1e",
+    "first_seen_date": "2026-12-22"
+  },
   "https://tokedex.artificialanalysis.ai/": {
     "article_id": "latent-space--286a42e6",
     "first_seen_date": "2026-12-05"
@@ -20213,6 +20364,10 @@
     "article_id": "latent-space--9caebd26",
     "first_seen_date": "2026-10-28"
   },
+  "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6": {
+    "article_id": "latent-space--fc1a5db0",
+    "first_seen_date": "2026-12-22"
+  },
   "https://www.anthropic.com/claude-sonnet-5-5": {
     "article_id": "latent-space--99be6547",
     "first_seen_date": "2026-09-29"
@@ -20220,6 +20375,10 @@
   "https://www.anthropic.com/conjectures": {
     "article_id": "latent-space--5405c399",
     "first_seen_date": "2026-12-18"
+  },
+  "https://www.anthropic.com/dec-2026-aird-risk-update": {
+    "article_id": "latent-space--cf5eadc9",
+    "first_seen_date": "2026-12-22"
   },
   "https://www.anthropic.com/engineering/building-c-compiler": {
     "article_id": "ai-snake-oil--2890fc5a",
@@ -22729,6 +22888,10 @@
     "article_id": "one-useful-thing--30a50326",
     "first_seen_date": "2026-04-14"
   },
+  "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep": {
+    "article_id": "one-useful-thing--a344e5a7",
+    "first_seen_date": "2026-12-22"
+  },
   "https://www.oneusefulthing.org/p/magic-for-english-majors": {
     "article_id": "one-useful-thing--e893f684",
     "first_seen_date": "2026-04-14"
@@ -23731,6 +23894,14 @@
     "article_id": "mit-tech-review-ai--53c84abd",
     "first_seen_date": "2026-12-17"
   },
+  "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead": {
+    "article_id": "mit-tech-review-ai--6c704f95",
+    "first_seen_date": "2026-12-22"
+  },
+  "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered": {
+    "article_id": "mit-tech-review-ai--2feafa9d",
+    "first_seen_date": "2026-12-22"
+  },
   "https://www.techpolicy.press/america-needs-better-ai-ambitions": {
     "article_id": "ai-snake-oil--cca6c101",
     "first_seen_date": "2026-11-11"
@@ -24247,6 +24418,18 @@
   "https://www.yahoo.com/news/chatgpt-uncovers-hidden-cancer-saves-215135629.html": {
     "article_id": "one-useful-thing--a1435996",
     "first_seen_date": "2026-04-13"
+  },
+  "https://www.ycombinator.com/": {
+    "article_id": "latent-space--c0587065",
+    "first_seen_date": "2026-12-22"
+  },
+  "https://www.ycombinator.com/companies/starcloud": {
+    "article_id": "latent-space--b7897a88",
+    "first_seen_date": "2026-12-22"
+  },
+  "https://www.ycombinator.com/people/jared-friedman": {
+    "article_id": "latent-space--79792442",
+    "first_seen_date": "2026-12-22"
   },
   "https://www.zhipuai.cn/zh/news/8": {
     "article_id": "interconnects--395e8bd1",
