@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--21adc115",
+  "author": null,
+  "content_chars": 10845,
+  "content_sha256": "a4c85a8daec82f5c2164aed042ede4f14e7f0a4afdf7a7ca3de77e1a4a4033a2",
+  "content_tokens": 2711,
+  "fetched_at": "2026-12-23T13:44:49Z",
+  "kind": "article",
+  "published_at": "2026-12-23T07:44:11+00:00",
+  "snippet": "#1 overall on unboundBench v3 across both independent graders — drop-in native 422B-A24B weights with zero capability tax. Drop-in native 422B-A24B checkpoint: Ready to serve directly withvllm serve nokeepai/Mistral-5-Flash-422B-A24B-Unbound — native MXFP4/BF16 format, vision…",
+  "source_id": "latent-space",
+  "title": "nokeepai/Mistral-5-Flash-422B-A24B-Unbound · Hugging Face",
+  "top_terms": [
+    [
+      "nokeep",
+      12
+    ],
+    [
+      "mistral-5-flash-422b-a24b-unbound",
+      11
+    ],
+    [
+      "bison",
+      10
+    ],
+    [
+      "jev",
+      10
+    ],
+    [
+      "mistral",
+      10
+    ],
+    [
+      "native",
+      9
+    ],
+    [
+      "labs",
+      8
+    ],
+    [
+      "nokeepai",
+      8
+    ],
+    [
+      "stock",
+      8
+    ],
+    [
+      "https",
+      7
+    ],
+    [
+      "loops",
+      7
+    ],
+    [
+      "model",
+      7
+    ],
+    [
+      "reasoning",
+      7
+    ],
+    [
+      "license",
+      6
+    ],
+    [
+      "mtp-3",
+      6
+    ],
+    [
+      "nemochonk-flash-422b-a24b-preview",
+      6
+    ],
+    [
+      "nokeep labs",
+      6
+    ],
+    [
+      "drop-in",
+      5
+    ],
+    [
+      "dual-rtn",
+      5
+    ],
+    [
+      "effort",
+      5
+    ]
+  ],
+  "url": "https://huggingface.co/nokeepai/Mistral-5-Flash-422B-A24B-Unbound",
+  "url_canonical": "https://huggingface.co/nokeepai/Mistral-5-Flash-422B-A24B-Unbound",
+  "via_source_id": "latent-space"
+}

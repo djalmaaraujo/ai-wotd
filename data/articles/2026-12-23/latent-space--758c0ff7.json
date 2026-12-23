@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--758c0ff7",
+  "author": null,
+  "content_chars": 5218,
+  "content_sha256": "097de5eb4e47ab27fd493f5807384aea75b6a03dac5abb4a99912e57e1f9fbd7",
+  "content_tokens": 1304,
+  "fetched_at": "2026-12-23T13:44:49Z",
+  "kind": "article",
+  "published_at": "2026-12-23T07:44:11+00:00",
+  "snippet": "Run uncensored Mistral 5 Flash (422.1B total, 24.1B active) locally with llama.cpp , LM Studio, Ollama, or multi-GPU / high-RAM workstations. Built by nokeep labs directly from the verified native weights of nokeepai/Mistral-5-Flash-422B-A24B-Unbound using upstream…",
+  "source_id": "latent-space",
+  "title": "nokeepai/Mistral-5-Flash-422B-A24B-Unbound-GGUF · Hugging Face",
+  "top_terms": [
+    [
+      "gb",
+      16
+    ],
+    [
+      "mxfp4",
+      11
+    ],
+    [
+      "moe",
+      10
+    ],
+    [
+      "gib",
+      9
+    ],
+    [
+      "ram",
+      9
+    ],
+    [
+      "gguf",
+      8
+    ],
+    [
+      "gpu",
+      8
+    ],
+    [
+      "exps",
+      7
+    ],
+    [
+      "q8",
+      7
+    ],
+    [
+      "hybrid",
+      6
+    ],
+    [
+      "native",
+      6
+    ],
+    [
+      "q2",
+      6
+    ],
+    [
+      "vision",
+      6
+    ],
+    [
+      "ffn",
+      5
+    ],
+    [
+      "full",
+      5
+    ],
+    [
+      "license",
+      5
+    ],
+    [
+      "mtp",
+      5
+    ],
+    [
+      "cpp",
+      4
+    ],
+    [
+      "cpu",
+      4
+    ],
+    [
+      "experts",
+      4
+    ]
+  ],
+  "url": "https://huggingface.co/nokeepai/Mistral-5-Flash-422B-A24B-Unbound-GGUF",
+  "url_canonical": "https://huggingface.co/nokeepai/Mistral-5-Flash-422B-A24B-Unbound-GGUF",
+  "via_source_id": "latent-space"
+}

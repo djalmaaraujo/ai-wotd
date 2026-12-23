@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--f146e120",
+  "author": null,
+  "content_chars": 5489,
+  "content_sha256": "f35eaa153a2c6253c367bc0d64da16449212bef4f5716c200995f627771dd8ce",
+  "content_tokens": 1372,
+  "fetched_at": "2026-12-23T13:44:50Z",
+  "kind": "article",
+  "published_at": "2026-12-23T07:44:11+00:00",
+  "snippet": "Run uncensored Mistral 5 Nano (95.2B total, 6.7B active) locally with llama.cpp , LM Studio, Ollama, or Unsloth Desktop. Built by nokeep labs directly from the verified native weights of nokeepai/Mistral-5-Nano-95B-A7B-Unbound using upstream ggml-org/llama.cpp (master @ f8437be…",
+  "source_id": "latent-space",
+  "title": "nokeepai/Mistral-5-Nano-95B-A7B-Unbound-GGUF · Hugging Face",
+  "top_terms": [
+    [
+      "gb",
+      20
+    ],
+    [
+      "gguf",
+      12
+    ],
+    [
+      "gib",
+      12
+    ],
+    [
+      "mxfp4",
+      12
+    ],
+    [
+      "imatrix",
+      9
+    ],
+    [
+      "q8",
+      9
+    ],
+    [
+      "moe",
+      8
+    ],
+    [
+      "mtp",
+      7
+    ],
+    [
+      "vision",
+      7
+    ],
+    [
+      "gpu",
+      5
+    ],
+    [
+      "license",
+      5
+    ],
+    [
+      "native",
+      5
+    ],
+    [
+      "ram",
+      5
+    ],
+    [
+      "cpp",
+      4
+    ],
+    [
+      "experts",
+      4
+    ],
+    [
+      "iq2",
+      4
+    ],
+    [
+      "llama",
+      4
+    ],
+    [
+      "md",
+      4
+    ],
+    [
+      "mistral",
+      4
+    ],
+    [
+      "nokeep",
+      4
+    ]
+  ],
+  "url": "https://huggingface.co/nokeepai/Mistral-5-Nano-95B-A7B-Unbound-GGUF",
+  "url_canonical": "https://huggingface.co/nokeepai/Mistral-5-Nano-95B-A7B-Unbound-GGUF",
+  "via_source_id": "latent-space"
+}

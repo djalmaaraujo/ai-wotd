@@ -1,0 +1,98 @@
+{
+  "article_id": "simonwillison--04e49400",
+  "author": "Simon Willison",
+  "content_chars": 971,
+  "content_sha256": "48e08ff5c2cc23cbdf9f4fefa4e403154f23321e7df708e374c1efc59815ab5d",
+  "content_tokens": 242,
+  "fetched_at": "2026-12-23T13:44:43Z",
+  "kind": "article",
+  "published_at": "2026-12-22T23:58:27+00:00",
+  "snippet": "22nd December 2026 - Link Blog Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22). Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard…",
+  "source_id": "simonwillison",
+  "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+  "top_terms": [
+    [
+      "datasette",
+      6
+    ],
+    [
+      "december",
+      5
+    ],
+    [
+      "december 2026",
+      5
+    ],
+    [
+      "traces",
+      4
+    ],
+    [
+      "advent",
+      3
+    ],
+    [
+      "datasette advent",
+      3
+    ],
+    [
+      "opentelemetry",
+      3
+    ],
+    [
+      "slow",
+      3
+    ],
+    [
+      "slow sql",
+      3
+    ],
+    [
+      "sql",
+      3
+    ],
+    [
+      "th",
+      3
+    ],
+    [
+      "th december",
+      3
+    ],
+    [
+      "th december 2026",
+      3
+    ],
+    [
+      "video",
+      3
+    ],
+    [
+      "advent day",
+      2
+    ],
+    [
+      "alex",
+      2
+    ],
+    [
+      "datasette advent day",
+      2
+    ],
+    [
+      "datasette to",
+      2
+    ],
+    [
+      "datasette to fix",
+      2
+    ],
+    [
+      "fix",
+      2
+    ]
+  ],
+  "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+  "url_canonical": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces",
+  "via_source_id": null
+}

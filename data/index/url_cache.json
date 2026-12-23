@@ -4565,6 +4565,10 @@
     "article_id": "codenewsletter--1af4781d",
     "first_seen_date": "2026-09-30"
   },
+  "https://codenewsletter.ai/p/anthropic-s-new-model-outranks-openai-s-latest-gpt-6-3-astra": {
+    "article_id": "codenewsletter--cd1a8250",
+    "first_seen_date": "2026-12-23"
+  },
   "https://codenewsletter.ai/p/anthropic-s-security-agent-can-now-block-risky-merges": {
     "article_id": "codenewsletter--05a04e0a",
     "first_seen_date": "2026-12-02"
@@ -5673,6 +5677,11 @@
     "article_id": "interconnects--445e5fb1",
     "first_seen_date": "2026-09-23"
   },
+  "https://data.mercor.com/": {
+    "article_id": null,
+    "first_seen_date": "2026-12-23",
+    "status": "fetch_failed"
+  },
   "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%3A10.7910%2FDVN%2FIO8NQU": {
     "article_id": null,
     "first_seen_date": "2026-04-13",
@@ -5801,6 +5810,10 @@
   "https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types": {
     "article_id": "google-deepmind--3a784598",
     "first_seen_date": "2026-10-23"
+  },
+  "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents": {
+    "article_id": "google-deepmind--f4af5b48",
+    "first_seen_date": "2026-12-23"
   },
   "https://deepmind.google/blog/build-with-nano-banana-pro-our-gemini-3-pro-image-model": {
     "article_id": "google-deepmind--432c343e",
@@ -8243,6 +8256,10 @@
   "https://huggingface.co/bartowski/ukisai_Swift-Qwen3.8-27b-GGUF": {
     "article_id": "latent-space--418d9217",
     "first_seen_date": "2026-09-23"
+  },
+  "https://huggingface.co/benthecarman/Qwen4-35B-A3B-uncensored-GGUF": {
+    "article_id": "latent-space--f0b0e8da",
+    "first_seen_date": "2026-12-23"
   },
   "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy": {
     "article_id": "latent-space--1f937754",
@@ -12701,6 +12718,26 @@
     "article_id": "latent-space--df770eb5",
     "first_seen_date": "2026-11-28"
   },
+  "https://huggingface.co/nokeepai/Mistral-5-Flash-422B-A24B-Unbound": {
+    "article_id": "latent-space--21adc115",
+    "first_seen_date": "2026-12-23"
+  },
+  "https://huggingface.co/nokeepai/Mistral-5-Flash-422B-A24B-Unbound-GGUF": {
+    "article_id": "latent-space--758c0ff7",
+    "first_seen_date": "2026-12-23"
+  },
+  "https://huggingface.co/nokeepai/Mistral-5-Nano-95B-A7B-Unbound": {
+    "article_id": "latent-space--223d265f",
+    "first_seen_date": "2026-12-23"
+  },
+  "https://huggingface.co/nokeepai/Mistral-5-Nano-95B-A7B-Unbound-Basalt": {
+    "article_id": "latent-space--55ad7f03",
+    "first_seen_date": "2026-12-23"
+  },
+  "https://huggingface.co/nokeepai/Mistral-5-Nano-95B-A7B-Unbound-GGUF": {
+    "article_id": "latent-space--f146e120",
+    "first_seen_date": "2026-12-23"
+  },
   "https://huggingface.co/nokeepai/Muse-Glimmer-1.5-30B-Unbound": {
     "article_id": "latent-space--91f36136",
     "first_seen_date": "2026-12-22"
@@ -12845,6 +12882,11 @@
   "https://huggingface.co/spaces/LessThanThreeAI/Qwen3.8-27B-Humanlike-Chat": {
     "article_id": "latent-space--9f864a85",
     "first_seen_date": "2026-10-03"
+  },
+  "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard": {
+    "article_id": null,
+    "first_seen_date": "2026-12-23",
+    "status": "fetch_failed"
   },
   "https://huggingface.co/spaces/ccore/RIFTWARD": {
     "article_id": null,
@@ -13038,6 +13080,11 @@
   "https://ifp.org/preparing-for-ai-research-automation": {
     "article_id": "import-ai--b1026f76",
     "first_seen_date": "2026-12-06"
+  },
+  "https://imgur.com/a/URN8Y9n": {
+    "article_id": null,
+    "first_seen_date": "2026-12-23",
+    "status": "fetch_failed"
   },
   "https://importai.substack.com/p/import-ai-464-fables-writes-gpu-kernels": {
     "article_id": "import-ai--5eafdee3",
@@ -13563,6 +13610,10 @@
   "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n": {
     "article_id": "latent-space--036dfa69",
     "first_seen_date": "2026-12-03"
+  },
+  "https://latent.space/p/ainews-openhands-micro1": {
+    "article_id": "latent-space--af1e837b",
+    "first_seen_date": "2026-12-23"
   },
   "https://latent.space/p/ainews-perplexity-hits-a-1b-revenue-run-rate-up-4x-in-2026": {
     "article_id": "latent-space--c8d1945d",
@@ -14538,6 +14589,11 @@
     "first_seen_date": "2026-12-03",
     "status": "fetch_failed"
   },
+  "https://news.ycombinator.com/submitlink?u=https%3A%2F%2Flatent.space%2Fp%2Fainews-openhands-micro1%2F": {
+    "article_id": null,
+    "first_seen_date": "2026-12-23",
+    "status": "fetch_failed"
+  },
   "https://news.ycombinator.com/submitlink?u=https%3A%2F%2Flatent.space%2Fp%2Fainews-perplexity-hits-a-1b-revenue-run-rate-up-4x-in-2026%2F": {
     "article_id": null,
     "first_seen_date": "2026-11-17",
@@ -14915,6 +14971,10 @@
   "https://nokeep.ai/": {
     "article_id": "latent-space--d204fa48",
     "first_seen_date": "2026-12-08"
+  },
+  "https://nokeep.ai/labs/bench/leaderboard": {
+    "article_id": "latent-space--5cdae7fd",
+    "first_seen_date": "2026-12-23"
   },
   "https://nokeep.ai/labs/models/muse-glimmer-unbound": {
     "article_id": "latent-space--02e547aa",
@@ -15620,6 +15680,10 @@
   "https://openai.com/index/chatgpt-expanding-world-of-work": {
     "article_id": "openai-blog--36b23791",
     "first_seen_date": "2026-10-27"
+  },
+  "https://openai.com/index/chatgpt-financial-services-updates": {
+    "article_id": "openai-blog--f9d06cdb",
+    "first_seen_date": "2026-12-23"
   },
   "https://openai.com/index/chatgpt-for-academic-researchers": {
     "article_id": "openai-blog--dd5f6f5e",
@@ -16703,6 +16767,10 @@
     "article_id": "openai-blog--36ccc78d",
     "first_seen_date": "2026-05-05"
   },
+  "https://openai.com/index/openai-safety-cases-update": {
+    "article_id": "openai-blog--56330953",
+    "first_seen_date": "2026-12-23"
+  },
   "https://openai.com/index/openai-servicenow-partnership-expansion": {
     "article_id": "openai-blog--67c98a44",
     "first_seen_date": "2026-10-29"
@@ -16726,6 +16794,10 @@
   "https://openai.com/index/openai-to-acquire-pierre": {
     "article_id": "openai-blog--2feee1b5",
     "first_seen_date": "2026-11-05"
+  },
+  "https://openai.com/index/opening-an-openai-office-in-canada": {
+    "article_id": "openai-blog--0c34e845",
+    "first_seen_date": "2026-12-23"
   },
   "https://openai.com/index/oracle": {
     "article_id": "openai-blog--2707c2e1",
@@ -17861,6 +17933,10 @@
     "article_id": "google-research--c358ae31",
     "first_seen_date": "2026-10-07"
   },
+  "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping": {
+    "article_id": "google-research--6cfc282c",
+    "first_seen_date": "2026-12-23"
+  },
   "https://research.google/blog/empirical-research-assistance-era-from-nature-publication-to-catalyzing-computational-discovery": {
     "article_id": "latent-space--f711e23a",
     "first_seen_date": "2026-09-23"
@@ -18547,6 +18623,26 @@
   "https://simonwillison.net/2026/Dec/21/datasette-files": {
     "article_id": "simonwillison--048192ab",
     "first_seen_date": "2026-12-22"
+  },
+  "https://simonwillison.net/2026/Dec/22/asgi-gzip": {
+    "article_id": "simonwillison--5ae255c8",
+    "first_seen_date": "2026-12-23"
+  },
+  "https://simonwillison.net/2026/Dec/22/datasette-export-database": {
+    "article_id": "simonwillison--36b5850d",
+    "first_seen_date": "2026-12-23"
+  },
+  "https://simonwillison.net/2026/Dec/22/llm-anthropic": {
+    "article_id": "simonwillison--31e47bf6",
+    "first_seen_date": "2026-12-23"
+  },
+  "https://simonwillison.net/2026/Dec/22/opentelemetry-traces": {
+    "article_id": "simonwillison--04e49400",
+    "first_seen_date": "2026-12-23"
+  },
+  "https://simonwillison.net/2026/Dec/23/boris-cherny": {
+    "article_id": "simonwillison--2e068695",
+    "first_seen_date": "2026-12-23"
   },
   "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry": {
     "article_id": "simonwillison--4724e239",
@@ -20034,6 +20130,10 @@
     "article_id": "interconnects--b99db2b6",
     "first_seen_date": "2026-09-23"
   },
+  "https://unlap.ai/maxxbench": {
+    "article_id": "latent-space--fa67650d",
+    "first_seen_date": "2026-12-23"
+  },
   "https://unsloth.ai/docs/models/deepseek-v4.1-flash": {
     "article_id": "latent-space--4fe03003",
     "first_seen_date": "2026-10-31"
@@ -20954,6 +21054,10 @@
     "article_id": "import-ai--9fd7f91a",
     "first_seen_date": "2026-12-06"
   },
+  "https://www.cs.cmu.edu/~enron": {
+    "article_id": "latent-space--7a79b34c",
+    "first_seen_date": "2026-12-23"
+  },
   "https://www.cs.princeton.edu/~arvindn/talks/icml-2026-annotated-slides": {
     "article_id": "ai-snake-oil--f141fc3a",
     "first_seen_date": "2026-09-23"
@@ -21595,6 +21699,11 @@
   "https://www.investing.com/news/stock-market-news/nvidia-shares-fall-10-as-report-of-sec-accounting-probe-adds-to-pressure-5042464": {
     "article_id": null,
     "first_seen_date": "2026-11-21",
+    "status": "fetch_failed"
+  },
+  "https://www.investing.com/news/stock-market-news/us-bankruptcy-judge-approves-spirit-airlines-data-sale-to-google-5034262": {
+    "article_id": null,
+    "first_seen_date": "2026-12-23",
     "status": "fetch_failed"
   },
   "https://www.iru.com/blog/black-october": {
@@ -23212,6 +23321,10 @@
     "article_id": "latent-space--5f5eda1f",
     "first_seen_date": "2026-12-03"
   },
+  "https://www.openhands.dev/blog/openhands-joins-micro1": {
+    "article_id": "latent-space--15b450af",
+    "first_seen_date": "2026-12-23"
+  },
   "https://www.owlposting.com/": {
     "article_id": "latent-space--9b56f308",
     "first_seen_date": "2026-10-15"
@@ -23997,6 +24110,11 @@
   "https://www.theinformation.com/articles/secret-technique-behind-openais-astra-model-sparks-security-concerns": {
     "article_id": null,
     "first_seen_date": "2026-09-23",
+    "status": "fetch_failed"
+  },
+  "https://www.theinformation.com/articles/startups-find-old-slack-threads-tickets-suddenly-high-demand": {
+    "article_id": null,
+    "first_seen_date": "2026-12-23",
     "status": "fetch_failed"
   },
   "https://www.theinformation.com/articles/unpacking-mystery-getting-chip-allocation-nvidia": {

@@ -1,0 +1,268 @@
+{
+  "candidates": [
+    {
+      "articles": [
+        "latent-space--5cdae7fd",
+        "latent-space--af1e837b"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 131.512965,
+      "term": "uncensored build",
+      "tf_today": 29
+    },
+    {
+      "articles": [
+        "latent-space--21adc115",
+        "latent-space--223d265f",
+        "latent-space--55ad7f03",
+        "latent-space--758c0ff7",
+        "latent-space--af1e837b"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 5,
+      "score": 126.464933,
+      "term": "mtp-3",
+      "tf_today": 22
+    },
+    {
+      "articles": [
+        "latent-space--21adc115",
+        "latent-space--223d265f",
+        "latent-space--55ad7f03",
+        "latent-space--758c0ff7",
+        "latent-space--f146e120"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 5,
+      "score": 119.005134,
+      "term": "native mxfp4",
+      "tf_today": 21
+    },
+    {
+      "articles": [
+        "latent-space--223d265f",
+        "latent-space--55ad7f03",
+        "latent-space--f146e120"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 3,
+      "score": 67.99712,
+      "term": "mistral-5-nano-95b-a7b-unbound",
+      "tf_today": 16
+    },
+    {
+      "articles": [
+        "latent-space--15b450af",
+        "latent-space--af1e837b"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 55.451774,
+      "term": "micro1",
+      "tf_today": 15
+    },
+    {
+      "articles": [
+        "latent-space--21adc115",
+        "latent-space--758c0ff7"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 50.55027,
+      "term": "mistral-5-flash-422b-a24b-unbound",
+      "tf_today": 14
+    },
+    {
+      "articles": [
+        "latent-space--15b450af",
+        "latent-space--af1e837b"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 45.74366,
+      "term": "openhands",
+      "tf_today": 13
+    },
+    {
+      "articles": [
+        "latent-space--21adc115",
+        "latent-space--223d265f",
+        "latent-space--55ad7f03",
+        "latent-space--758c0ff7"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 4,
+      "score": 45.556622,
+      "term": "mtp-3 speculative",
+      "tf_today": 11
+    },
+    {
+      "articles": [
+        "latent-space--21adc115",
+        "latent-space--223d265f",
+        "latent-space--55ad7f03",
+        "latent-space--758c0ff7",
+        "latent-space--af1e837b",
+        "latent-space--f146e120"
+      ],
+      "avg_tf_baseline": 5.0,
+      "df_today": 6,
+      "score": 33.49863,
+      "term": "mxfp4",
+      "tf_today": 44
+    },
+    {
+      "articles": [
+        "latent-space--7a79b34c",
+        "latent-space--af1e837b"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 31.971937,
+      "term": "enron",
+      "tf_today": 10
+    }
+  ],
+  "date": "2026-12-23",
+  "evidence_article_ids": [
+    "latent-space--21adc115",
+    "latent-space--758c0ff7"
+  ],
+  "judge": {
+    "input_tokens": 21354,
+    "model": "jev-1.14.0",
+    "pool_size": 39,
+    "signals": {
+      "drop-in native": {
+        "dominance": 2.55,
+        "event": 0.83,
+        "form": 0.46,
+        "novelty": 0.72,
+        "specificity": 1.76
+      },
+      "face": {
+        "dominance": 2.19,
+        "event": 0.78,
+        "form": 0.54,
+        "novelty": 0.48,
+        "specificity": 1.0
+      },
+      "hugging face": {
+        "dominance": 2.91,
+        "event": 0.78,
+        "form": 0.81,
+        "novelty": 0.49,
+        "specificity": 1.22
+      },
+      "micro1": {
+        "dominance": 2.24,
+        "event": 0.97,
+        "form": 0.82,
+        "novelty": 0.88,
+        "specificity": 0.97
+      },
+      "mistral's": {
+        "dominance": 2.65,
+        "event": 0.88,
+        "form": 0.4,
+        "novelty": 0.71,
+        "specificity": 1.61
+      },
+      "mistral-5-flash-422b-a24b-unbound": {
+        "dominance": 2.5,
+        "event": 0.85,
+        "form": 0.84,
+        "novelty": 0.84,
+        "specificity": 2.0
+      },
+      "mistral-5-nano-95b-a7b-unbound": {
+        "dominance": 2.37,
+        "event": 0.69,
+        "form": 0.83,
+        "novelty": 0.77,
+        "specificity": 2.0
+      },
+      "mtp-3 speculative decoding": {
+        "dominance": 1.94,
+        "event": 0.51,
+        "form": 0.77,
+        "novelty": 0.76,
+        "specificity": 2.0
+      },
+      "mxfp4 routed experts": {
+        "dominance": 2.61,
+        "event": 0.75,
+        "form": 0.77,
+        "novelty": 0.78,
+        "specificity": 2.0
+      },
+      "native mxfp4": {
+        "dominance": 2.7,
+        "event": 0.8,
+        "form": 0.71,
+        "novelty": 0.79,
+        "specificity": 1.99
+      },
+      "native weights": {
+        "dominance": 2.76,
+        "event": 0.81,
+        "form": 0.64,
+        "novelty": 0.67,
+        "specificity": 1.93
+      },
+      "nokeep labs": {
+        "dominance": 2.8,
+        "event": 0.83,
+        "form": 0.89,
+        "novelty": 0.68,
+        "specificity": 1.37
+      },
+      "openhands": {
+        "dominance": 2.24,
+        "event": 0.98,
+        "form": 0.9,
+        "novelty": 0.81,
+        "specificity": 1.98
+      },
+      "unboundbench v3 leaderboard": {
+        "dominance": 1.91,
+        "event": 0.47,
+        "form": 0.82,
+        "novelty": 0.65,
+        "specificity": 2.0
+      },
+      "uncensored build": {
+        "dominance": 2.53,
+        "event": 0.74,
+        "form": 0.8,
+        "novelty": 0.72,
+        "specificity": 1.87
+      }
+    },
+    "status": "ok",
+    "survivors": [
+      "mistral-5-flash-422b-a24b-unbound",
+      "uncensored build",
+      "mistral-5-nano-95b-a7b-unbound",
+      "openhands"
+    ]
+  },
+  "label": "Mistral-5-Flash-422B-A24B-Unbound",
+  "llm": {
+    "definition": {
+      "references": [
+        "https://huggingface.co/nokeepai/Mistral-5-Flash-422B-A24B-Unbound",
+        "https://huggingface.co/nokeepai/Mistral-5-Flash-422B-A24B-Unbound-GGUF",
+        "https://github.com/mistralai/mistral-src"
+      ],
+      "text": "Mistral-5-Flash-422B-A24B-Unbound is an open-weight mixture-of-experts language model released by Nokeep AI, based on the Mistral 5 architecture with 422 billion total parameters and 24.1 billion active parameters per forward pass. It uses native MXFP4 quantization for routed experts and BF16 for dense layers, supports vision, tool calling, and long-context retrieval, and includes MTP-3 (multi-token prediction) speculative decoding. The \"Unbound\" designation indicates a minimally aligned, low-refusal variant distributed under the Mistral 5 Ecosystem Open-Weight License, intended for direct serving via vLLM or local inference via GGUF quantization."
+    },
+    "generated_at": "2026-12-23T13:50:07.993884+00:00",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "summary": "Nokeep AI released Mistral-5-Flash-422B-A24B-Unbound, a 422-billion-parameter mixture-of-experts model with 24.1 billion active parameters, claiming the top score on unboundBench v3 across both independent graders. The model ships as drop-in native MXFP4/BF16 weights runnable via vLLM with zero runtime overhead, preserving vision encoding, tool calling, long-context retrieval, and MTP-3 speculative decoding. Distributed under the Mistral 5 Ecosystem Open-Weight License, it reports 0.0% strict refusal and the lowest lecturing and looping rates, marketed as an \"uncensored build\" with zero capability tax. A GGUF quantized version from nokeep labs enables local deployment through llama.cpp, LM Studio, and Ollama while maintaining native MXFP4 routed-expert precision bit-for-bit. The release coincides with a smaller sibling, mistral-5-nano-95b-a7b-unbound, expanding the uncensored Mistral 5 family.",
+    "why": "The model trended because it achieved the #1 overall ranking on unboundBench v3 with both graders while advertising an \"uncensored build\" showing 0.0% strict refusal — a rare combination of benchmark leadership and minimal alignment filtering. Its drop-in native MXFP4 format with preserved MTP-3 speculative decoding and immediate vLLM compatibility made it immediately deployable, driving rapid community adoption and GGUF quantization within hours."
+  },
+  "score": 50.55027,
+  "word": "mistral-5-flash-422b-a24b-unbound"
+}

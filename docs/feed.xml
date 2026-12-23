@@ -4,7 +4,14 @@
     <title>AI Word Of The Day</title>
     <link>https://djalmaaraujo.github.io/ai-wotd/</link>
     <description>Daily AI term picked from RSS, newsletters, and X.</description>
-    <lastBuildDate>2026-12-22T13:59:23+00:00</lastBuildDate>
+    <lastBuildDate>2026-12-23T13:50:11+00:00</lastBuildDate>
+    <item>
+      <title>Mistral-5-Flash-422B-A24B-Unbound (2026-12-23)</title>
+      <link>https://djalmaaraujo.github.io/ai-wotd/d/2026-12-23/</link>
+      <guid isPermaLink="false">wotd-2026-12-23</guid>
+      <pubDate>2026-12-23</pubDate>
+      <description>The model trended because it achieved the #1 overall ranking on unboundBench v3 with both graders while advertising an &#34;uncensored build&#34; showing 0.0% strict refusal — a rare combination of benchmark leadership and minimal alignment filtering. Its drop-in native MXFP4 format with preserved MTP-3 speculative decoding and immediate vLLM compatibility made it immediately deployable, driving rapid community adoption and GGUF quantization within hours.</description>
+    </item>
     <item>
       <title>Muse Glimmer (2026-12-22)</title>
       <link>https://djalmaaraujo.github.io/ai-wotd/d/2026-12-22/</link>
@@ -347,13 +354,6 @@
       <guid isPermaLink="false">wotd-2026-10-29</guid>
       <pubDate>2026-10-29</pubDate>
       <description>Gemini 4 Carbon trended because Google announced it as their strongest model to date, publishing benchmark results that place it at #1 on the Artificial Analysis Intelligence Index and show leading scores on cybersecurity‑specific evaluations (SEC‑bench Pro, ExploitGym, CWE‑bench). The rapid succession after Argon and the claim of a first‑ever GDM lead on AAII drove immediate discussion across AI news channels.</description>
-    </item>
-    <item>
-      <title>LFM3 (2026-10-28)</title>
-      <link>https://djalmaaraujo.github.io/ai-wotd/d/2026-10-28/</link>
-      <guid isPermaLink="false">wotd-2026-10-28</guid>
-      <pubDate>2026-10-28</pubDate>
-      <description>LFM3 trended because Liquid AI published two Hugging Face model cards — LFM3-1.7B and LFM3-VL-2B — detailing a new tri-hybrid architecture, 256K context, agentic training, sub-1GB edge footprint, and the first LFM vision model with video input and reasoning capabilities, driving concentrated discussion across the tracked sources.</description>
     </item>
   </channel>
 </rss>

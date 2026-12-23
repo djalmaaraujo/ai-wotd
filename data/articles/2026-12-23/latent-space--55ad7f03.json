@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--55ad7f03",
+  "author": null,
+  "content_chars": 5353,
+  "content_sha256": "a20eede1d8d03cd2cde25b77451fc77c86ebe1ad14f582f2294e239e9046d4a1",
+  "content_tokens": 1338,
+  "fetched_at": "2026-12-23T13:44:50Z",
+  "kind": "article",
+  "published_at": "2026-12-23T07:44:11+00:00",
+  "snippet": "Uncensored Mistral 5 Nano (95.2B total, 6.7B active) — packaged in a single self-contained .basalt file for NVIDIA Blackwell GPUs (sm_120 / sm_121 ). Built by nokeep labs directly from the verified native weights of nokeepai/Mistral-5-Nano-95B-A7B-Unbound using jesdga95/basalt…",
+  "source_id": "latent-space",
+  "title": "nokeepai/Mistral-5-Nano-95B-A7B-Unbound-Basalt · Hugging Face",
+  "top_terms": [
+    [
+      "basalt",
+      11
+    ],
+    [
+      "experts",
+      10
+    ],
+    [
+      "gb",
+      9
+    ],
+    [
+      "native",
+      9
+    ],
+    [
+      "blackwell",
+      7
+    ],
+    [
+      "sm",
+      7
+    ],
+    [
+      "vision",
+      7
+    ],
+    [
+      "layer",
+      6
+    ],
+    [
+      "mxfp4",
+      6
+    ],
+    [
+      "license",
+      5
+    ],
+    [
+      "mxfp8",
+      5
+    ],
+    [
+      "ram",
+      5
+    ],
+    [
+      "exact",
+      4
+    ],
+    [
+      "file",
+      4
+    ],
+    [
+      "mistral",
+      4
+    ],
+    [
+      "mtp",
+      4
+    ],
+    [
+      "mtp-3",
+      4
+    ],
+    [
+      "native mxfp4",
+      4
+    ],
+    [
+      "nokeep",
+      4
+    ],
+    [
+      "nokeepai",
+      4
+    ]
+  ],
+  "url": "https://huggingface.co/nokeepai/Mistral-5-Nano-95B-A7B-Unbound-Basalt",
+  "url_canonical": "https://huggingface.co/nokeepai/Mistral-5-Nano-95B-A7B-Unbound-Basalt",
+  "via_source_id": "latent-space"
+}

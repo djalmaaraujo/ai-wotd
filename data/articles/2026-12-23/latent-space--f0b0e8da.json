@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--f0b0e8da",
+  "author": null,
+  "content_chars": 8759,
+  "content_sha256": "466716695229d934799c55de3f806e7b1503be673b0b3432591300bb9ab80db7",
+  "content_tokens": 2189,
+  "fetched_at": "2026-12-23T13:44:50Z",
+  "kind": "article",
+  "published_at": "2026-12-23T07:44:11+00:00",
+  "snippet": "Update (2026-12-14 — v2 Release + Community Quants & Formats): - Rebuilt all GGUFs from v2 ( S2.3 ): -24.2% lower BF16 KL (0.167 → 0.126 ), +11.5pp CyberSecEval 4 MITRE (83.2% → 94.7% ), 5× fewer held-out refusals (1.6% → 0.3% ), 97.9% HarmBench non-copy ASR, 100% Copyright…",
+  "source_id": "latent-space",
+  "title": "spellbreak/Qwen4-35B-A3B-uncensored-GGUF · Hugging Face",
+  "top_terms": [
+    [
+      "gguf",
+      41
+    ],
+    [
+      "gib",
+      36
+    ],
+    [
+      "ple",
+      23
+    ],
+    [
+      "no-ple",
+      14
+    ],
+    [
+      "low",
+      13
+    ],
+    [
+      "loops",
+      12
+    ],
+    [
+      "bit",
+      11
+    ],
+    [
+      "spellbreak",
+      10
+    ],
+    [
+      "quant",
+      9
+    ],
+    [
+      "auto",
+      8
+    ],
+    [
+      "mtp",
+      8
+    ],
+    [
+      "q8",
+      8
+    ],
+    [
+      "xxs",
+      8
+    ],
+    [
+      "core",
+      7
+    ],
+    [
+      "imatrix",
+      7
+    ],
+    [
+      "lora",
+      7
+    ],
+    [
+      "lzm",
+      7
+    ],
+    [
+      "lzm auto",
+      7
+    ],
+    [
+      "model",
+      7
+    ],
+    [
+      "standalone",
+      7
+    ]
+  ],
+  "url": "https://huggingface.co/benthecarman/Qwen4-35B-A3B-uncensored-GGUF",
+  "url_canonical": "https://huggingface.co/benthecarman/Qwen4-35B-A3B-uncensored-GGUF",
+  "via_source_id": "latent-space"
+}

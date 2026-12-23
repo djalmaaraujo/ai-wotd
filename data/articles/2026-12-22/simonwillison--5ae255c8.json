@@ -1,0 +1,98 @@
+{
+  "article_id": "simonwillison--5ae255c8",
+  "author": "Simon Willison",
+  "content_chars": 747,
+  "content_sha256": "047139a73b5f7efa35f68d9916e390f2d592211c1541dd53451656511a0a62ba",
+  "content_tokens": 186,
+  "fetched_at": "2026-12-23T13:44:43Z",
+  "kind": "article",
+  "published_at": "2026-12-22T23:49:26+00:00",
+  "snippet": "22nd December 2026 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implementation, including running compression tasks for large responses…",
+  "source_id": "simonwillison",
+  "title": "asgi-gzip 0.4",
+  "top_terms": [
+    [
+      "december",
+      5
+    ],
+    [
+      "december 2026",
+      5
+    ],
+    [
+      "th",
+      3
+    ],
+    [
+      "th december",
+      3
+    ],
+    [
+      "th december 2026",
+      3
+    ],
+    [
+      "asgi-gzip",
+      2
+    ],
+    [
+      "compression",
+      2
+    ],
+    [
+      "library",
+      2
+    ],
+    [
+      "recent",
+      2
+    ],
+    [
+      "running",
+      2
+    ],
+    [
+      "support",
+      2
+    ],
+    [
+      "additional",
+      1
+    ],
+    [
+      "additional threads",
+      1
+    ],
+    [
+      "alert",
+      1
+    ],
+    [
+      "alert me",
+      1
+    ],
+    [
+      "alert me to",
+      1
+    ],
+    [
+      "and bluesky",
+      1
+    ],
+    [
+      "and opus",
+      1
+    ],
+    [
+      "anthropic",
+      1
+    ],
+    [
+      "anthropic will",
+      1
+    ]
+  ],
+  "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+  "url_canonical": "https://simonwillison.net/2026/Dec/22/asgi-gzip",
+  "via_source_id": null
+}
