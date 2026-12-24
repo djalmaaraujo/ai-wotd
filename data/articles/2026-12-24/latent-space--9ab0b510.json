@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--9ab0b510",
+  "author": null,
+  "content_chars": 50994,
+  "content_sha256": "f46fdbed919084e06b05cc609ef3ac17e7e1cab36e6ea97c2a6e79b76bf0cd5e",
+  "content_tokens": 12748,
+  "fetched_at": "2026-12-24T13:49:53Z",
+  "kind": "article",
+  "published_at": "2026-12-24T08:09:05+00:00",
+  "snippet": "| Total Parameters | 4B | | Architecture | Looped hybrid gated delta product (GDP) language model | | Precision | BF16 | | Context Length | Up to 256K tokens | | Supported Languages | English | | Best For | General-purpose reasoning on a small footprint | | License | OpenMDW…",
+  "source_id": "latent-space",
+  "title": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16 · Hugging Face",
+  "top_terms": [
+    [
+      "text",
+      88
+    ],
+    [
+      "data",
+      86
+    ],
+    [
+      "synthetic",
+      74
+    ],
+    [
+      "model",
+      58
+    ],
+    [
+      "undisclosed",
+      50
+    ],
+    [
+      "tokens",
+      47
+    ],
+    [
+      "crawl",
+      42
+    ],
+    [
+      "loop",
+      38
+    ],
+    [
+      "common",
+      36
+    ],
+    [
+      "common crawl",
+      36
+    ],
+    [
+      "dataset",
+      34
+    ],
+    [
+      "nvidia",
+      33
+    ],
+    [
+      "sft",
+      31
+    ],
+    [
+      "reasoning",
+      29
+    ],
+    [
+      "code",
+      27
+    ],
+    [
+      "loops",
+      26
+    ],
+    [
+      "math",
+      26
+    ],
+    [
+      "qwen2.5",
+      24
+    ],
+    [
+      "content",
+      23
+    ],
+    [
+      "datasets",
+      23
+    ]
+  ],
+  "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+  "url_canonical": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+  "via_source_id": "latent-space"
+}

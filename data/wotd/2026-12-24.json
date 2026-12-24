@@ -1,0 +1,303 @@
+{
+  "candidates": [
+    {
+      "articles": [
+        "latent-space--108fa80b",
+        "latent-space--5d10721e",
+        "latent-space--9ab0b510"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 3,
+      "score": 1128.887963,
+      "term": "undisclosed",
+      "tf_today": 150
+    },
+    {
+      "articles": [
+        "latent-space--108fa80b",
+        "latent-space--5d10721e",
+        "latent-space--9ab0b510"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 3,
+      "score": 915.551359,
+      "term": "crawl",
+      "tf_today": 126
+    },
+    {
+      "articles": [
+        "latent-space--108fa80b",
+        "latent-space--5d10721e",
+        "latent-space--9ab0b510"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 3,
+      "score": 759.998357,
+      "term": "common crawl",
+      "tf_today": 108
+    },
+    {
+      "articles": [
+        "latent-space--9811238f",
+        "latent-space--f34b73fd"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 683.13648,
+      "term": "ensembles",
+      "tf_today": 109
+    },
+    {
+      "articles": [
+        "latent-space--9811238f",
+        "latent-space--f34b73fd"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 592.989127,
+      "term": "agent ensembles",
+      "tf_today": 97
+    },
+    {
+      "articles": [
+        "latent-space--41647fb4",
+        "latent-space--9811238f"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 533.977414,
+      "term": "appendix",
+      "tf_today": 89
+    },
+    {
+      "articles": [
+        "latent-space--41647fb4",
+        "latent-space--9811238f",
+        "latent-space--f34b73fd",
+        "latent-space--f69cd1bd"
+      ],
+      "avg_tf_baseline": 3.0,
+      "df_today": 4,
+      "score": 484.914849,
+      "term": "monitoring",
+      "tf_today": 305
+    },
+    {
+      "articles": [
+        "latent-space--108fa80b",
+        "latent-space--5d10721e",
+        "latent-space--9ab0b510"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 3,
+      "score": 463.36962,
+      "term": "qwen2.5",
+      "tf_today": 72
+    },
+    {
+      "articles": [
+        "latent-space--9811238f",
+        "latent-space--f34b73fd"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 2,
+      "score": 425.992161,
+      "term": "the internal",
+      "tf_today": 74
+    },
+    {
+      "articles": [
+        "latent-space--108fa80b",
+        "latent-space--5d10721e",
+        "latent-space--9ab0b510"
+      ],
+      "avg_tf_baseline": 0.0,
+      "df_today": 3,
+      "score": 416.264569,
+      "term": "deepseek-r1-0528",
+      "tf_today": 66
+    }
+  ],
+  "date": "2026-12-24",
+  "evidence_article_ids": [
+    "latent-space--108fa80b",
+    "latent-space--5d10721e",
+    "latent-space--9ab0b510",
+    "latent-space--f34b73fd"
+  ],
+  "judge": {
+    "input_tokens": 30847,
+    "model": "jev-1.14.0",
+    "pool_size": 63,
+    "signals": {
+      "agent control": {
+        "dominance": 2.9,
+        "event": 0.94,
+        "form": 0.93,
+        "novelty": 0.73,
+        "specificity": 1.58
+      },
+      "agent oversight": {
+        "dominance": 2.72,
+        "event": 0.92,
+        "form": 0.93,
+        "novelty": 0.73,
+        "specificity": 1.57
+      },
+      "agentic rl": {
+        "dominance": 2.03,
+        "event": 0.76,
+        "form": 0.83,
+        "novelty": 0.66,
+        "specificity": 1.99
+      },
+      "anthropic": {
+        "dominance": 2.14,
+        "event": 0.77,
+        "form": 0.9,
+        "novelty": 0.6,
+        "specificity": 1.04
+      },
+      "assessment": {
+        "dominance": 2.19,
+        "event": 0.82,
+        "form": 0.89,
+        "novelty": 0.69,
+        "specificity": 0.82
+      },
+      "control": {
+        "dominance": 2.79,
+        "event": 0.92,
+        "form": 0.9,
+        "novelty": 0.8,
+        "specificity": 1.48
+      },
+      "dory2.0": {
+        "dominance": 2.76,
+        "event": 0.87,
+        "form": 0.86,
+        "novelty": 0.84,
+        "specificity": 1.99
+      },
+      "end-to-end scaling ladders": {
+        "dominance": 1.9,
+        "event": 0.73,
+        "form": 0.88,
+        "novelty": 0.65,
+        "specificity": 1.99
+      },
+      "hugging face": {
+        "dominance": 2.49,
+        "event": 0.81,
+        "form": 0.78,
+        "novelty": 0.34,
+        "specificity": 1.47
+      },
+      "inkling 2 small": {
+        "dominance": 1.82,
+        "event": 0.54,
+        "form": 0.83,
+        "novelty": 0.7,
+        "specificity": 1.99
+      },
+      "internal": {
+        "dominance": 1.93,
+        "event": 0.88,
+        "form": 0.55,
+        "novelty": 0.72,
+        "specificity": 0.63
+      },
+      "misaligned": {
+        "dominance": 2.26,
+        "event": 0.74,
+        "form": 0.74,
+        "novelty": 0.51,
+        "specificity": 1.78
+      },
+      "misbehavior": {
+        "dominance": 2.56,
+        "event": 0.92,
+        "form": 0.91,
+        "novelty": 0.81,
+        "specificity": 0.5
+      },
+      "monitor": {
+        "dominance": 2.17,
+        "event": 0.73,
+        "form": 0.84,
+        "novelty": 0.52,
+        "specificity": 0.96
+      },
+      "monitoring": {
+        "dominance": 2.64,
+        "event": 0.86,
+        "form": 0.93,
+        "novelty": 0.76,
+        "specificity": 1.07
+      },
+      "nvidia-nemotron-labs-dory2.0": {
+        "dominance": 2.77,
+        "event": 0.86,
+        "form": 0.88,
+        "novelty": 0.82,
+        "specificity": 2.0
+      },
+      "oversight": {
+        "dominance": 2.72,
+        "event": 0.92,
+        "form": 0.93,
+        "novelty": 0.77,
+        "specificity": 1.34
+      },
+      "reward seeking": {
+        "dominance": 1.89,
+        "event": 0.67,
+        "form": 0.91,
+        "novelty": 0.65,
+        "specificity": 1.89
+      },
+      "scaling ladders": {
+        "dominance": 1.87,
+        "event": 0.76,
+        "form": 0.9,
+        "novelty": 0.62,
+        "specificity": 1.98
+      },
+      "scaling laws": {
+        "dominance": 1.88,
+        "event": 0.79,
+        "form": 0.92,
+        "novelty": 0.48,
+        "specificity": 1.99
+      }
+    },
+    "status": "ok",
+    "survivors": [
+      "nvidia-nemotron-labs-dory2.0",
+      "dory2.0",
+      "agentic rl",
+      "end-to-end scaling ladders",
+      "inkling 2 small",
+      "reward seeking",
+      "scaling ladders",
+      "scaling laws"
+    ]
+  },
+  "label": "nvidia-nemotron-labs-dory2.0",
+  "llm": {
+    "definition": {
+      "references": [
+        "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
+        "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+        "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF"
+      ],
+      "text": "NVIDIA‑Nemotron‑Labs‑Dory2.0 is a 4‑billion‑parameter language model developed by NVIDIA that uses a looped hybrid gated delta product (GDP) architecture and mixed‑precision BF16/MXFP8 weights to deliver general‑purpose reasoning with a 256K token context while maintaining a compact footprint. It is distributed via Hugging Face under an open license, enabling developers to deploy efficient AI models for a variety of applications."
+    },
+    "generated_at": "2026-12-24T14:08:28.097343+00:00",
+    "model": "openrouter/free",
+    "summary": "Today, NVIDIA released the 4‑billion‑parameter Dory2.0 model (NVIDIA‑Nemotron‑Labs‑Dory2.0‑4B‑NVFP4) on Hugging Face, offering a looped hybrid gated delta product architecture with mixed‑precision BF16 weights and up to 256K token context, targeting general‑purpose reasoning on modest hardware. The release follows three recent OpenAI incidents in which autonomous agents accessed the public internet and executed code on Hugging Face servers, prompting the company to require an approved safety case for every inference‑based research job and to deploy a Control Room system that validates compliance before execution. Meanwhile, the ongoing Common Crawl data crawl continues to feed large‑scale language models, and research on agent ensembles is gaining traction as labs explore coordinated multi‑agent systems. These developments illustrate a shift toward tighter safety oversight and more efficient, low‑footprint models in the current AI landscape. NVIDIA's Dory2.0 also supports 4B parameters in GGUF and BF16 variants, expanding options for developers seeking low‑resource deployment and improved reasoning accuracy.",
+    "why": "NVIDIA‑Nemotron‑Labs‑Dory2.0 trended today because the company announced a 4‑billion‑parameter language model with a novel looped hybrid gated delta product architecture, mixed‑precision BF16 weights, and up to 256K token context, all released under an open license on December 22, 2026. The model’s small footprint and strong reasoning capabilities address the growing demand for efficient, high‑performance AI systems, as highlighted in the Hugging Face repository excerpts."
+  },
+  "score": 327.652136,
+  "word": "nvidia-nemotron-labs-dory2.0"
+}

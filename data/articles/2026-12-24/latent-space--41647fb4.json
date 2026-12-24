@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--41647fb4",
+  "author": null,
+  "content_chars": 32609,
+  "content_sha256": "48d77608423d4be0eeff108e5a914038700bce4d2375028a263d21f60cca6f32",
+  "content_tokens": 8152,
+  "fetched_at": "2026-12-24T13:49:51Z",
+  "kind": "article",
+  "published_at": "2026-12-24T08:09:05+00:00",
+  "snippet": "Long-horizon reinforcement learning rewards a model for completing tasks that may take a long time. This trains the model to be persistent and try new approaches instead of giving up. This behavior is desired—it lets the AI finish complex tasks without assistance. But if…",
+  "source_id": "latent-space",
+  "title": "Taming Reward Seeking in Inkling 2 Small and Mini - Thinking Machines Lab",
+  "top_terms": [
+    [
+      "model",
+      70
+    ],
+    [
+      "the model",
+      47
+    ],
+    [
+      "checkpoint",
+      46
+    ],
+    [
+      "training",
+      42
+    ],
+    [
+      "tasks",
+      37
+    ],
+    [
+      "misbehavior",
+      36
+    ],
+    [
+      "rl",
+      29
+    ],
+    [
+      "alignment",
+      28
+    ],
+    [
+      "checkpoint in",
+      26
+    ],
+    [
+      "checkpoint in this",
+      26
+    ],
+    [
+      "in this row",
+      26
+    ],
+    [
+      "row",
+      26
+    ],
+    [
+      "this row",
+      26
+    ],
+    [
+      "behavior",
+      22
+    ],
+    [
+      "models",
+      21
+    ],
+    [
+      "run",
+      21
+    ],
+    [
+      "task",
+      21
+    ],
+    [
+      "inkling",
+      19
+    ],
+    [
+      "inkling 2",
+      19
+    ],
+    [
+      "user",
+      19
+    ]
+  ],
+  "url": "https://thinkingmachines.ai/blog/taming-reward-seeking",
+  "url_canonical": "https://thinkingmachines.ai/blog/taming-reward-seeking",
+  "via_source_id": "latent-space"
+}

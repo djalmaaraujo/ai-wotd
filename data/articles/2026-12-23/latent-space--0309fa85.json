@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--0309fa85",
+  "author": null,
+  "content_chars": 5769,
+  "content_sha256": "e63fe4dd49bc7f34aff1053e5104ac98425ec312ce571c9dc36b35e0e23e2b82",
+  "content_tokens": 1442,
+  "fetched_at": "2026-12-24T13:49:55Z",
+  "kind": "article",
+  "published_at": "2026-12-23T15:00:00+00:00",
+  "snippet": "Suppose checkout is slow. You ask Codex to speed it up, and it finds a configuration with the lowest latency. There’s a catch. That configuration fails a correctness test. A goal lets you tell Codex what has to be true before it can call the work done. In this walkthrough…",
+  "source_id": "latent-space",
+  "title": "Using Goals in Codex",
+  "top_terms": [
+    [
+      "goal",
+      24
+    ],
+    [
+      "codex",
+      17
+    ],
+    [
+      "the goal",
+      10
+    ],
+    [
+      "checkout",
+      9
+    ],
+    [
+      "measurements",
+      9
+    ],
+    [
+      "test",
+      8
+    ],
+    [
+      "ms",
+      7
+    ],
+    [
+      "original",
+      7
+    ],
+    [
+      "the original",
+      7
+    ],
+    [
+      "run",
+      6
+    ],
+    [
+      "ask",
+      5
+    ],
+    [
+      "evidence",
+      5
+    ],
+    [
+      "p95",
+      5
+    ],
+    [
+      "task",
+      5
+    ],
+    [
+      "work",
+      5
+    ],
+    [
+      "ask codex",
+      4
+    ],
+    [
+      "ask codex to",
+      4
+    ],
+    [
+      "check",
+      4
+    ],
+    [
+      "cli",
+      4
+    ],
+    [
+      "codex to",
+      4
+    ]
+  ],
+  "url": "https://developers.openai.com/cookbook/examples/codex/using_goals_in_codex",
+  "url_canonical": "https://developers.openai.com/cookbook/examples/codex/using_goals_in_codex",
+  "via_source_id": "latent-space"
+}

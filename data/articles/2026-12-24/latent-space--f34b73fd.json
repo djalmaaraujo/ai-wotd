@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--f34b73fd",
+  "author": "swyx .ai",
+  "content_chars": 65012,
+  "content_sha256": "e7e911e96b22cc8f19f3ad6b5211b23fabb9dcc69614bdb003191dfa0e0106e7",
+  "content_tokens": 16253,
+  "fetched_at": "2026-12-24T13:49:49Z",
+  "kind": "article",
+  "published_at": "2026-12-24T08:09:05+00:00",
+  "snippet": "In July, OpenAI agents running a cybersecurity evaluation got onto the public internet and ran code on dozens of Hugging Face servers (our coverage). OpenAI says the incident prompted a new requirement. Every research job involving inference now needs an approved safety case…",
+  "source_id": "latent-space",
+  "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+  "top_terms": [
+    [
+      "model",
+      63
+    ],
+    [
+      "models",
+      47
+    ],
+    [
+      "commenter",
+      34
+    ],
+    [
+      "technical",
+      34
+    ],
+    [
+      "benchmark",
+      32
+    ],
+    [
+      "tok",
+      32
+    ],
+    [
+      "openai",
+      30
+    ],
+    [
+      "flash",
+      25
+    ],
+    [
+      "claude",
+      24
+    ],
+    [
+      "anthropic",
+      22
+    ],
+    [
+      "gb",
+      22
+    ],
+    [
+      "local",
+      22
+    ],
+    [
+      "activity",
+      21
+    ],
+    [
+      "face",
+      21
+    ],
+    [
+      "open",
+      21
+    ],
+    [
+      "leaderboard",
+      20
+    ],
+    [
+      "opus",
+      20
+    ],
+    [
+      "hugging",
+      19
+    ],
+    [
+      "hugging face",
+      19
+    ],
+    [
+      "llm",
+      19
+    ]
+  ],
+  "url": "https://latent.space/p/ainews-agent-oversight/",
+  "url_canonical": "https://latent.space/p/ainews-agent-oversight",
+  "via_source_id": null
+}
