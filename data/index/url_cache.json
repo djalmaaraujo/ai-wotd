@@ -7915,6 +7915,10 @@
     "article_id": "latent-space--5aab2460",
     "first_seen_date": "2026-11-10"
   },
+  "https://givedirectly.org/": {
+    "article_id": "latent-space--0c4219cb",
+    "first_seen_date": "2026-12-25"
+  },
   "https://gizmodo.com/daybreak-openais-answer-to-anthropics-project-glasswing-has-arrived-2000757349": {
     "article_id": null,
     "first_seen_date": "2026-09-23",
@@ -13779,6 +13783,10 @@
     "article_id": "latent-space--a914b4fc",
     "first_seen_date": "2026-11-21"
   },
+  "https://latent.space/p/greptile": {
+    "article_id": "latent-space--f4d92ea9",
+    "first_seen_date": "2026-12-25"
+  },
   "https://latent.space/p/handshake": {
     "article_id": "latent-space--8c37ac9e",
     "first_seen_date": "2026-11-10"
@@ -14798,6 +14806,11 @@
   "https://news.ycombinator.com/submitlink?u=https%3A%2F%2Flatent.space%2Fp%2Fformal-verification%2F": {
     "article_id": null,
     "first_seen_date": "2026-11-21",
+    "status": "fetch_failed"
+  },
+  "https://news.ycombinator.com/submitlink?u=https%3A%2F%2Flatent.space%2Fp%2Fgreptile%2F": {
+    "article_id": null,
+    "first_seen_date": "2026-12-25",
     "status": "fetch_failed"
   },
   "https://news.ycombinator.com/submitlink?u=https%3A%2F%2Flatent.space%2Fp%2Fhandshake%2F": {
@@ -18730,6 +18743,14 @@
     "article_id": "simonwillison--87df0e88",
     "first_seen_date": "2026-12-24"
   },
+  "https://simonwillison.net/2026/Dec/24/dbshare-town": {
+    "article_id": "simonwillison--e9783289",
+    "first_seen_date": "2026-12-25"
+  },
+  "https://simonwillison.net/2026/Dec/25/building-datasette-plugins": {
+    "article_id": "simonwillison--98df50f3",
+    "first_seen_date": "2026-12-25"
+  },
   "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry": {
     "article_id": "simonwillison--4724e239",
     "first_seen_date": "2026-12-04"
@@ -20250,6 +20271,10 @@
     "first_seen_date": "2026-09-29",
     "status": "fetch_failed"
   },
+  "https://validationbench.com/": {
+    "article_id": "latent-space--3716daf3",
+    "first_seen_date": "2026-12-25"
+  },
   "https://valleysemiconductor.com/": {
     "article_id": "latent-space--223b398f",
     "first_seen_date": "2026-11-17"
@@ -21576,6 +21601,18 @@
   "https://www.gregegan.net/MISC/CRYSTAL/Crystal.html": {
     "article_id": "import-ai--cf0c02e2",
     "first_seen_date": "2026-12-06"
+  },
+  "https://www.greptile.com/blog/greptile-v6": {
+    "article_id": "latent-space--b0c9981e",
+    "first_seen_date": "2026-12-25"
+  },
+  "https://www.greptile.com/blog/how-to-build-a-code-review-agent": {
+    "article_id": "latent-space--b3209fb2",
+    "first_seen_date": "2026-12-25"
+  },
+  "https://www.greptile.com/blog/series-b": {
+    "article_id": "latent-space--0034fca8",
+    "first_seen_date": "2026-12-25"
   },
   "https://www.gspublishing.com/content/research/en/reports/2026/08/11/6b2c5efe-d675-4fa8-be17-f6fb52ab74d6.html": {
     "article_id": null,

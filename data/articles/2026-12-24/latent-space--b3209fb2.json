@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--b3209fb2",
+  "author": null,
+  "content_chars": 8115,
+  "content_sha256": "3084726e501190707ff54cdbcbb7e9f45734559bfdda547d3bbc859e4b916b9b",
+  "content_tokens": 2028,
+  "fetched_at": "2026-12-25T13:43:16Z",
+  "kind": "article",
+  "published_at": "2026-12-24T19:22:22+00:00",
+  "snippet": "Adapted from a talk I gave at AIE NYC in October 2026 My name is Daksh. I’m one of the cofounders of Greptile. We build agents that review and test pull requests, catching logic and security bugs before merge. Thousands of companies like Nvidia and Coinbase use Greptile to check…",
+  "source_id": "latent-space",
+  "title": "How to build a code review agent | Greptile Blog",
+  "top_terms": [
+    [
+      "review",
+      22
+    ],
+    [
+      "code",
+      16
+    ],
+    [
+      "bugs",
+      15
+    ],
+    [
+      "model",
+      13
+    ],
+    [
+      "greptile",
+      12
+    ],
+    [
+      "codebase",
+      11
+    ],
+    [
+      "build",
+      9
+    ],
+    [
+      "models",
+      9
+    ],
+    [
+      "agent",
+      8
+    ],
+    [
+      "code review",
+      8
+    ],
+    [
+      "agents",
+      7
+    ],
+    [
+      "claude",
+      7
+    ],
+    [
+      "every",
+      6
+    ],
+    [
+      "catch",
+      5
+    ],
+    [
+      "company",
+      5
+    ],
+    [
+      "frontier",
+      5
+    ],
+    [
+      "good",
+      5
+    ],
+    [
+      "improvement",
+      5
+    ],
+    [
+      "likely",
+      5
+    ],
+    [
+      "of bugs",
+      5
+    ]
+  ],
+  "url": "https://www.greptile.com/blog/how-to-build-a-code-review-agent",
+  "url_canonical": "https://www.greptile.com/blog/how-to-build-a-code-review-agent",
+  "via_source_id": "latent-space"
+}

@@ -1,0 +1,98 @@
+{
+  "article_id": "latent-space--3716daf3",
+  "author": null,
+  "content_chars": 22148,
+  "content_sha256": "f67de7089b489bef3833a08a6fc79f2e3a9523a8e45858f6254f3c352062dab9",
+  "content_tokens": 5537,
+  "fetched_at": "2026-12-25T13:43:16Z",
+  "kind": "article",
+  "published_at": "2026-12-24T19:22:22+00:00",
+  "snippet": "Today, we're releasing Validation Bench v0.1, a benchmark that measures how well AI code reviewers find bugs in pull requests. Validation Bench consists of 168 pull requests from 36 open-source repositories and contains a total of 1,046 verified bugs, along with the graders and…",
+  "source_id": "latent-space",
+  "title": "Validation Bench",
+  "top_terms": [
+    [
+      "bugs",
+      71
+    ],
+    [
+      "bug",
+      41
+    ],
+    [
+      "reviewer",
+      40
+    ],
+    [
+      "code",
+      33
+    ],
+    [
+      "prs",
+      27
+    ],
+    [
+      "bench",
+      24
+    ],
+    [
+      "validation",
+      24
+    ],
+    [
+      "validation bench",
+      24
+    ],
+    [
+      "pr",
+      23
+    ],
+    [
+      "review",
+      19
+    ],
+    [
+      "precision",
+      17
+    ],
+    [
+      "reviewers",
+      17
+    ],
+    [
+      "recall",
+      16
+    ],
+    [
+      "benchmark",
+      14
+    ],
+    [
+      "comments",
+      14
+    ],
+    [
+      "models",
+      13
+    ],
+    [
+      "two",
+      12
+    ],
+    [
+      "answer",
+      11
+    ],
+    [
+      "key",
+      11
+    ],
+    [
+      "pull",
+      11
+    ]
+  ],
+  "url": "https://validationbench.com/",
+  "url_canonical": "https://validationbench.com/",
+  "via_source_id": "latent-space"
+}
