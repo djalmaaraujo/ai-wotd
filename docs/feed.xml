@@ -4,7 +4,14 @@
     <title>AI Word Of The Day</title>
     <link>https://djalmaaraujo.github.io/ai-wotd/</link>
     <description>Daily AI term picked from RSS, newsletters, and X.</description>
-    <lastBuildDate>2026-12-25T13:43:23+00:00</lastBuildDate>
+    <lastBuildDate>2026-12-26T12:59:57+00:00</lastBuildDate>
+    <item>
+      <title>None (2026-12-26)</title>
+      <link>https://djalmaaraujo.github.io/ai-wotd/d/2026-12-26/</link>
+      <guid isPermaLink="false">wotd-2026-12-26</guid>
+      <pubDate>2026-12-26</pubDate>
+      <description>Word of the day: None</description>
+    </item>
     <item>
       <title>None (2026-12-25)</title>
       <link>https://djalmaaraujo.github.io/ai-wotd/d/2026-12-25/</link>
@@ -347,13 +354,6 @@
       <guid isPermaLink="false">wotd-2026-11-02</guid>
       <pubDate>2026-11-02</pubDate>
       <description>The term trended because Vercel announced a desktop platform that allows any coding agent to drive a user&#39;s desktop, directly enabling computer-use agents to perform actions across applications. Simultaneously, MIT Technology Review published an article declaring the arrival of the &#34;agentic web,&#34; framing computer-use agents as the realization of Tim Berners-Lee&#39;s decades-old vision of autonomous software agents navigating the web on users&#39; behalf.</description>
-    </item>
-    <item>
-      <title>Gemma-4-31B-Humanlike-Chat (2026-10-31)</title>
-      <link>https://djalmaaraujo.github.io/ai-wotd/d/2026-10-31/</link>
-      <guid isPermaLink="false">wotd-2026-10-31</guid>
-      <pubDate>2026-10-31</pubDate>
-      <description>Gemma-4-31B-Humanlike-Chat trended because LessThanThreeAI published two Hugging Face repositories (BF16 and GGUF) on the same day, offering a drop-in, no-system-prompt alternative to Google&#39;s official Gemma-4-31B-it that immediately attracted attention for its &#39;humanlike&#39; chat style and tool-use retention. The launch sparked discussion around quantization options and KL-divergence training details, amplifying its visibility in open-model circles.</description>
     </item>
   </channel>
 </rss>
